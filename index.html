@@ -3,354 +3,151 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CFO & CEO Capabel – Verticals</title>
-<meta name="description" content="Vijf verticals waarin CFO & CEO Capabel aantoonbaar diepgang heeft: private equity, herstructurering, familiebedrijven, tech & life sciences en zorg & maatschappij.">
-<style>
-:root{
-  --red:#d6002a; --red-d:#a80021; --red-l:#fde8ec;
-  --ink:#1a1a1a; --muted:#5f6368; --bg:#ffffff; --panel:#f3f3f3; --line:#e2e2e2;
-  --radius:4px; --max:1180px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",Calibri,Helvetica,Arial,sans-serif}
-a{color:var(--red)}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
-h1,h2,h3{font-family:Arial,Helvetica,sans-serif;line-height:1.15;margin:0}
-h1{font-size:clamp(2rem,4.5vw,3.2rem);color:var(--red);font-weight:800}
-h2{font-size:clamp(1.6rem,3.2vw,2.3rem);color:var(--red);font-weight:800}
-h3{font-size:1.2rem;font-weight:700}
-.lead{font-size:1.15rem;color:var(--muted);max-width:820px}
-
-/* header */
-header.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-.logo{font:800 1.15rem Arial,sans-serif;color:var(--ink);text-decoration:none}
-.logo span{color:var(--red)}
-nav.main{display:flex;gap:18px;flex-wrap:wrap}
-nav.main a{color:var(--ink);text-decoration:none;font-size:.95rem}
-nav.main a:hover{color:var(--red)}
-.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;padding:11px 20px;border-radius:var(--radius);font-weight:600;border:0;cursor:pointer;font-size:1rem}
-.btn:hover{background:var(--red-d)}
-.btn.ghost{background:transparent;color:var(--red);border:2px solid var(--red)}
-.btn.ghost:hover{background:var(--red-l)}
-@media (max-width:820px){nav.main{display:none}}
-
-/* hero */
-.hero{padding:72px 0 48px}
-.hero p.lead{margin:20px 0 28px}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
-.eyebrow{display:inline-block;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
-
-/* overview grid */
-.grid5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:36px}
-@media (max-width:1050px){.grid5{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.grid5{grid-template-columns:1fr}}
-.card{background:var(--panel);padding:24px;display:flex;flex-direction:column;text-decoration:none;color:var(--ink);border-radius:var(--radius);transition:transform .15s, box-shadow .15s}
-.card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(0,0,0,.08)}
-.ico{width:64px;height:64px;border-radius:50%;background:var(--red);display:grid;place-items:center;flex:none}
-.ico svg{width:30px;height:30px;fill:#fff}
-.card h3{margin:22px 0 6px;min-height:2.6em}
-.card .sub{font-style:italic;color:var(--muted);font-size:.92rem;min-height:2.8em}
-.card p{margin:12px 0 18px;flex:1}
-.card .tr{font-size:.85rem;color:var(--muted)}
-.card .tr b{display:block;color:var(--red);font-size:1.05rem}
-
-/* vertical sections */
-section.v{padding:72px 0;border-top:1px solid var(--line)}
-section.v:nth-of-type(even){background:#fafafa}
-.vhead{display:flex;gap:20px;align-items:center;margin-bottom:18px}
-.cols{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;margin-top:30px}
-@media (max-width:900px){.cols{grid-template-columns:1fr}}
-.block{margin-bottom:28px}
-.block h4{font:700 .82rem Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
-ul.ticks{list-style:none;padding:0;margin:0}
-ul.ticks li{padding:7px 0 7px 26px;position:relative;border-bottom:1px solid var(--line)}
-ul.ticks li:before{content:"";position:absolute;left:4px;top:15px;width:9px;height:9px;background:var(--red);border-radius:50%}
-.content-ideas{display:grid;gap:12px}
-.idea{background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);padding:14px 16px;border-radius:var(--radius)}
-.idea .t{font-weight:700}
-.idea .k{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--red);font-weight:700}
-.idea p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
-.tags{display:flex;flex-wrap:wrap;gap:8px}
-.tag{background:var(--red-l);color:var(--red-d);padding:4px 10px;border-radius:20px;font-size:.85rem}
-
-/* quickscan */
-.scan{background:#fff;border:1px solid var(--line);padding:22px;border-radius:var(--radius)}
-.scan h3{margin-bottom:4px}
-.scan .q{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
-.scan .q span{flex:1}
-.yn{display:flex;gap:6px;flex:none}
-.yn button{border:1px solid var(--line);background:#fff;padding:6px 12px;border-radius:var(--radius);cursor:pointer;font-size:.9rem}
-.yn button.on{background:var(--red);border-color:var(--red);color:#fff}
-.result{margin-top:16px;padding:14px;border-radius:var(--radius);background:var(--panel);display:none}
-.result.show{display:block}
-.meter{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:8px 0 10px}
-.meter i{display:block;height:100%;background:var(--red);width:0;transition:width .3s}
-
-.trekker{display:flex;align-items:center;gap:14px;margin-top:24px;padding:16px;background:var(--panel);border-radius:var(--radius)}
-.avatar{width:52px;height:52px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:700;flex:none}
-.trekker small{color:var(--muted);display:block}
-.trekker b{color:var(--red);font-size:1.1rem;display:block}
-.trekker .li{font-size:.88rem;color:#0a66c2}
-
-/* media */
-.logo img{height:34px;display:block}
-.hero-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center}
-.hero-grid img{width:100%;border-radius:var(--radius);display:block;box-shadow:0 12px 32px rgba(0,0,0,.12)}
-@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
-.vimg{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--radius);display:block;margin-bottom:18px}
-.avatar img{width:100%;height:100%;object-fit:cover;border-radius:50%}
-.avatar{overflow:hidden}
-.trekker .avatar{width:72px;height:72px}
-.card .trp{display:flex;align-items:center;gap:10px}
-.card .trp img{width:44px;height:44px;border-radius:50%;object-fit:cover}
-.video{padding:72px 0;background:#111;color:#fff}
-.video h2{color:#fff}
-.video .cols2{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;align-items:center}
-@media (max-width:900px){.video .cols2{grid-template-columns:1fr}}
-.player{position:relative;aspect-ratio:16/9;background:#000 center/cover;border-radius:var(--radius);overflow:hidden;cursor:pointer;border:0;width:100%;padding:0}
-.player:after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.25)}
-.player .play{position:absolute;z-index:1;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;background:var(--red);display:grid;place-items:center}
-.player .play svg{width:30px;height:30px;fill:#fff;margin-left:4px}
-.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.band-img{background:#111;padding:0 0 72px}.band-img img{width:100%;display:block;border-radius:var(--radius)}
-
-/* closing */
-.cta-band{background:var(--red);color:#fff;padding:60px 0}
-.cta-band h2{color:#fff}
-.cta-band p{opacity:.92;max-width:720px}
-.cta-band .btn{background:#fff;color:var(--red)}
-footer{padding:28px 0;color:var(--muted);font-size:.85rem}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-</style>
+<title>CFO Capabel | Change Financial Officers – vijf verticals</title>
+<meta name="description" content="CFO Capabel: Change Financial Officers voor bedrijven en zorginstellingen. Diepgang in vijf verticals: private equity, herstructurering, familiebedrijven, tech & life sciences en zorg & maatschappij.">
+<link rel="icon" href="assets/favicon.jpg">
+<link rel="preload" href="assets/fonts/poppins-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
-<body>
+<body data-page="home">
+<div id="site-header"></div>
 
-<header class="top">
-  <div class="wrap">
-    <a class="logo" href="#top"><img src="assets/logo.png" alt="CFO Capabel"></a>
-    <nav class="main" aria-label="Verticals">
-      <a href="#pe">Private equity</a>
-      <a href="#herstructurering">Herstructurering</a>
-      <a href="#familie">Familiebedrijven</a>
-      <a href="#tech">Tech &amp; life sciences</a>
-      <a href="#zorg">Zorg &amp; maatschappij</a>
-    </nav>
-    <a class="btn" href="#contact">Contact</a>
-  </div>
-</header>
-
-<main id="top">
+<main>
+<!-- HERO -->
 <section class="hero">
-  <div class="wrap">
-    <div class="hero-grid"><div>
-    <span class="eyebrow">Interim · Fractional · Executive &amp; board search</span>
-    <h1>Vijf verticals waarin we aantoonbaar diepgang hebben</h1>
-    <p class="lead">Elke vertical combineert een branche met een thema en heeft eigen kennis, key accounts en een vaste verantwoordelijke. U spreekt dus meteen met een partner die uw situatie kent: van de deal tot de opvolging, en van de bank tot de raad van toezicht.</p>
-    <div class="ctas">
-      <a class="btn" href="#verticals">Bekijk de verticals</a>
-      <a class="btn ghost" href="#contact">Plan een kennismaking</a>
-    </div>
-    </div>
-    <img src="assets/team-tafel.png" alt="Partners van CFO Capabel in overleg" width="680" height="453">
-    </div>
-
-    <div class="grid5" id="verticals"></div>
-  </div>
-</section>
-
-<div id="sections"></div>
-
-<section class="video" id="video">
-  <div class="wrap cols2">
+  <div class="wrap grid">
     <div>
-      <span class="eyebrow" style="color:#bbb">Video</span>
-      <h2>Verandering vraagt leiderschap</h2>
-      <p style="opacity:.85;margin-top:16px">Hoe zet een Change Financial Officer een organisatie in beweging? In deze video vertellen we hoe we werken, in elke vertical.</p>
+      <span class="kicker">Wij zijn Change Financial Officers</span>
+      <h1>Uw bedrijf financieel gezond en toekomstbestendig</h1>
+      <p>Verandering vraagt leiderschap! Wij brengen financiële regie in tijden van transitie. Uw bedrijf beweegt – naar groei, een nieuwe strategie, meer digitalisering of <a href="https://cfocapabel.nl/herstructurering-bedrijf/" target="_blank" rel="noopener"><b>herstructurering</b></a>. Maar verandering brengt ook onzekerheid, vaak druk op cashflow en gebrek aan grip. Dat vraagt om een CFO die verder kijkt dan de cijfers.</p>
+      <p><b class="red">Parttime</b>, <b class="red">fractional</b>, <b class="red">fulltime</b> of <b class="red">interim finance</b>, altijd betrokken. En met diepgang in vijf verticals.</p>
+      <div class="ctas"><a class="btn" href="#verticals">Bekijk de verticals</a><a class="btn outline" href="#contact">Maak een afspraak</a></div>
     </div>
-    <button class="player" id="player" style="background-image:url(assets/video.jpg)" aria-label="Video afspelen">
-      <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
-    </button>
+    <div class="badges">
+      <img src="assets/klantwaardering.webp" alt="Klantwaardering 8,6" width="350" height="350">
+      <img src="assets/fd-gazelle.webp" alt="FD Gazelle Award 2020-2025" width="350" height="162" style="width:min(190px,45vw)">
+    </div>
+  </div>
+  <div class="hero-img">
+    <img src="assets/presentatie.webp" alt="Presentatie van CFO, CEO en RvA Capabel" width="1600" height="800">
+    <div class="quote">
+      <p style="margin:0">Onze mensen schakelen moeiteloos tussen directiekamer en operatie, en zorgen voor blijvend resultaat met een mensgerichte aanpak. Hebt u te maken met sterke groei, onvoldoende inzicht, cashflowproblemen of staat u aan de vooravond van een bedrijfskoop of -verkoop? We reageren snel en kunnen in geval van urgentie meestal binnen twee weken al iemand inzetten.</p>
+    </div>
   </div>
 </section>
-<div class="band-img"><div class="wrap"><img src="assets/presentatie.webp" alt="Presentatie van CFO, CEO en RvA Capabel" loading="lazy" width="1600" height="800"></div></div>
 
-<section class="cta-band" id="contact">
+<!-- VERTICALS -->
+<section class="sec" id="verticals">
   <div class="wrap">
-    <h2>Welke vertical past bij uw vraagstuk?</h2>
-    <p>Neem contact op met de verantwoordelijke van uw vertical of met ons algemene team. Binnen één gesprek weet u welke CFO of CEO bij uw situatie past.</p>
-    <p style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap">
-      <a class="btn" href="https://cfocapabel.nl/" target="_blank" rel="noopener">Naar cfocapabel.nl</a>
-      <a class="btn" href="https://ceocapabel.nl/" target="_blank" rel="noopener">Naar ceocapabel.nl</a>
-    </p>
+    <div class="head2">
+      <div><span class="kicker">Waar we diepgang hebben</span><h2>Vijf verticals</h2></div>
+      <p>Een vertical is een combinatie van branche en thema, met eigen kennis, key accounts en een eigen directeur. U spreekt dus meteen met een partner die uw situatie kent: van de deal tot de opvolging, en van de bank tot de raad van toezicht.</p>
+    </div>
+    <div class="vgrid" id="vgrid"></div>
   </div>
 </section>
+
+<!-- KLAAR VOOR DE TOEKOMST -->
+<section class="sec light">
+  <div class="wrap two">
+    <div>
+      <h2>Klaar voor de toekomst</h2>
+      <p style="margin-top:20px">Bij complexe trajecten rondom verbeteren, vernieuwen, transformeren hebben bedrijven en zorginstellingen behoefte aan financiële leiders die snel schakelen, structuur aanbrengen en verantwoordelijkheid nemen.</p>
+      <p>CFO Capabel levert best-in-class CFO's die strategisch denken en uitvoeren, met oog voor mens en resultaat. Zowel parttime als fulltime. Zo helpen we de financiële gezondheid en toekomstbestendigheid van uw organisatie te versterken.</p>
+    </div>
+    <div>
+      <button class="player" id="player" style="background-image:url(assets/video.jpg)" aria-label="Video afspelen: CFO Capabel in 2 minuten">
+        <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg> CFO Capabel in 2 min</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- DIENSTEN -->
+<section class="sec">
+  <div class="wrap svc">
+    <div>
+      <h2>Onze diensten</h2>
+      <p style="margin:18px 0">Waarin we uitblinken</p>
+      <a class="link" href="https://cfocapabel.nl/diensten/" target="_blank" rel="noopener">Alle diensten</a>
+    </div>
+    <div class="svc-grid" id="svc"></div>
+  </div>
+</section>
+
+<!-- WERKWIJZE -->
+<section class="sec light">
+  <div class="wrap two">
+    <div>
+      <h2>Onze werkwijze:</h2>
+      <p style="margin-top:20px">In een intakegesprek verhelderen we samen het vraagstuk van de ondernemer. Daarna volgt een persoonlijke kennismaking met een van onze 20 partners, bij voorkeur de directeur van uw vertical. In dat gesprek schetsen we de hoofdlijnen van de opdracht. Vaak start de partner met een analysefase: interviews en een grondige analyse van systemen en processen, op basis van de werkvelden van het Capabel-huis:</p>
+      <ul class="checks"><li>Klaar voor de toekomst</li><li>Financieel gezond</li><li>Organisatie op orde</li><li>In control</li></ul>
+      <p>Op basis daarvan stelt de partner samen met de opdrachtgever een concreet plan van aanpak op, met heldere prioriteiten, deadlines en deliverables. We spreken inzet en duur af. Tussentijdse evaluaties waarborgen de kwaliteit.</p>
+    </div>
+    <div><img src="assets/model.webp" alt="Het Capabel-model: in control, klaar voor de toekomst, financiën en organisatie op orde" width="1024" height="692" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- KERNWAARDEN -->
+<section class="sec">
+  <div class="wrap">
+    <h2 class="center">Kernwaarden</h2>
+    <div class="values" id="values"></div>
+  </div>
+</section>
+
+<!-- CEO CAPABEL -->
+<section class="sec dark">
+  <div class="wrap">
+    <div class="head2" style="margin-bottom:0">
+      <div><span class="kicker">Geen CFO maar een CEO nodig?</span><h2>CEO Capabel: gezond groeien</h2></div>
+      <p style="color:#bbb">Ervaren interim-directeuren, fulltime en parttime beschikbaar, die allemaal ook ervaring als CFO hebben. Zo heeft de aanpak altijd een gedegen financieel fundament.</p>
+    </div>
+    <div class="ceo">
+      <a href="https://ceocapabel.nl/" target="_blank" rel="noopener"><h3>Interim management</h3><p>Interim CEO nodig? Al vanaf één dag per week.</p></a>
+      <a href="https://ceocapabel.nl/" target="_blank" rel="noopener"><h3>Businesscoaching</h3><p>Voor leiderschapsontwikkeling, strategie en managementvraagstukken.</p></a>
+      <a href="https://ceocapabel.nl/" target="_blank" rel="noopener"><h3>Scaling Up</h3><p>Een langetermijnstrategie, vertaald naar concrete acties per kwartaal.</p></a>
+      <a href="https://ceocapabel.nl/" target="_blank" rel="noopener"><h3>Executive Search</h3><p>Leiders met visie, ervaring en de juiste vakkennis, van CEO tot C-level.</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- KLANTCASES -->
+<section class="sec light" id="klantcases">
+  <div class="wrap">
+    <div class="head2">
+      <h2>Klantcases</h2>
+      <p>Een greep uit onze succesvolle projecten. <a class="link" href="https://cfocapabel.nl/klantcases/" target="_blank" rel="noopener" style="margin-left:10px">Bekijk alle cases</a></p>
+    </div>
+    <div class="cases" id="cases"></div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="sec" id="team">
+  <div class="wrap">
+    <div class="head2">
+      <div><span class="kicker">Dit zijn onze CFO's</span><h2>Onze partners</h2></div>
+      <p>U profiteert van de collectieve kracht van 20 top-CFO's. Onze CFO's werken exclusief vanuit CFO Capabel en zijn allemaal partner. De directeuren van de verticals staan herkenbaar met hun vertical vermeld.</p>
+    </div>
+    <div class="team" id="team-grid"></div>
+    <p class="center" style="margin-top:36px"><a class="btn outline" href="https://cfocapabel.nl/ons-team/" target="_blank" rel="noopener">Meer over ons team</a></p>
+  </div>
+</section>
+
+<!-- KENNIS -->
+<section class="sec light" id="kennis">
+  <div class="wrap know">
+    <div><h3>Whitepapers</h3><ul class="arrows" id="wp"></ul><p style="margin-top:18px"><a class="link" href="https://cfocapabel.nl/whitepapers/" target="_blank" rel="noopener">Alle whitepapers</a></p></div>
+    <div><h3>Blog</h3><ul class="arrows" id="blog"></ul><p style="margin-top:18px"><a class="link" href="https://cfocapabel.nl/blog/" target="_blank" rel="noopener">Naar de blog</a></p></div>
+  </div>
+</section>
+
+<div id="cta"></div>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>CFO &amp; CEO Capabel · Verticals</span>
-    <span>Concept – inhoud ter bespreking</span>
-  </div>
-</footer>
-
-<script>
-const ICONS = {
-  chart:'<svg viewBox="0 0 24 24"><path d="M3 3h2v16h16v2H3V3zm4 12 4-4 3 3 5-6 1.5 1.3L14 17l-3-3-2.6 2.6L7 15z"/></svg>',
-  bank:'<svg viewBox="0 0 24 24"><path d="M12 2 2 7v2h20V7L12 2zM4 11v7h3v-7H4zm6.5 0v7h3v-7h-3zM17 11v7h3v-7h-3zM2 20v2h20v-2H2z"/></svg>',
-  factory:'<svg viewBox="0 0 24 24"><path d="M2 21V9l6 4V9l6 4V3h4v18H2z"/></svg>',
-  chip:'<svg viewBox="0 0 24 24"><path d="M8 4h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM3 8h2v2H3zm0 3h2v2H3zm0 3h2v2H3zm16-6h2v2h-2zm0 3h2v2h-2zm0 3h2v2h-2z"/></svg>',
-  hands:'<svg viewBox="0 0 24 24"><path d="M11 6 7.5 9.5a1.5 1.5 0 0 0 2.1 2.1L12 9.2l5 5 2-2V6h-3l-2-1.5L11 6zM2 10l3-3 3 2-4 4-2-3zm4.3 5.2L9 12.5l6.4 6.4a1.5 1.5 0 0 1-2.1 2.1l-7-5.8z"/></svg>'
-};
-
-const V = [
- {id:'pe', icon:'chart', title:'Private equity/M&A & buy-and-build', sub:'PE-huizen, M&A-boutiques, portfoliobedrijven',
-  pitch:'CFO\'s en CEO\'s die het ritme van private equity kennen: van 100-dagenplan en add-on-integratie tot exit.',
-  trekker:'Désirée van Boxtel', foto:'assets/desiree.jpg?v=2', linkedin:'https://www.linkedin.com/in/d%C3%A9sir%C3%A9e-van-boxtel-116538/',
-  intro:'Na de deal begint het echte werk. Wij leveren CFO\'s en CEO\'s die het investeringsritme van private equity kennen: 100-dagenplan, waardecreatieplan, add-on-integratie en exit-readiness.',
-  momenten:['Net overgenomen: 100-dagenplan en een rapportage op PE-niveau','Buy-and-build: integratie van add-ons in één finance-functie','Vertrek of uitval van de CFO in een portfoliobedrijf','Voorbereiding op exit: vendor due diligence en equity story','Refinanciering of dividend-recap'],
-  diensten:['Interim CFO post-deal','Fractional CFO voor kleinere portfoliobedrijven','Executive search CFO/CEO voor het portfolio','Exit-readiness-traject'],
-  ideas:[
-   {k:'Lead magnet',t:'De CFO-checklist voor de eerste 100 dagen',p:'Praktische checklist per week: cash, KPI\'s, reporting pack, bankconvenanten en team.'},
-   {k:'Scan',t:'Exit-readiness scan (15 vragen)',p:'Score op data, forecastkwaliteit, VDD-gereedheid en management. Uitkomst = gespreksopener met de investment manager.'},
-   {k:'Netwerk',t:'Ronde tafel voor operating partners',p:'Twee keer per jaar, max. 12 deelnemers, thema "Waarom buy-and-build-integraties vastlopen".'},
-   {k:'Thought leadership',t:'Benchmark: de finance-functie in het PE-portfolio',p:'Korte enquête onder portfolio-CFO\'s → jaarlijkse publicatie die PE-huizen zelf willen delen.'}
-  ],
-  scan:['Is uw bedrijf de afgelopen 2 jaar overgenomen of heeft het een add-on gedaan?','Kost de maandrapportage meer dan 10 werkdagen?','Draaien de overgenomen bedrijven nog op eigen systemen?','Staat er binnen 3 jaar een exit of herfinanciering gepland?','Is er twijfel of de huidige CFO de volgende fase aankan?']},
-
- {id:'herstructurering', icon:'bank', title:'Herstructurering & financiers', sub:'Banken (bijzonder beheer), alternatieve financiers, turnaround',
-  pitch:'Rust, cijfers en een geloofwaardig herstelplan als de bank meekijkt. Wij kennen beide kanten van de tafel.',
-  trekker:'Victor Verstappen', foto:'assets/victor.jpg?v=2', linkedin:'https://www.linkedin.com/in/victor-verstappen-b98b951/',
-  intro:'Als de bank meekijkt, telt elke week. Onze partners kennen beide kanten van de tafel en brengen rust, cijfers en een geloofwaardig herstelplan waar financier en aandeelhouder op kunnen bouwen.',
-  momenten:['Convenantbreuk of overdracht naar bijzonder beheer','Liquiditeitskrapte: 13-wekenprognose nodig','Een financier eist versterking van het management (CRO/CFO)','WHOA-traject of herfinanciering','Doorstart of carve-out na herstructurering'],
-  diensten:['Interim CFO/CRO in distressed situaties','Onafhankelijke business review voor financiers','Herstelplan en 13-weeks cashflow','Executive search na de turnaround'],
-  ideas:[
-   {k:'Tool',t:'13-wekenliquiditeitsprognose (template)',p:'Gratis download in het format dat bijzonder beheer verwacht. Laagdrempelig en direct bruikbaar.'},
-   {k:'Gids',t:'"Uw bedrijf staat onder bijzonder beheer. Wat nu?"',p:'Korte gids voor de DGA: wat de bank verwacht, welke termijnen er gelden en welke fouten u moet vermijden.'},
-   {k:'Partnerschap',t:'Kennissessie voor bijzonder beheer-teams',p:'In-house sessie bij banken/financiers: "Wanneer zet je een interim CFO in en wat levert het op?" Zo bouwt u een directe dealflow op.'},
-   {k:'Signalering',t:'Early-warning-checklist voor accountants',p:'Co-branded met accountantskantoren, die vaak als eersten zien dat een klant in de problemen komt.'}
-  ],
-  scan:['Zijn er convenanten (bijna) doorbroken in de afgelopen 12 maanden?','Is er een liquiditeitsprognose van minimaal 13 weken vooruit?','Heeft de bank om extra informatie of een herstelplan gevraagd?','Daalt de marge al twee jaar op rij?','Is er onvoldoende financiële capaciteit om dit naast de dagelijkse operatie te doen?'],
-  invert:[1]},
-
- {id:'familie', icon:'factory', title:'Familiebedrijven & industrie', sub:'incl. food',
-  img:'assets/team.webp', pitch:'Opvolging, governance en verkoop: ons grootste team partners met diepgang in familiebedrijven.',
-  trekker:'Jos Weijmer', foto:'assets/jos.jpg?v=2', linkedin:'https://www.linkedin.com/in/jos-weijmer-4506156/',
-  intro:'Familiebedrijven denken in generaties, maar de financiële sturing moet vaak een stap mee groeien. Wij helpen met opvolging, het professionaliseren van governance en een zorgvuldige verkoop, met respect voor wat er is opgebouwd.',
-  momenten:['Opvolging: de volgende generatie of een externe CEO/CFO','Eerste RvC/RvA instellen of professionaliseren','Verkoop aan strategische koper of PE','Groei vraagt om ERP, kostprijsinzicht en planning','Food & industrie: druk op marge door grondstof-, energie- en loonkosten'],
-  diensten:['Parttime/fractional CFO','Interim CEO bij opvolging','Begeleiding verkoopgereedheid','Search voor directie en RvC/RvA'],
-  ideas:[
-   {k:'Lead magnet',t:'Opvolgingskompas',p:'Stappenplan in 5 fasen, van "eerste gesprek aan de keukentafel" tot overdracht. Met financiële en governance-checkpoints.'},
-   {k:'Event',t:'Familiebedrijven-ontbijt per regio',p:'Kleinschalig, met een ondernemer die vertelt over een geslaagde opvolging of verkoop. Partner als gastheer.'},
-   {k:'Branche',t:'Food-margemonitor',p:'Kwartaalupdate over kostprijsdrivers (grondstoffen, energie, cao) en wat CFO\'s eraan doen. Goed te verspreiden via brancheverenigingen.'},
-   {k:'Verhalen',t:'Videoreeks "Aan tafel met..."',p:'Korte interviews met familieondernemers en hun CFO. Authentiek en goed deelbaar op LinkedIn.'}
-  ],
-  scan:['Is de DGA ouder dan 55 zonder vastgelegd opvolgingsplan?','Ontbreekt een onafhankelijke RvC of RvA?','Is de kostprijs per product of klant onvoldoende inzichtelijk?','Wordt een verkoop of overdracht binnen 5 jaar overwogen?','Is de financiële functie vooral administratief (geen sparringpartner)?']},
-
- {id:'tech', icon:'chip', title:'Tech & life sciences', sub:'ICT, deep tech, biotech, scale-ups',
-  pitch:'Van software tot biotech: funding rounds, runway en investor reporting, met een stevige verbinding met PE en venture capital.',
-  trekker:'Arjan Toor', foto:'assets/arjan.jpg', linkedin:'https://www.linkedin.com/in/arjan-toor-a524a98/',
-  intro:'Scale-ups groeien vaak sneller dan hun finance-functie. Wij leveren CFO\'s die funding rounds, investor reporting, runwaymanagement en subsidies kennen, zodat de founders zich op product en markt kunnen richten.',
-  momenten:['Voorbereiding op Series A/B of een venture debt-ronde','Runway < 18 maanden en burn moet omlaag','Investeerders vragen om professionele rapportage en board packs','Subsidies en regelingen (WBSO, Innovatiekrediet, EU) optimaliseren','Van founder-led naar professionele directie'],
-  diensten:['Fractional CFO voor scale-ups','Interim CFO rond een funding round','Data room en due diligence','Search CFO/COO/CEO'],
-  ideas:[
-   {k:'Tool',t:'Runway- en burn-calculator',p:'Interactieve tool op de website: hoeveel maanden heeft u nog, en wat gebeurt er bij scenario\'s?'},
-   {k:'Lead magnet',t:'"Is uw finance-functie Series A-ready?"',p:'Checklist met de 20 punten waar investeerders in de due diligence naar kijken.'},
-   {k:'Partnerschap',t:'Office hours bij incubators en VC\'s',p:'Maandelijks een vast uur "Ask the CFO" bij bijvoorbeeld een universitaire incubator of VC-fonds. Zo bouwt u zichtbaarheid op in het hele portfolio.'},
-   {k:'Content',t:'SaaS- en biotech-metrics uitgelegd',p:'Korte reeks over ARR, NRR en CAC-payback, en voor life sciences over mijlpaalfinanciering en R&D-capitalisatie.'}
-  ],
-  scan:['Wordt er binnen 12 maanden een financieringsronde gepland?','Is de runway korter dan 18 maanden?','Doet een founder of office manager nu de finance?','Vragen investeerders om een betere rapportage of KPI-set?','Worden subsidieregelingen niet of maar deels benut?']},
-
- {id:'zorg', icon:'hands', title:'Diensten, zorg & maatschappij', sub:'zorg, zakelijke dienstverlening, wonen, onderwijs',
-  pitch:'Partners die zelf toezichthouder zijn, dus ook de natuurlijke partner voor board search.',
-  trekker:'Richard Bot', foto:'assets/richard.jpg', linkedin:'https://www.linkedin.com/in/richardbot1/',
-  intro:'In zorg, wonen en onderwijs gaan financiële gezondheid en maatschappelijke opgave hand in hand. Onze partners kennen de sector van binnenuit, ook vanuit hun eigen rol als toezichthouder.',
-  momenten:['Tekorten, krappe arbeidsmarkt en druk op tarieven','Fusie of samenwerking tussen instellingen','Vacature in de raad van bestuur of raad van toezicht','Woningcorporaties: investeringsopgave versus financiële ratio\'s','Zakelijke dienstverlening: van partnership naar professionele organisatie'],
-  diensten:['Interim bestuurder/CFO','Board search RvT/RvC','Zelfevaluatie en governance-review','Financiële meerjarenstrategie'],
-  ideas:[
-   {k:'Board search',t:'Toezichthoudersnetwerk & vacaturebank',p:'Een eigen pool van kandidaat-toezichthouders. Partners met toezichtrollen zijn ambassadeur en signaleren vacatures vroeg.'},
-   {k:'Lead magnet',t:'Handreiking zelfevaluatie RvT',p:'Praktisch format voor de jaarlijkse zelfevaluatie volgens de governancecodes in zorg, wonen en onderwijs.'},
-   {k:'Event',t:'Masterclass "Financieel toezicht voor niet-financials"',p:'Voor toezichthouders zonder financiële achtergrond. Dit bouwt vertrouwen en een relatie op met de hele raad.'},
-   {k:'Analyse',t:'Jaarverslagen-scan per sector',p:'Een jaarlijkse analyse van openbare jaarverslagen (zorg, corporaties) met een benchmark. Geeft een gerichte reden om contact op te nemen.'}
-  ],
-  scan:['Komt er binnen 2 jaar een zetel vrij in de RvB of RvT/RvC?','Is het financiële resultaat het afgelopen jaar negatief geweest?','Staat er een fusie, samenwerking of grote investering op de agenda?','Ontbreekt er financiële expertise in de raad van toezicht?','Is de laatste externe governance-evaluatie langer dan 3 jaar geleden?']}
-];
-
-const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
-const initials = n => n.split(' ').filter(w=>/^[A-ZÉ]/.test(w)).map(w=>w[0]).slice(0,2).join('');
-
-document.getElementById('verticals').innerHTML = V.map(v=>`
-  <a class="card" href="#${v.id}">
-    <div class="ico">${ICONS[v.icon]}</div>
-    <h3>${esc(v.title)}</h3>
-    <div class="sub">${esc(v.sub)}</div>
-    <p>${esc(v.pitch)}</p>
-    <div class="tr trp"><img src="${v.foto}" alt="" loading="lazy"><div>Verantwoordelijke<b>${esc(v.trekker)}</b></div></div>
-  </a>`).join('');
-
-document.getElementById('sections').innerHTML = V.map(v=>`
-<section class="v" id="${v.id}">
-  <div class="wrap">
-    <div class="vhead"><div class="ico">${ICONS[v.icon]}</div>
-      <div><h2>${esc(v.title)}</h2><div style="color:var(--muted);font-style:italic">${esc(v.sub)}</div></div>
-    </div>
-    <p class="lead">${esc(v.intro)}</p>
-    <div class="cols">
-      <div>
-        <div class="block"><h4>Herkenbare momenten</h4>
-          <ul class="ticks">${v.momenten.map(m=>`<li>${esc(m)}</li>`).join('')}</ul></div>
-        <div class="block"><h4>Wat wij inzetten</h4>
-          <div class="tags">${v.diensten.map(d=>`<span class="tag">${esc(d)}</span>`).join('')}</div></div>
-        <div class="block"><h4>Kennis &amp; content</h4>
-          <div class="content-ideas">${v.ideas.map(i=>`<div class="idea"><div class="k">${esc(i.k)}</div><div class="t">${esc(i.t)}</div><p>${esc(i.p)}</p></div>`).join('')}</div></div>
-      </div>
-      <div>
-        ${v.img?`<img class="vimg" src="${v.img}" alt="Partner van CFO Capabel op de werkvloer" loading="lazy">`:''}
-        <div class="scan" data-v="${v.id}">
-          <h3>Quickscan: is dit uw situatie?</h3>
-          <p style="margin:0 0 8px;color:var(--muted);font-size:.92rem">5 vragen, 30 seconden. Uw antwoorden worden niet opgeslagen.</p>
-          ${v.scan.map((q,i)=>`<div class="q"><span>${esc(q)}</span><div class="yn" data-i="${i}"><button type="button" data-a="1">Ja</button><button type="button" data-a="0">Nee</button></div></div>`).join('')}
-          <div class="result"><b class="rt"></b><div class="meter"><i></i></div><div class="rp"></div>
-            <a class="btn" style="margin-top:12px" href="#contact">Spreek ${esc(v.trekker.split(' ')[0])}</a></div>
-        </div>
-        <div class="trekker"><div class="avatar"><img src="${v.foto}" alt="${esc(v.trekker)}" loading="lazy"></div>
-          <div><small>Verantwoordelijke voor deze vertical</small><b>${esc(v.trekker)}</b>${v.linkedin?`<a class="li" href="${v.linkedin}" target="_blank" rel="noopener">LinkedIn-profiel</a>`:''}</div></div>
-      </div>
-    </div>
-  </div>
-</section>`).join('');
-
-// Quickscan (in-memory, geen opslag)
-document.querySelectorAll('.scan').forEach(scan=>{
-  const v = V.find(x=>x.id===scan.dataset.v);
-  const ans = {};
-  scan.addEventListener('click',e=>{
-    const b = e.target.closest('button[data-a]'); if(!b) return;
-    const grp = b.parentElement, i = +grp.dataset.i;
-    grp.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
-    let a = +b.dataset.a;
-    if (v.invert && v.invert.includes(i)) a = 1-a; // "nee" is het risicosignaal
-    ans[i] = a;
-    const n = Object.keys(ans).length, score = Object.values(ans).reduce((s,x)=>s+x,0);
-    const res = scan.querySelector('.result');
-    if (n < v.scan.length) { res.classList.remove('show'); return; }
-    res.classList.add('show');
-    res.querySelector('.meter i').style.width = (score/v.scan.length*100)+'%';
-    let t,p;
-    if (score>=4){t='Hoge urgentie';p='Er spelen meerdere signalen tegelijk. Een kort gesprek met een partner die dit vaker heeft gedaan, helpt om de prioriteiten scherp te krijgen.';}
-    else if (score>=2){t='Aandacht gewenst';p='Er zijn duidelijke aanknopingspunten. Een parttime of fractional CFO kan hier vaak snel overzicht brengen.';}
-    else {t='Weinig signalen';p='Op dit moment lijkt er weinig acuut te spelen. Houd de checkpunten periodiek in de gaten.';}
-    res.querySelector('.rt').textContent = `${t} (${score} van ${v.scan.length})`;
-    res.querySelector('.rp').textContent = p;
-  });
-});
-
-// Video: laad YouTube pas na klik (privacy-vriendelijk, geen cookies vooraf)
-document.getElementById('player').addEventListener('click',function(){
-  this.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/vvrA0Bx3Rmk?autoplay=1&rel=0" title="CFO Capabel video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
-  this.style.cursor='default';
-},{once:true});
-</script>
+<div id="site-footer"></div>
 </body>
 </html>
