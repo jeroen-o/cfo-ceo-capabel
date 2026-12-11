@@ -131,7 +131,7 @@ const TEAM = [
 
 const WHITEPAPERS = [
  ['De Fractional CFO','/whitepaper/de-fractional-cfo/'],
- ['De Change Financial Officer','/whitepaper/de-change-financial-officer/'],
+ ['De Chief Financial Officer','/whitepaper/de-change-financial-officer/'],
  ['Changemanagement','/whitepaper/changemanagement/'],
  ['Waarom een datagedreven strategie beter werkt dan de onderbuik van de ondernemer!','/whitepaper/waarom-een-datagedreven-strategie-beter-werkt-dan-de-onderbuik-van-de-ondernemer/'],
  ['Private Equity in de zorg: een levensvatbaar plan?','/whitepaper/private-equity-in-de-zorg-een-levensvatbaar-plan/']
@@ -159,7 +159,7 @@ function header(){
   const page = document.body.dataset.page;
   return `
 <div class="topbar"><div class="wrap">
-  <div class="left">Vraag onze whitepaper 'De Change Financial Officer' aan. <a href="${CFO}/whitepaper/de-change-financial-officer/" target="_blank" rel="noopener">Aanvragen</a></div>
+  <div class="left">Vraag onze whitepaper 'De Chief Financial Officer' aan. <a href="${CFO}/whitepaper/de-change-financial-officer/" target="_blank" rel="noopener">Aanvragen</a></div>
 </div></div>
 <header class="hdr"><div class="wrap">
   <a class="logo" href="index.html"><img src="assets/logo-cfo-ceo.svg" alt="CFO – CEO Capabel" width="100" height="70"></a>
@@ -169,9 +169,9 @@ function header(){
     </div></div>
     <div class="dd"><button type="button" aria-haspopup="true">Diensten</button><div class="menu">
       ${DIENSTEN.map(d=>`<a href="${CFO}/dienst/${d.slug}/" target="_blank" rel="noopener">${esc(d.t)}</a>`).join('')}
-      <a href="${CFO}/change-financial-officer/" target="_blank" rel="noopener">Change Financial Officer</a>
+      <a href="${CFO}/change-financial-officer/" target="_blank" rel="noopener">Chief Financial Officer</a>
     </div></div>
-    <a href="${CFO}/change-financial-officer/" target="_blank" rel="noopener">Change Financial Officer</a>
+    <a href="${CFO}/change-financial-officer/" target="_blank" rel="noopener">Chief Financial Officer</a>
     <a href="index.html#klantcases">Klantcases</a>
     <a href="index.html#kennis">Whitepapers</a>
     <a href="${CFO}/blog/" target="_blank" rel="noopener">Blog</a>
@@ -263,7 +263,7 @@ function renderHome(){
   set('#vgrid', VERTICALS.map(vCard).join(''));
   set('#svc', DIENSTEN.map(d=>`
     <a class="svc-item" href="${CFO}/dienst/${d.slug}/" target="_blank" rel="noopener">${LINE[d.ico]}<h3>${esc(d.t)}</h3><p>${esc(d.p)}</p></a>`).join('')
-    + `<a class="svc-item" href="${CFO}/change-financial-officer/" target="_blank" rel="noopener">${LINE.rocket}<h3>Change Financial Officer</h3><p>Financiële regie in tijden van transitie: de CFO die verder kijkt dan de cijfers.</p></a>`);
+    + `<a class="svc-item" href="${CFO}/change-financial-officer/" target="_blank" rel="noopener">${LINE.rocket}<h3>Chief Financial Officer</h3><p>Financiële regie in tijden van transitie: de CFO die verder kijkt dan de cijfers.</p></a>`);
   set('#values', WAARDEN.map(w=>`<div>${LINE[w.ico]}<h3>${esc(w.t)}</h3><p>${esc(w.p)}</p></div>`).join(''));
   set('#cases', CASES.map(c=>`
     <a class="case" href="${CFO}${c.url}" target="_blank" rel="noopener">
