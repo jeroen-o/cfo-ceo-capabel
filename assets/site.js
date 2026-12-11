@@ -113,12 +113,12 @@ const WAARDEN = [
 ];
 
 const CASES = [
- {logo:'aqualiner.png', t:'Interim CFO: van onrust naar rust en stabiliteit – Aqualiner', p:'Aqualiner kampte met oplopende verliezen en interne onrust. CFO Capabel bracht rust en stuurde richting break-even.', url:'/klantcase/van-onrust-naar-rust-en-stabiliteit-aqualiner/'},
- {logo:'countus.webp', t:'CFO-begeleiding: van tegenvallend resultaat naar sterker rendement – Countus', p:'Countus Accountants wilde het rendement verbeteren en de organisatie stroomlijnen. CFO Capabel begeleidde de transformatie richting 2030.', url:'/klantcase/van-tegenvallend-resultaat-naar-sterker-rendement-countus/'},
- {logo:'karhof.png', t:'Interim CEO/COO: opnieuw uitgevonden, de weg naar duurzaam rendement – Karhof', p:'Na een overname kampte Karhof met instabiliteit. Als CEO/COO bracht CFO Capabel rust, richting en zichtbaar financieel herstel.', url:'/klantcase/karhof-opnieuw-uitgevonden-de-weg-naar-duurzaam-rendement/'},
- {logo:'henkscholten.jpg', t:'Interim CFO: buy-and-build fase gerealiseerd, omzet verdubbeld – Henk Scholten', p:'Henk Scholten Volvo wilde groeien via buy-and-build. CFO Capabel professionaliseerde Finance en begeleidde overnames.', url:'/klantcase/buy-and-build-fase-gerealiseerd-omzet-verdubbeld-henk-scholten/'},
- {logo:'kiremko.jpg', t:'Interim CFO: van een gebrekkige SAP-implementatie naar verkoopklaar – Kiremko', p:'Kiremko groeide sterk, maar de SAP-implementatie faalde. CFO Capabel loste dit op en maakte het bedrijf verkoopklaar.', url:'/klantcase/van-een-gebrekkige-sap-implementatie-naar-verkoopklaar/'},
- {logo:'wepublic.svg', t:'Van versnipperde rapportages naar structurele grip op finance – WePublic', p:'Na een overname had WePublic grip nodig op finance. Een parttime CFO bracht structuur, tools en betere rapportages.', url:'/klantcase/van-versnipperde-rapportages-naar-structurele-grip-op-finance-wepublic/'}
+ {logo:'aqualiner.png', t:'Interim CFO: van onrust naar rust en stabiliteit – Aqualiner', p:'Aqualiner kampte met oplopende verliezen en interne onrust. CFO Capabel bracht rust en stuurde richting break-even.', url:'klantcase/van-onrust-naar-rust-en-stabiliteit-aqualiner/'},
+ {logo:'countus.webp', t:'CFO-begeleiding: van tegenvallend resultaat naar sterker rendement – Countus', p:'Countus Accountants wilde het rendement verbeteren en de organisatie stroomlijnen. CFO Capabel begeleidde de transformatie richting 2030.', url:'klantcase/van-tegenvallend-resultaat-naar-sterker-rendement-countus/'},
+ {logo:'karhof.png', t:'Interim CEO/COO: opnieuw uitgevonden, de weg naar duurzaam rendement – Karhof', p:'Na een overname kampte Karhof met instabiliteit. Als CEO/COO bracht CFO Capabel rust, richting en zichtbaar financieel herstel.', url:'klantcase/karhof-opnieuw-uitgevonden-de-weg-naar-duurzaam-rendement/'},
+ {logo:'henkscholten.jpg', t:'Interim CFO: buy-and-build fase gerealiseerd, omzet verdubbeld – Henk Scholten', p:'Henk Scholten Volvo wilde groeien via buy-and-build. CFO Capabel professionaliseerde Finance en begeleidde overnames.', url:'klantcase/buy-and-build-fase-gerealiseerd-omzet-verdubbeld-henk-scholten/'},
+ {logo:'kiremko.jpg', t:'Interim CFO: van een gebrekkige SAP-implementatie naar verkoopklaar – Kiremko', p:'Kiremko groeide sterk, maar de SAP-implementatie faalde. CFO Capabel loste dit op en maakte het bedrijf verkoopklaar.', url:'klantcase/van-een-gebrekkige-sap-implementatie-naar-verkoopklaar/'},
+ {logo:'wepublic.svg', t:'Van versnipperde rapportages naar structurele grip op finance – WePublic', p:'Na een overname had WePublic grip nodig op finance. Een parttime CFO bracht structuur, tools en betere rapportages.', url:'klantcase/van-versnipperde-rapportages-naar-structurele-grip-op-finance-wepublic/'}
 ];
 
 const TEAM = [
@@ -130,18 +130,18 @@ const TEAM = [
 ];
 
 const WHITEPAPERS = [
- ['De Fractional CFO','/whitepaper/de-fractional-cfo/'],
- ['De Chief Financial Officer','/whitepaper/de-change-financial-officer/'],
- ['Changemanagement','/whitepaper/changemanagement/'],
- ['Waarom een datagedreven strategie beter werkt dan de onderbuik van de ondernemer!','/whitepaper/waarom-een-datagedreven-strategie-beter-werkt-dan-de-onderbuik-van-de-ondernemer/'],
- ['Private Equity in de zorg: een levensvatbaar plan?','/whitepaper/private-equity-in-de-zorg-een-levensvatbaar-plan/']
+ ['De Fractional CFO','whitepaper/de-fractional-cfo/'],
+ ['De Chief Financial Officer','whitepaper/de-change-financial-officer/'],
+ ['Changemanagement','whitepaper/changemanagement/'],
+ ['Waarom een datagedreven strategie beter werkt dan de onderbuik van de ondernemer!','whitepaper/waarom-een-datagedreven-strategie-beter-werkt-dan-de-onderbuik-van-de-ondernemer/'],
+ ['Private Equity in de zorg: een levensvatbaar plan?','whitepaper/private-equity-in-de-zorg-een-levensvatbaar-plan/']
 ];
 const BLOGS = [
- ['Bedrijfsintegratie na bedrijfsovername','/bedrijfsintegratie-na-bedrijfsovername/'],
- ['Kent u de cijfers nog nu uw organisatie groeit?','/kent-u-de-cijfers-nog-nu-uw-organisatie-groeit/'],
- ['Drie zaken die goed draaiende bedrijven op orde hebben','/drie-zaken-die-goed-draaiende-bedrijven-op-orde-hebben/'],
- ['Waarom de fractional CFO snel populairder wordt','/waarom-de-fractional-cfo-snel-populairder-wordt/'],
- ['Bedrijfsintegratie? Deze checklist helpt u op weg','/bedrijfsintegratie-deze-checklist-helpt-u-op-weg/']
+ ['Bedrijfsintegratie na bedrijfsovername','bedrijfsintegratie-na-bedrijfsovername/'],
+ ['Kent u de cijfers nog nu uw organisatie groeit?','kent-u-de-cijfers-nog-nu-uw-organisatie-groeit/'],
+ ['Drie zaken die goed draaiende bedrijven op orde hebben','drie-zaken-die-goed-draaiende-bedrijven-op-orde-hebben/'],
+ ['Waarom de fractional CFO snel populairder wordt','waarom-de-fractional-cfo-snel-populairder-wordt/'],
+ ['Bedrijfsintegratie? Deze checklist helpt u op weg','bedrijfsintegratie-deze-checklist-helpt-u-op-weg/']
 ];
 
 const KLANTLOGO = ["Europarcs.webp", "Maxilia-groot.webp", "Nebig_logo.webp", "amarna-1.webp", "asbeter.webp", "asci.webp", "cargo-control-company.webp", "club-logistic-services.webp", "countus.webp", "damen-logo-300x56-1.webp", "dgpress.webp", "dianet.webp", "dyanix.webp", "eyra-leap.webp", "fonteyn.webp", "hca.webp", "karhof.webp", "kendrion.webp", "kiremko-1.webp", "lemtech.webp", "liante-zorggroep.webp", "mams.webp", "meander.webp", "microfix.webp", "mixmasters.webp", "nenspower.webp", "nictiz.webp", "nieuw-unicum.webp", "ooc.webp", "perpetual.webp", "pleco.webp", "pro-groep.webp", "prokino.webp", "pservices.webp", "rabelink.webp", "result-laboratorium.webp", "ruma.webp", "speakup.webp", "sra.webp", "timon.webp", "u-center.webp", "vanderheijden.webp", "vandoorne.webp", "vbt.webp", "vorm.webp", "wattlab.webp", "wepublic-1.webp", "zlm.webp", "zorggroep-almere.webp"];
@@ -150,7 +150,9 @@ const KLANTLOGO = ["Europarcs.webp", "Maxilia-groot.webp", "Nebig_logo.webp", "a
 const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const $ = s => document.querySelector(s);
 const set = (sel, html) => { const el = $(sel); if (el) el.innerHTML = html; };
-const vUrl = v => `${v.id}.html`;
+const R = (document.currentScript && document.currentScript.src) ? document.currentScript.src.replace(/assets\/site\.js.*$/,'') : '';
+const L = p => R + p;                       // link naar pagina binnen de site
+const vUrl = v => L(`${v.id}.html`);
 const leadOf = name => VERTICALS.find(v => v.lead === name);
 const role = v => 'Directeur ' + v.title;
 
@@ -159,25 +161,31 @@ function header(){
   const page = document.body.dataset.page;
   return `
 <div class="topbar"><div class="wrap">
-  <div class="left">Vraag onze whitepaper 'De Chief Financial Officer' aan. <a href="${CFO}/whitepaper/de-change-financial-officer/" target="_blank" rel="noopener">Aanvragen</a></div>
+  <div class="left">Lees onze whitepaper 'De Chief Financial Officer'. <a href="${L('whitepaper/de-change-financial-officer/')}">Bekijken</a></div>
 </div></div>
 <header class="hdr"><div class="wrap">
-  <a class="logo" href="index.html"><img src="assets/logo-cfo-ceo.svg" alt="CFO – CEO Capabel" width="100" height="70"></a>
+  <a class="logo" href="${L('')}"><img src="${L('assets/logo-cfo-ceo.svg')}" alt="CFO &amp; CEO Capabel" width="100" height="70"></a>
   <nav class="nav" id="nav" aria-label="Hoofdmenu">
     <div class="dd"><button type="button" aria-haspopup="true">Verticals</button><div class="menu">
       ${VERTICALS.map(v=>`<a href="${vUrl(v)}"${page===v.id?' class="active"':''}>${esc(v.short)}</a>`).join('')}
     </div></div>
     <div class="dd"><button type="button" aria-haspopup="true">Diensten</button><div class="menu">
-      ${DIENSTEN.map(d=>`<a href="${CFO}/dienst/${d.slug}/" target="_blank" rel="noopener">${esc(d.t)}</a>`).join('')}
-      <a href="${CFO}/change-financial-officer/" target="_blank" rel="noopener">Chief Financial Officer</a>
+      ${DIENSTEN.map(d=>`<a href="${L('dienst/'+d.slug+'/')}">${esc(d.t)}</a>`).join('')}
+      <a href="${L('chief-financial-officer/')}">Chief Financial Officer</a>
+      <a href="${L('chief-executive-officer/')}">Chief Executive Officer</a>
+      <a href="${L('diensten/')}">Alle diensten</a>
     </div></div>
-    <a href="${CFO}/change-financial-officer/" target="_blank" rel="noopener">Chief Financial Officer</a>
-    <a href="index.html#klantcases">Klantcases</a>
-    <a href="index.html#kennis">Whitepapers</a>
-    <a href="${CFO}/blog/" target="_blank" rel="noopener">Blog</a>
-    <a href="index.html#team">Team</a>
-    <a href="index.html#contact">Contact</a>
-    <div class="hbtns"><a class="obtn" href="https://rvacapabel.nl" target="_blank" rel="noopener">RVA nodig?</a><span>of</span><a class="obtn" href="${CEO}" target="_blank" rel="noopener">CEO nodig?</a></div>
+    <a href="${L('chief-financial-officer/')}">Chief Financial Officer</a>
+    <a href="${L('chief-executive-officer/')}">Chief Executive Officer</a>
+    <a href="${L('klantcases/')}">Klantcases</a>
+    <div class="dd"><button type="button" aria-haspopup="true">Kennis</button><div class="menu">
+      <a href="${L('whitepapers/')}">Whitepapers</a>
+      <a href="${L('blog/')}">Blog</a>
+      <a href="${L('kennisbank/')}">Kennisbank</a>
+    </div></div>
+    <a href="${L('ons-team/')}">Team</a>
+    <a href="${L('contact/')}">Contact</a>
+    <div class="hbtns"><a class="obtn" href="${L('chief-executive-officer/')}">CEO nodig?</a></div>
   </nav>
   <button class="burger" id="burger" aria-label="Menu openen" aria-expanded="false"><span></span></button>
 </div></header>`;
@@ -186,16 +194,17 @@ const FI = {
   home:'<svg viewBox="0 0 24 24"><path d="M3 21V9l5-4 5 4v12H3zm2-2h2v-4h2v4h2v-9L8 7.5 5 10zM15 21V11h6v10z"/></svg>',
   phone:'<svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11 11 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg>',
   mail:'<svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zm2 2v.5l7 4.5 7-4.5V7zm0 2.9V17h14V9.9l-7 4.5z"/></svg>',
-  kvk:'<svg viewBox="0 0 24 24"><path d="M3 6h7l2 2h9v11H3zm2 4v7h14v-7z"/></svg>'
+  kvk:'<svg viewBox="0 0 24 24"><path d="M3 6h7l2 2h9v11H3zm2 4v7h14v-7z"/></svg>',
+  wa:'<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.2-.2-.5-.3z"/></svg>'
 };
 function footer(){
   return `
 <footer class="ftr"><div class="wrap">
   <div class="cols">
     <div>
-      <img class="lw" src="assets/logo-cfo-ceo-wit.svg" alt="CFO – CEO Capabel" width="160" height="112">
-      <p style="color:#d0d0d0">CFO Capabel helpt bedrijven en zorginstellingen met het verbeteren van de financiële gezondheid en toekomstbestendigheid door inzet van betrokken CFO's, parttime en fulltime.</p>
-      <a class="afspraak" href="index.html#contact">→ Maak een afspraak</a>
+      <img class="lw" src="${L('assets/logo-cfo-ceo-wit.svg')}" alt="CFO &amp; CEO Capabel" width="160" height="112">
+      <p style="color:#d0d0d0">CFO &amp; CEO Capabel helpt bedrijven en zorginstellingen met het verbeteren van de financiële gezondheid en toekomstbestendigheid door inzet van betrokken CFO's en CEO's, parttime en fulltime.</p>
+      <a class="afspraak" href="${L('contact/')}">→ Maak een afspraak</a>
       <ul class="contactlist">
         <li>${FI.home}De Helling 6, 3911 VA Rhenen</li>
         <li>${FI.phone}<a href="tel:+31646978478">06-46978478</a></li>
@@ -203,16 +212,17 @@ function footer(){
         <li>${FI.kvk}KvK: 70258201</li>
       </ul>
     </div>
-    <div><h4>Verticals</h4><ul>${VERTICALS.map(v=>`<li><a href="${vUrl(v)}">${esc(v.short)}</a></li>`).join('')}</ul></div>
-    <div><h4>Diensten</h4><ul>${DIENSTEN.map(d=>`<li><a href="${CFO}/dienst/${d.slug}/" target="_blank" rel="noopener">${esc(d.t)}</a></li>`).join('')}</ul>
-      <h4 style="margin-top:26px">Over ons</h4><ul>
-      <li><a href="index.html#team">Team</a></li><li><a href="index.html#klantcases">Klantcases</a></li><li><a href="${CFO}/kennisbank/" target="_blank" rel="noopener">Kennisbank</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+    <div><h4>Verticals</h4><ul>${VERTICALS.map(v=>`<li><a href="${vUrl(v)}">${esc(v.short)}</a></li>`).join('')}</ul>
+      <h4 style="margin-top:26px">Diensten</h4><ul>${DIENSTEN.map(d=>`<li><a href="${L('dienst/'+d.slug+'/')}">${esc(d.t)}</a></li>`).join('')}
+      <li><a href="${L('chief-financial-officer/')}">Chief Financial Officer</a></li><li><a href="${L('chief-executive-officer/')}">Chief Executive Officer</a></li></ul></div>
+    <div><h4>Over ons</h4><ul>
+      <li><a href="${L('ons-team/')}">Team</a></li><li><a href="${L('klantcases/')}">Klantcases</a></li><li><a href="${L('whitepapers/')}">Whitepapers</a></li><li><a href="${L('blog/')}">Blog</a></li><li><a href="${L('kennisbank/')}">Kennisbank</a></li><li><a href="${L('contact/')}">Contact</a></li></ul>
       <a class="fli" href="https://www.linkedin.com/company/cfo-capabel/" target="_blank" rel="noopener" aria-label="CFO Capabel op LinkedIn">${ICONS.li}</a></div>
-    <div><h4>Whitepapers</h4><ul class="arrows">${WHITEPAPERS.map(w=>`<li style="border-color:#222"><a href="${CFO}${w[1]}" target="_blank" rel="noopener" style="color:#a7a7a7">${esc(w[0])}</a></li>`).join('')}</ul>
-      <p style="margin-top:26px;display:flex;align-items:center;gap:14px;color:#d0d0d0">CFO Capabel ondersteunt: <img src="assets/mercyships.png" alt="Mercy Ships" style="height:52px;width:auto"></p></div>
+    <div><h4>Whitepapers</h4><ul class="arrows">${WHITEPAPERS.map(w=>`<li style="border-color:#222"><a href="${L(w[1])}" style="color:#a7a7a7">${esc(w[0])}</a></li>`).join('')}</ul>
+      <p style="margin-top:26px;display:flex;align-items:center;gap:14px;color:#d0d0d0">CFO Capabel ondersteunt: <img src="${L('assets/mercyships.png')}" alt="Mercy Ships" style="height:52px;width:auto"></p></div>
   </div>
-  <div class="bottom"><span>Copyright © ${new Date().getFullYear()} CFO Capabel</span>
-    <span><a href="${CFO}/privacyverklaring/" target="_blank" rel="noopener">Privacyverklaring</a> · <a href="${CFO}/wp-content/uploads/2025/10/Algemene-voorwaarden-CFO-Capabel-V251001.pdf" target="_blank" rel="noopener">Algemene voorwaarden</a></span></div>
+  <div class="bottom"><span>Copyright © ${new Date().getFullYear()} CFO &amp; CEO Capabel</span>
+    <span><a href="${L('privacyverklaring/')}">Privacyverklaring</a> · <a href="${L('assets/files/Algemene-voorwaarden-CFO-Capabel-V251001.pdf')}">Algemene voorwaarden</a></span></div>
 </div></footer>`;
 }
 
@@ -225,11 +235,11 @@ function ctaBlock(v){
     <h2>Verandering begint met een gesprek</h2>
     <p class="lead" style="margin-top:16px;opacity:.95">${v
       ? `Herkent u uw situatie? Neem contact op met ${esc(v.lead)}, ${esc(role(v).replace(/^D/,'d'))}, voor een vrijblijvende kennismaking.`
-      : 'Weten wat een Capabele CFO voor uw onderneming kan betekenen? Neem contact op voor een vrijblijvende kennismaking. In geval van urgentie kunnen we meestal binnen twee weken iemand inzetten.'}</p>
-    <p style="margin-top:22px"><a class="btn white" href="${CFO}/contact/" target="_blank" rel="noopener">Naar het contactformulier</a></p>
+      : 'Weten wat een Capabele CFO of CEO voor uw onderneming kan betekenen? Neem contact op voor een vrijblijvende kennismaking. In geval van urgentie kunnen we meestal binnen twee weken iemand inzetten.'}</p>
+    <p style="margin-top:22px"><a class="btn white" href="${L('contact/')}">Neem contact op</a></p>
   </div>
   <div class="contact">
-    <img src="assets/team/${foto}.jpg" alt="${esc(name)}" loading="lazy">
+    <img src="${L('assets/team/'+foto+'.jpg')}" alt="${esc(name)}" loading="lazy">
     <div><small style="color:var(--muted)">${v?esc(role(v)):'Uw eerste aanspreekpunt'}</small>
       <b style="display:block;font-size:1.15rem;margin:2px 0 6px">${esc(name)}</b>
       ${v ? (v.linkedin?`<a href="${v.linkedin}" target="_blank" rel="noopener">LinkedIn-profiel →</a>`:'') + `<a href="mailto:jan-willem.onink@cfocapabel.nl?subject=${encodeURIComponent('Kennismaking – '+v.short)}">Mail ons →</a>`
@@ -239,6 +249,17 @@ function ctaBlock(v){
 </div></section>`;
 }
 
+/* ---------- delen ---------- */
+function shareBar(){
+  const url = location.href.split('#')[0], t = document.title;
+  const e = encodeURIComponent;
+  return `<div class="share"><div class="wrap"><span>Deel deze pagina</span>
+    <a class="sh li" href="https://www.linkedin.com/sharing/share-offsite/?url=${e(url)}" target="_blank" rel="noopener">${ICONS.li} LinkedIn</a>
+    <a class="sh wa" href="https://wa.me/?text=${e(t+' '+url)}" target="_blank" rel="noopener">${FI.wa} WhatsApp</a>
+    <a class="sh ml" href="mailto:?subject=${e(t)}&body=${e(t+'\n\n'+url)}">${FI.mail} Mail</a>
+  </div></div>`;
+}
+
 /* ---------- herbruikbare blokken ---------- */
 const vCard = v => `
   <a class="vcard" href="${vUrl(v)}">
@@ -246,44 +267,51 @@ const vCard = v => `
     <h3>${esc(v.title)}</h3>
     <div class="sub">${esc(v.sub)}</div>
     <p>${esc(v.pitch)}</p>
-    <div class="who"><img src="assets/team/${v.foto}.jpg" alt="" loading="lazy"><b>${esc(v.lead)}</b><span>${esc(role(v))}</span></div>
+    <div class="who"><img src="${L('assets/team/'+v.foto+'.jpg')}" alt="" loading="lazy"><b>${esc(v.lead)}</b><span>${esc(role(v))}</span></div>
     <span class="more">Lees meer <svg viewBox="0 0 24 24"><path d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6z"/></svg></span>
   </a>`;
 
-function initVideo(){
-  const pl = $('#player'); if(!pl) return;
-  pl.addEventListener('click', function(){
+const teamGrid = () => TEAM.map(([n,f])=>{const v=leadOf(n);return `
+    <a class="member" href="${L('ons-team/'+f+'/')}"><img src="${L('assets/team/'+f+'.jpg')}" alt="${esc(n)}" loading="lazy"><b>${esc(n)}</b>${v?`<small>${esc(role(v))}</small>`:'<small class="ep">Executive Partner</small>'}</a>`}).join('');
+
+function initVideos(){
+  const pl = $('#player');
+  if (pl) pl.addEventListener('click', function(){
     this.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/vvrA0Bx3Rmk?autoplay=1&rel=0" title="CFO Capabel in 2 minuten" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
     this.style.cursor='default';
   }, {once:true});
+  document.querySelectorAll('.player.yt').forEach(b=>b.addEventListener('click', function(){
+    this.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${this.dataset.yt}?autoplay=1&rel=0" title="Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  }, {once:true}));
+}
+
+function initNewsletter(){
+  const nf = $('#nieuwsbrief-form');
+  if (nf) nf.addEventListener('submit', e=>{
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(nf));
+    const body = `Graag aanmelden voor de e-mailnieuwsbrief van CFO %26 CEO Capabel.%0D%0A%0D%0ANaam: ${encodeURIComponent(d.voornaam+' '+d.achternaam)}%0D%0ABedrijf: ${encodeURIComponent(d.bedrijf||'')}%0D%0AE-mail: ${encodeURIComponent(d.email)}`;
+    window.location.href = `mailto:jan-willem.onink@cfocapabel.nl?subject=${encodeURIComponent('Aanmelding nieuwsbrief')}&body=${body}`;
+    $('#nf-msg').textContent = 'Uw e-mailprogramma opent met een ingevulde aanmelding. Verstuur deze om de aanmelding af te ronden.';
+  });
 }
 
 /* ---------- homepage ---------- */
 function renderHome(){
   set('#vgrid', VERTICALS.map(vCard).join(''));
   set('#svc', DIENSTEN.map(d=>`
-    <a class="svc-item" href="${CFO}/dienst/${d.slug}/" target="_blank" rel="noopener">${LINE[d.ico]}<h3>${esc(d.t)}</h3><p>${esc(d.p)}</p></a>`).join('')
-    + `<a class="svc-item" href="${CFO}/change-financial-officer/" target="_blank" rel="noopener">${LINE.rocket}<h3>Chief Financial Officer</h3><p>Financiële regie in tijden van transitie: de CFO die verder kijkt dan de cijfers.</p></a>`);
+    <a class="svc-item" href="${L('dienst/'+d.slug+'/')}">${LINE[d.ico]}<h3>${esc(d.t)}</h3><p>${esc(d.p)}</p></a>`).join('')
+    + `<a class="svc-item" href="${L('chief-financial-officer/')}">${LINE.rocket}<h3>Chief Financial Officer</h3><p>Financiële regie in tijden van transitie: de CFO die verder kijkt dan de cijfers.</p></a>`);
   set('#values', WAARDEN.map(w=>`<div>${LINE[w.ico]}<h3>${esc(w.t)}</h3><p>${esc(w.p)}</p></div>`).join(''));
   set('#cases', CASES.map(c=>`
-    <a class="case" href="${CFO}${c.url}" target="_blank" rel="noopener">
-      <div class="lg"><img src="assets/cases/${c.logo}" alt="" loading="lazy"></div>
+    <a class="case" href="${L(c.url)}">
+      <div class="lg"><img src="${L('assets/cases/'+c.logo)}" alt="" loading="lazy"></div>
       <h3>${esc(c.t)}</h3><p>${esc(c.p)}</p><span class="link" style="align-self:flex-start">Bekijk klantcase</span></a>`).join(''));
-  set('#team-grid', TEAM.map(([n,f])=>{const v=leadOf(n);return `
-    <div class="member"><img src="assets/team/${f}.jpg" alt="${esc(n)}" loading="lazy"><b>${esc(n)}</b>${v?`<small><a href="${vUrl(v)}" style="text-decoration:none">${esc(role(v))}</a></small>`:''}</div>`}).join(''));
-  set('#wp', WHITEPAPERS.map(w=>`<li><a href="${CFO}${w[1]}" target="_blank" rel="noopener">${esc(w[0])}</a></li>`).join(''));
-  set('#blog', BLOGS.map(w=>`<li><a href="${CFO}${w[1]}" target="_blank" rel="noopener">${esc(w[0])}</a></li>`).join(''));
+  set('#team-grid', teamGrid());
+  set('#wp', WHITEPAPERS.map(w=>`<li><a href="${L(w[1])}">${esc(w[0])}</a></li>`).join(''));
+  set('#blog', BLOGS.map(w=>`<li><a href="${L(w[1])}">${esc(w[0])}</a></li>`).join(''));
+  set('#logos', '<div class="track">' + [...KLANTLOGO, ...KLANTLOGO].map(f=>`<img src="${L('assets/klanten/'+f)}" alt="" loading="lazy">`).join('') + '</div>');
   set('#cta', ctaBlock());
-  set('#logos', '<div class="track">' + [...KLANTLOGO, ...KLANTLOGO].map(f=>`<img src="assets/klanten/${f}" alt="" loading="lazy">`).join('') + '</div>');
-  const nf = $('#nieuwsbrief-form');
-  if (nf) nf.addEventListener('submit', e=>{
-    e.preventDefault();
-    const d = Object.fromEntries(new FormData(nf));
-    const body = `Graag aanmelden voor de e-mailnieuwsbrief van CFO Capabel.%0D%0A%0D%0ANaam: ${encodeURIComponent(d.voornaam+' '+d.achternaam)}%0D%0ABedrijf: ${encodeURIComponent(d.bedrijf)}%0D%0AE-mail: ${encodeURIComponent(d.email)}`;
-    window.location.href = `mailto:jan-willem.onink@cfocapabel.nl?subject=${encodeURIComponent('Aanmelding nieuwsbrief')}&body=${body}`;
-    $('#nf-msg').textContent = 'Uw e-mailprogramma opent met een ingevulde aanmelding. Verstuur deze om de aanmelding af te ronden.';
-  });
-  initVideo();
 }
 
 /* ---------- verticalpagina ---------- */
@@ -291,7 +319,7 @@ function renderVertical(id){
   const v = VERTICALS.find(x=>x.id===id); if(!v) return;
   set('#vpage', `
 <section class="vhero"><div class="wrap">
-  <div class="crumbs"><a href="index.html">Home</a> › <a href="index.html#verticals">Verticals</a> › ${esc(v.short)}</div>
+  <div class="crumbs"><a href="${L('')}">Home</a> › <a href="${L('#verticals')}">Verticals</a> › ${esc(v.short)}</div>
   <div class="grid">
     <div>
       <div class="head"><div class="vico">${ICONS[v.icon]}</div><span class="kicker" style="margin:0">Vertical</span></div>
@@ -301,10 +329,11 @@ function renderVertical(id){
       <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px"><a class="btn" href="#scan">Doe de quickscan</a><a class="btn outline" href="#contact">Plan een kennismaking</a></div>
     </div>
     <div class="lead-card">
-      <img src="assets/team/${v.foto}.jpg" alt="${esc(v.lead)}">
+      <img src="${L('assets/team/'+v.foto+'.jpg')}" alt="${esc(v.lead)}">
       <small>${esc(role(v))}</small>
       <b>${esc(v.lead)}</b>
       ${v.linkedin?`<a class="li" href="${v.linkedin}" target="_blank" rel="noopener">${ICONS.li} LinkedIn-profiel</a>`:''}
+      <p style="margin:10px 0 0"><a href="${L('ons-team/'+v.foto+'/')}" style="font-size:.9rem">Bekijk profiel →</a></p>
     </div>
   </div>
 </div></section>
@@ -312,13 +341,13 @@ function renderVertical(id){
 <section class="sec"><div class="wrap vbody">
   <div>
     <div class="block"><h2>Herkenbare momenten</h2><ul class="ticks">${v.momenten.map(m=>`<li>${esc(m)}</li>`).join('')}</ul></div>
-    <div class="block"><h2>Wat wij inzetten</h2><div class="tags">${v.diensten.map(([t,s])=>`<a class="tag" href="${CFO}/dienst/${s}/" target="_blank" rel="noopener">${esc(t)}</a>`).join('')}</div></div>
+    <div class="block"><h2>Wat wij inzetten</h2><div class="tags">${v.diensten.map(([t,s])=>`<a class="tag" href="${L('dienst/'+s+'/')}">${esc(t)}</a>`).join('')}</div></div>
     <div class="block"><h2>Kennis &amp; tools <small style="font-size:.9rem;font-weight:400;color:var(--muted)">– in ontwikkeling</small></h2>
       <div class="ideas">${v.ideas.map(i=>`<div class="idea"><div class="k">${esc(i.k)}</div><div class="t">${esc(i.t)}</div><p>${esc(i.p)}</p></div>`).join('')}</div>
       <p style="margin-top:16px;font-size:.92rem">Op de hoogte blijven? <a href="mailto:jan-willem.onink@cfocapabel.nl?subject=${encodeURIComponent('Houd mij op de hoogte – '+v.short)}">Laat het ons weten</a>.</p></div>
   </div>
   <div>
-    ${v.img?`<img class="vimg" src="${v.img}" alt="Partner van CFO Capabel op de werkvloer" loading="lazy">`:''}
+    ${v.img?`<img class="vimg" src="${L(v.img)}" alt="Partner van CFO Capabel op de werkvloer" loading="lazy">`:''}
     <div class="scan" id="scan">
       <h2>Quickscan: is dit uw situatie?</h2>
       <p class="note">5 vragen, 30 seconden. Uw antwoorden worden niet opgeslagen of verstuurd.</p>
@@ -333,10 +362,10 @@ function renderVertical(id){
   <div class="head2"><h2>Andere verticals</h2><p>Elke vertical heeft eigen kennis, key accounts en een eigen directeur.</p></div>
   <div class="others">${VERTICALS.filter(x=>x.id!==v.id).map(vCard).join('')}</div>
 </div></section>
+<div id="share"></div>
 ${ctaBlock(v)}`);
-  document.title = `${v.title} | CFO Capabel`;
+  document.title = `${v.title} | CFO & CEO Capabel`;
 
-  // quickscan (in-memory, geen opslag)
   const scan = $('#scan'); const ans = {};
   scan.addEventListener('click', e=>{
     const b = e.target.closest('button[data-a]'); if(!b) return;
@@ -357,6 +386,14 @@ ${ctaBlock(v)}`);
   });
 }
 
+/* ---------- contentpagina's ---------- */
+function renderContent(){
+  set('#team-grid', teamGrid());
+  const cv = $('#cv-role');
+  if (cv) { const v = leadOf(cv.dataset.name); cv.innerHTML = v ? `<p class="lead" style="margin-top:8px"><a href="${vUrl(v)}">${esc(role(v))}</a></p>` : '<p class="lead" style="margin-top:8px;color:var(--grey)">Executive Partner</p>'; }
+  set('#cta', ctaBlock());
+}
+
 /* ---------- init ---------- */
 document.addEventListener('DOMContentLoaded', ()=>{
   set('#site-header', header());
@@ -365,5 +402,9 @@ document.addEventListener('DOMContentLoaded', ()=>{
   burger.addEventListener('click', ()=>{ const o = nav.classList.toggle('open'); burger.setAttribute('aria-expanded', o); });
   nav.addEventListener('click', e=>{ if(e.target.tagName==='A') nav.classList.remove('open'); });
   const page = document.body.dataset.page;
-  if (page === 'home') renderHome(); else renderVertical(page);
+  if (page === 'home') renderHome(); else if (page === 'content') renderContent(); else renderVertical(page);
+  // deelknoppen op elke pagina
+  if (!$('#share')) { const c = $('#cta'); const d = document.createElement('div'); d.id='share'; if (c) c.before(d); else $('main').append(d); }
+  set('#share', shareBar());
+  initVideos(); initNewsletter();
 });

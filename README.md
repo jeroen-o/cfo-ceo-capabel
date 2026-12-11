@@ -8,3 +8,6 @@ Statische website (GitHub Pages) in de huisstijl van cfocapabel.nl, met de vijf 
 - `assets/style.css` – huisstijl (Poppins, #D61313)
 
 Geen build-step: bestanden aanpassen en pushen naar `main`.
+
+## Contentpagina's
+Alle pagina's van cfocapabel.nl (diensten, klantcases, whitepapers, blog, kennisbank, team/CV's, contact) staan lokaal in mappen die de oorspronkelijke URL volgen, bijv. `dienst/interim-cfo/index.html`. Ze delen header, footer, deelknoppen (LinkedIn, WhatsApp, mail) en CTA via `assets/site.js`. Beelden staan in `assets/img/` (webp, max. 1400 px), pdf's in `assets/files/`. Whitepaper-pdf's horen in `assets/whitepapers/<slug>.pdf`; zolang die ontbreken toont de whitepaperpagina een aanvraagknop per mail.
