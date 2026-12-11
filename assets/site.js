@@ -161,7 +161,7 @@ function header(){
   <div class="right"><span>Geen CFO maar een <a href="${CEO}" target="_blank" rel="noopener">CEO nodig?</a></span><span>Of <a href="https://rvacapabel.nl" target="_blank" rel="noopener">RVA nodig?</a></span></div>
 </div></div>
 <header class="hdr"><div class="wrap">
-  <a class="logo" href="index.html"><img src="assets/logo-staand.svg" alt="CFO Capabel – Change Financial Officers" width="80" height="70"></a>
+  <a class="logo" href="index.html"><img src="assets/logo-cfo-ceo.svg" alt="CFO – CEO Capabel" width="100" height="70"></a>
   <nav class="nav" id="nav" aria-label="Hoofdmenu">
     <div class="dd"><button type="button" aria-haspopup="true">Verticals</button><div class="menu">
       ${VERTICALS.map(v=>`<a href="${vUrl(v)}"${page===v.id?' class="active"':''}>${esc(v.short)}</a>`).join('')}
@@ -183,7 +183,7 @@ function footer(){
 <footer class="ftr"><div class="wrap">
   <div class="cols">
     <div>
-      <img class="lw" src="assets/logo-wit.webp" alt="CFO Capabel" width="220" height="38">
+      <img class="lw" src="assets/logo-cfo-ceo-wit.svg" alt="CFO – CEO Capabel" width="160" height="112">
       <p style="color:#d0d0d0">CFO Capabel helpt bedrijven en zorginstellingen met het verbeteren van de financiële gezondheid en toekomstbestendigheid door inzet van betrokken CFO's, parttime en fulltime.</p>
       <ul class="contactlist">
         <li>De Helling 6, 3911 VA Rhenen</li>
@@ -197,7 +197,7 @@ function footer(){
       <h4 style="margin-top:26px">Over ons</h4><ul>
       <li><a href="index.html#team">Team</a></li><li><a href="index.html#klantcases">Klantcases</a></li><li><a href="${CFO}/kennisbank/" target="_blank" rel="noopener">Kennisbank</a></li><li><a href="index.html#contact">Contact</a></li></ul></div>
     <div><h4>Whitepapers</h4><ul class="arrows">${WHITEPAPERS.map(w=>`<li style="border-color:#222"><a href="${CFO}${w[1]}" target="_blank" rel="noopener" style="color:#a7a7a7">${esc(w[0])}</a></li>`).join('')}</ul>
-      <p style="margin-top:26px;display:flex;align-items:center;gap:14px;color:#d0d0d0">CFO Capabel ondersteunt: <img src="assets/mercyships.png" alt="Mercy Ships" style="height:52px;width:auto;background:#fff;padding:6px 10px;border-radius:4px"></p></div>
+      <p style="margin-top:26px;display:flex;align-items:center;gap:14px;color:#d0d0d0">CFO Capabel ondersteunt: <img src="assets/mercyships.png" alt="Mercy Ships" style="height:52px;width:auto"></p></div>
   </div>
   <div class="bottom"><span>Copyright © ${new Date().getFullYear()} CFO Capabel</span>
     <span><a href="${CFO}/privacyverklaring/" target="_blank" rel="noopener">Privacyverklaring</a> · <a href="${CFO}/wp-content/uploads/2025/10/Algemene-voorwaarden-CFO-Capabel-V251001.pdf" target="_blank" rel="noopener">Algemene voorwaarden</a></span></div>

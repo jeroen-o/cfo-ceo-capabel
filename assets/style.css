@@ -197,7 +197,7 @@ p{margin:0 0 1em}
 /* footer */
 .ftr{background:#000;color:#fff;padding:70px 0 30px;font-size:.92rem}
 .ftr .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.6fr;gap:40px}
-.ftr img.lw{width:220px;margin-bottom:18px}
+.ftr img.lw{width:160px;height:auto;margin-bottom:18px}
 .ftr h4{font-weight:500;font-size:1.05rem;margin-bottom:16px}
 .ftr a{color:#a7a7a7;text-decoration:none}
 .ftr a:hover{color:#fff}
