@@ -91,7 +91,8 @@ ul.ticks li:before{content:"";position:absolute;left:4px;top:15px;width:9px;heig
 .trekker{display:flex;align-items:center;gap:14px;margin-top:24px;padding:16px;background:var(--panel);border-radius:var(--radius)}
 .avatar{width:52px;height:52px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:700;flex:none}
 .trekker small{color:var(--muted);display:block}
-.trekker b{color:var(--red);font-size:1.1rem}
+.trekker b{color:var(--red);font-size:1.1rem;display:block}
+.trekker .li{font-size:.88rem;color:#0a66c2}
 
 /* media */
 .logo img{height:34px;display:block}
@@ -220,7 +221,7 @@ const V = [
 
  {id:'herstructurering', icon:'bank', title:'Herstructurering & financiers', sub:'Banken (bijzonder beheer), alternatieve financiers, turnaround',
   pitch:'Rust, cijfers en een geloofwaardig herstelplan als de bank meekijkt. Wij kennen beide kanten van de tafel.',
-  trekker:'Victor Verstappen', foto:'assets/victor.jpg?v=2',
+  trekker:'Victor Verstappen', foto:'assets/victor.jpg?v=2', linkedin:'https://www.linkedin.com/in/victor-verstappen-b98b951/',
   intro:'Als de bank meekijkt, telt elke week. Onze partners kennen beide kanten van de tafel en brengen rust, cijfers en een geloofwaardig herstelplan waar financier en aandeelhouder op kunnen bouwen.',
   momenten:['Convenantbreuk of overdracht naar bijzonder beheer','Liquiditeitskrapte: 13-wekenprognose nodig','Een financier eist versterking van het management (CRO/CFO)','WHOA-traject of herfinanciering','Doorstart of carve-out na herstructurering'],
   diensten:['Interim CFO/CRO in distressed situaties','Onafhankelijke business review voor financiers','Herstelplan en 13-weeks cashflow','Executive search na de turnaround'],
@@ -314,7 +315,7 @@ document.getElementById('sections').innerHTML = V.map(v=>`
             <a class="btn" style="margin-top:12px" href="#contact">Spreek ${esc(v.trekker.split(' ')[0])}</a></div>
         </div>
         <div class="trekker"><div class="avatar"><img src="${v.foto}" alt="${esc(v.trekker)}" loading="lazy"></div>
-          <div><small>Verantwoordelijke voor deze vertical</small><b>${esc(v.trekker)}</b></div></div>
+          <div><small>Verantwoordelijke voor deze vertical</small><b>${esc(v.trekker)}</b>${v.linkedin?`<a class="li" href="${v.linkedin}" target="_blank" rel="noopener">LinkedIn-profiel</a>`:''}</div></div>
       </div>
     </div>
   </div>
