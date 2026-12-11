@@ -246,7 +246,7 @@ const vCard = v => `
     <h3>${esc(v.title)}</h3>
     <div class="sub">${esc(v.sub)}</div>
     <p>${esc(v.pitch)}</p>
-    <div class="who"><img src="assets/team/${v.foto}.jpg" alt="" loading="lazy"><div>${esc(role(v))}<b>${esc(v.lead)}</b></div></div>
+    <div class="who"><img src="assets/team/${v.foto}.jpg" alt="" loading="lazy"><b>${esc(v.lead)}</b><span>${esc(role(v))}</span></div>
   </a>`;
 
 function initVideo(){
