@@ -30,22 +30,22 @@ const VERTICALS = [
   pitch:'CFO\'s en CEO\'s die weten wat een investeerder verwacht: van de eerste 100 dagen na de overname en het integreren van aankopen tot de verkoop.',
   lead:'Désirée van Boxtel', foto:'desiree-van-boxtel', linkedin:'https://www.linkedin.com/in/d%C3%A9sir%C3%A9e-van-boxtel-116538/',
   intro:'Na de deal begint het echte werk. Wij leveren CFO\'s en CEO\'s die het investeringsritme van private equity kennen: 100-dagenplan, waardecreatieplan, add-on-integratie en exit-readiness.',
-  momenten:['Net overgenomen: 100-dagenplan en een rapportage op PE-niveau','Buy-and-build: integratie van add-ons in één finance-functie','Vertrek of uitval van de CFO in een portfoliobedrijf','Voorbereiding op exit: vendor due diligence en equity story','Refinanciering of dividend-recap'],
-  diensten:[['Interim CFO','interim-cfo'],['Fractional CFO','fractional-cfo'],['Executive Search','executive-search'],['Coaching & Advies','coaching-advies']],
+  momenten:['Net overgenomen: 100-dagenplan en een rapportage op PE-niveau','Buy-and-build: integratie van add-ons in één finance-functie','Vertrek of uitval van de CFO of CEO in een portfoliobedrijf','Voorbereiding op exit: vendor due diligence en equity story','Refinanciering of dividend-recap'],
+  diensten:[['Interim CFO & CEO','interim-cfo'],['Fractional CFO & CEO','fractional-cfo'],['Executive Search','executive-search'],['Coaching & Advies','coaching-advies']],
   ideas:[
    {k:'Checklist',t:'De CFO-checklist voor de eerste 100 dagen',p:'Week voor week: cash, KPI\'s, reporting pack, bankconvenanten en team.'},
    {k:'Scan',t:'Exit-readiness scan',p:'Score op data, forecastkwaliteit, VDD-gereedheid en management.'},
    {k:'Ronde tafel',t:'Operating partners aan tafel',p:'Twee keer per jaar, max. 12 deelnemers: waarom buy-and-build-integraties vastlopen.'},
    {k:'Benchmark',t:'De finance-functie in het PE-portfolio',p:'Jaarlijkse enquête onder portfolio-CFO\'s, met de uitkomsten gedeeld met alle deelnemers.'}],
-  scan:['Is uw bedrijf de afgelopen 2 jaar overgenomen of heeft het een add-on gedaan?','Kost de maandrapportage meer dan 10 werkdagen?','Draaien de overgenomen bedrijven nog op eigen systemen?','Staat er binnen 3 jaar een exit of herfinanciering gepland?','Is er twijfel of de huidige CFO de volgende fase aankan?']},
+  scan:['Is uw bedrijf de afgelopen 2 jaar overgenomen of heeft het een add-on gedaan?','Kost de maandrapportage meer dan 10 werkdagen?','Draaien de overgenomen bedrijven nog op eigen systemen?','Staat er binnen 3 jaar een exit of herfinanciering gepland?','Is er twijfel of de huidige CFO of CEO de volgende fase aankan?']},
 
  {id:'herstructurering', icon:'bank', title:'Herstructurering & financiers', short:'Herstructurering & financiers',
   sub:'Bedrijven in financieel zwaar weer, banken (bijzonder beheer) en andere financiers',
   pitch:'Rust, betrouwbare cijfers en een geloofwaardig herstelplan als de bank meekijkt. Onze CFO\'s en CEO\'s kennen beide kanten van de tafel.',
   lead:'Victor Verstappen', foto:'victor-verstappen', linkedin:'https://www.linkedin.com/in/victor-verstappen-b98b951/',
-  intro:'Als de bank meekijkt, telt elke week. Onze partners kennen beide kanten van de tafel en brengen rust, cijfers en een geloofwaardig herstelplan waar financier en aandeelhouder op kunnen bouwen.',
-  momenten:['Convenantbreuk of overdracht naar bijzonder beheer','Liquiditeitskrapte: 13-wekenprognose nodig','Een financier eist versterking van het management (CRO/CFO)','WHOA-traject of herfinanciering','Doorstart of carve-out na herstructurering'],
-  diensten:[['Interim CFO','interim-cfo'],['Parttime CFO','parttime-cfo'],['Coaching & Advies','coaching-advies'],['Executive Search','executive-search']],
+  intro:'Als de bank meekijkt, telt elke week. Onze CFO\'s en CEO\'s kennen beide kanten van de tafel. Zij brengen rust, betrouwbare cijfers en een geloofwaardig herstelplan waar financier en aandeelhouder op kunnen bouwen.',
+  momenten:['Convenantbreuk of overdracht naar bijzonder beheer','Liquiditeitskrapte: 13-wekenprognose nodig','Een financier eist versterking van de directie (CFO, CEO of CRO)','WHOA-traject of herfinanciering','Doorstart of carve-out na herstructurering'],
+  diensten:[['Interim CFO & CEO','interim-cfo'],['Parttime CFO & CEO','parttime-cfo'],['Coaching & Advies','coaching-advies'],['Executive Search','executive-search']],
   ideas:[
    {k:'Template',t:'13-wekenliquiditeitsprognose',p:'In het format dat bijzonder beheer verwacht. Direct bruikbaar.'},
    {k:'Gids',t:'"Uw bedrijf staat onder bijzonder beheer. Wat nu?"',p:'Wat de bank verwacht, welke termijnen er gelden en welke fouten u moet vermijden.'},
@@ -58,9 +58,9 @@ const VERTICALS = [
   sub:'Familiebedrijven, maakindustrie en food',
   pitch:'Opvolging, professionalisering en verkoop: ons grootste team partners, met CFO\'s en CEO\'s die familiebedrijven van binnenuit kennen.',
   lead:'Jos Weijmer', foto:'jos-weijmer', linkedin:'https://www.linkedin.com/in/jos-weijmer-4506156/', img:'assets/team.webp',
-  intro:'Familiebedrijven denken in generaties, maar de financiële sturing moet vaak een stap mee groeien. Wij helpen met opvolging, het professionaliseren van governance en een zorgvuldige verkoop, met respect voor wat er is opgebouwd.',
+  intro:'Familiebedrijven denken in generaties, maar sturing en leiding moeten vaak een stap mee groeien. Onze CFO\'s en CEO\'s helpen bij opvolging, het professionaliseren van de organisatie en een zorgvuldige verkoop, met respect voor wat er is opgebouwd.',
   momenten:['Opvolging: de volgende generatie of een externe CEO/CFO','Eerste RvC/RvA instellen of professionaliseren','Verkoop aan strategische koper of PE','Groei vraagt om ERP, kostprijsinzicht en planning','Food & industrie: druk op marge door grondstof-, energie- en loonkosten'],
-  diensten:[['Parttime CFO','parttime-cfo'],['Fractional CFO','fractional-cfo'],['Interim CFO','interim-cfo'],['Executive Search','executive-search']],
+  diensten:[['Parttime CFO & CEO','parttime-cfo'],['Fractional CFO & CEO','fractional-cfo'],['Interim CFO & CEO','interim-cfo'],['Executive Search','executive-search']],
   ideas:[
    {k:'Stappenplan',t:'Opvolgingskompas',p:'Vijf fasen, van het eerste gesprek aan de keukentafel tot de overdracht.'},
    {k:'Bijeenkomst',t:'Familiebedrijven-ontbijt per regio',p:'Kleinschalig, met een ondernemer die vertelt over opvolging of verkoop.'},
@@ -74,7 +74,7 @@ const VERTICALS = [
   lead:'Arjan Toor', foto:'arjan-toor', linkedin:'https://www.linkedin.com/in/arjan-toor-a524a98/',
   intro:'Scale-ups groeien vaak sneller dan hun finance-functie. Wij leveren CFO\'s die financieringsrondes, rapportage aan investeerders, kasbeheer en subsidies kennen, en CEO\'s die de overgang van oprichter naar professionele directie begeleiden. Zo kunnen de oprichters zich op product en markt richten.',
   momenten:['Voorbereiding op Series A/B of een venture debt-ronde','Runway < 18 maanden en burn moet omlaag','Investeerders vragen om professionele rapportage en board packs','Subsidies en regelingen (WBSO, Innovatiekrediet, EU) optimaliseren','Van founder-led naar professionele directie'],
-  diensten:[['Fractional CFO','fractional-cfo'],['Parttime CFO','parttime-cfo'],['Interim CFO','interim-cfo'],['Executive Search','executive-search']],
+  diensten:[['Fractional CFO & CEO','fractional-cfo'],['Parttime CFO & CEO','parttime-cfo'],['Scaling Up','scaling-up'],['Interim CFO & CEO','interim-cfo']],
   ideas:[
    {k:'Rekentool',t:'Runway- en burn-calculator',p:'Hoeveel maanden heeft u nog, en wat gebeurt er bij verschillende scenario\'s?'},
    {k:'Checklist',t:'Is uw finance-functie Series A-ready?',p:'De 20 punten waar investeerders in de due diligence naar kijken.'},
@@ -86,9 +86,9 @@ const VERTICALS = [
   sub:'Zorg, zakelijke dienstverlening, woningcorporaties en onderwijs',
   pitch:'CFO\'s en CEO\'s die de sector kennen en vaak zelf toezichthouder zijn. Ook voor het werven van bestuurders en toezichthouders.',
   lead:'Richard Bot', foto:'richard-bot', linkedin:'https://www.linkedin.com/in/richardbot1/',
-  intro:'In zorg, wonen en onderwijs gaan financiële gezondheid en maatschappelijke opgave hand in hand. Onze partners kennen de sector van binnenuit, ook vanuit hun eigen rol als toezichthouder.',
+  intro:'In zorg, wonen en onderwijs gaan financiële gezondheid en maatschappelijke opgave hand in hand. Onze CFO\'s en CEO\'s kennen de sector van binnenuit, ook vanuit hun eigen rol als bestuurder of toezichthouder.',
   momenten:['Tekorten, krappe arbeidsmarkt en druk op tarieven','Fusie of samenwerking tussen instellingen','Vacature in de raad van bestuur of raad van toezicht','Woningcorporaties: investeringsopgave versus financiële ratio\'s','Zakelijke dienstverlening: van partnership naar professionele organisatie'],
-  diensten:[['Interim CFO','interim-cfo'],['Parttime CFO','parttime-cfo'],['Executive Search','executive-search'],['Coaching & Advies','coaching-advies']],
+  diensten:[['Interim CFO & CEO','interim-cfo'],['Parttime CFO & CEO','parttime-cfo'],['Executive Search','executive-search'],['Coaching & Advies','coaching-advies']],
   ideas:[
    {k:'Netwerk',t:'Toezichthoudersnetwerk',p:'Een pool van ervaren toezichthouders voor RvT, RvC en RvA.'},
    {k:'Handreiking',t:'Zelfevaluatie raad van toezicht',p:'Een praktisch format voor de jaarlijkse zelfevaluatie volgens de governancecodes.'},
@@ -98,27 +98,28 @@ const VERTICALS = [
 ];
 
 const DIENSTEN = [
- {t:'Parttime CFO', slug:'parttime-cfo', ico:'person', p:'Grip op uw financiën zonder fulltime inzet: een ervaren CFO voor één of enkele dagen per week.'},
- {t:'Interim CFO', slug:'interim-cfo', ico:'clock', p:'Een ervaren CFO die tijdelijk de financiële leiding overneemt, bijvoorbeeld bij vertrek, groei, crisis of verandering.'},
- {t:'Fractional CFO', slug:'fractional-cfo', ico:'puzzle', p:'Een ervaren CFO voor een vast deel van de week en voor langere tijd, als volwaardig lid van uw managementteam.'},
- {t:'Executive Search', slug:'executive-search', ico:'hand', p:'De juiste leider op de juiste plek. Wij vinden de vaste CFO of CEO met de kwaliteiten die uw organisatie nodig heeft.'},
- {t:'Coaching en Advies', slug:'coaching-advies', ico:'chat', p:'Pragmatisch advies en begeleiding voor directeuren, CFO\'s en financeteams bij complexe vraagstukken.'}
+ {t:'Interim CFO & CEO', slug:'interim-cfo', ico:'clock', p:'Een ervaren financieel of algemeen directeur die direct de leiding neemt bij vertrek, groei, een overname of een crisis.'},
+ {t:'Parttime CFO & CEO', slug:'parttime-cfo', ico:'person', p:'Ervaren leiderschap zonder fulltime inzet: een CFO of CEO voor één of enkele dagen per week.'},
+ {t:'Fractional CFO & CEO', slug:'fractional-cfo', ico:'puzzle', p:'Een vaste CFO of CEO voor een deel van de week, voor langere tijd en als volwaardig lid van uw directie.'},
+ {t:'Executive Search CFO & CEO', slug:'executive-search', ico:'hand', p:'Wij vinden uw vaste CFO of CEO, geselecteerd door mensen die de rol zelf hebben vervuld.'},
+ {t:'Coaching & Advies', slug:'coaching-advies', ico:'chat', p:'Pragmatisch advies en coaching voor directeuren, CFO\'s, CEO\'s en managementteams bij complexe vraagstukken.'},
+ {t:'Scaling Up', slug:'scaling-up', ico:'rocket', p:'Een heldere langetermijnstrategie, vertaald naar concrete prioriteiten per kwartaal, volgens de Scaling Up-methode.'}
 ];
 
 const WAARDEN = [
- {t:'Kennis & ervaring', ico:'head', p:'Zeer ervaren generalisten met vakmanschap die de sector begrijpen en breed inzetbaar zijn als de besten in de markt.'},
- {t:'Ondernemerschap', ico:'knight', p:'Initiatiefrijke ondernemers met moed en lef die strategisch en hands-on doorpakken: proactief en besluitvaardig.'},
- {t:'Betrokkenheid', ico:'people', p:'Toegewijde professionals die verantwoordelijkheid nemen en transparant, integer en verbindend handelen – geen interimmer op afstand, onderdeel van het team.'},
- {t:'Strategische executiekracht', ico:'rocket', p:'We combineren denken en doen, schakelen moeiteloos tussen strategie en operatie en overtuigen als geloofwaardige gesprekspartner.'}
+ {t:'Kennis & ervaring', ico:'head', p:'Bestuurders met jarenlange ervaring in de directiekamer, die uw sector kennen en breed inzetbaar zijn.'},
+ {t:'Ondernemerschap', ico:'knight', p:'Ondernemers met lef, die strategisch denken en hands-on doorpakken. Proactief en besluitvaardig.'},
+ {t:'Betrokkenheid', ico:'people', p:'Geen interimmer op afstand, maar onderdeel van uw team. Wij nemen verantwoordelijkheid en handelen transparant, integer en verbindend.'},
+ {t:'Strategische executiekracht', ico:'rocket', p:'Denken én doen: wij schakelen moeiteloos tussen strategie en uitvoering en zijn een geloofwaardige gesprekspartner op elk niveau.'}
 ];
 
 const CASES = [
  {logo:'aqualiner.png', t:'Interim CFO: van onrust naar rust en stabiliteit – Aqualiner', p:'Aqualiner kampte met oplopende verliezen en interne onrust. Een interim CFO bracht rust en stuurde richting break-even.', url:'klantcase/van-onrust-naar-rust-en-stabiliteit-aqualiner/'},
  {logo:'countus.webp', t:'CFO-begeleiding: van tegenvallend resultaat naar sterker rendement – Countus', p:'Countus Accountants wilde het rendement verbeteren en de organisatie stroomlijnen. Een CFO van Capabel begeleidde de transformatie richting 2030.', url:'klantcase/van-tegenvallend-resultaat-naar-sterker-rendement-countus/'},
  {logo:'karhof.png', t:'Interim CEO/COO: opnieuw uitgevonden, de weg naar duurzaam rendement – Karhof', p:'Na een overname kampte Karhof met instabiliteit. Een interim CEO/COO van Capabel bracht rust, richting en zichtbaar financieel herstel.', url:'klantcase/karhof-opnieuw-uitgevonden-de-weg-naar-duurzaam-rendement/'},
- {logo:'henkscholten.jpg', t:'Interim CFO: buy-and-build fase gerealiseerd, omzet verdubbeld – Henk Scholten', p:'Henk Scholten Volvo wilde groeien via buy-and-build. Een interim CFO professionaliseerde de financiële afdeling en begeleidde de overnames.', url:'klantcase/buy-and-build-fase-gerealiseerd-omzet-verdubbeld-henk-scholten/'},
+ {logo:'../img/ceo-dashdata.webp', t:'Businesscoaching: het vliegwiel voor groei – DashData', p:'DashData wilde gestructureerd en met focus doorgroeien. Met de Scaling Up-aanpak bouwde een Capabele CEO nieuwe routines als basis voor groei.', url:'klantcase/ceo-dashdata/'},
  {logo:'kiremko.jpg', t:'Interim CFO: van een gebrekkige SAP-implementatie naar verkoopklaar – Kiremko', p:'Kiremko groeide sterk, maar de SAP-implementatie faalde. Een interim CFO loste dit op en maakte het bedrijf verkoopklaar.', url:'klantcase/van-een-gebrekkige-sap-implementatie-naar-verkoopklaar/'},
- {logo:'wepublic.svg', t:'Van versnipperde rapportages naar structurele grip op finance – WePublic', p:'Na een overname had WePublic grip nodig op finance. Een parttime CFO bracht structuur, tools en betere rapportages.', url:'klantcase/van-versnipperde-rapportages-naar-structurele-grip-op-finance-wepublic/'}
+ {logo:'../img/ceo-Logo-de-Schakels.webp', t:'Businesscoaching: rust, structuur en perspectief – De Schakels', p:'De Schakels in Ede wilde de organisatie verder op poten zetten. Met businesscoaching en het vliegwiel voor groei kwamen er rust, structuur en een helder doel.', url:'klantcase/ceo-de-schakels/'},
 ];
 
 const TEAM = [
@@ -174,7 +175,7 @@ function header(){
       ${DIENSTEN.map(d=>`<a href="${L('dienst/'+d.slug+'/')}">${esc(d.t)}</a>`).join('')}
       <a href="${L('chief-financial-officer/')}">Chief Financial Officer</a>
       <a href="${L('chief-executive-officer/')}">Chief Executive Officer</a>
-      <a href="${L('diensten/')}">Alle diensten</a>
+      <a class="mall" href="${L('diensten/')}">Alle diensten →</a>
     </div></div>
     <a href="${L('chief-financial-officer/')}">Chief Financial Officer</a>
     <a href="${L('chief-executive-officer/')}">Chief Executive Officer</a>
@@ -220,7 +221,7 @@ function footer(){
       <li><a href="${L('ons-team/')}">Team</a></li><li><a href="${L('klantcases/')}">Klantcases</a></li><li><a href="${L('whitepapers/')}">Whitepapers</a></li><li><a href="${L('blog/')}">Blog</a></li><li><a href="${L('kennisbank/')}">Kennisbank</a></li><li><a href="${L('contact/')}">Contact</a></li></ul>
       <a class="fli" href="https://www.linkedin.com/company/cfo-capabel/" target="_blank" rel="noopener" aria-label="CFO Capabel op LinkedIn">${ICONS.li}</a></div>
     <div><h2 class="fh">Whitepapers</h2><ul class="arrows">${WHITEPAPERS.map(w=>`<li style="border-color:#222"><a href="${L(w[1])}" style="color:#a7a7a7">${esc(w[0])}</a></li>`).join('')}</ul>
-      <p style="margin-top:26px;display:flex;align-items:center;gap:14px;color:#d0d0d0">CFO Capabel ondersteunt: <img src="${L('assets/mercyships.png')}" alt="Mercy Ships" style="height:52px;width:auto"></p></div>
+      <p style="margin-top:26px;display:flex;align-items:center;gap:14px;color:#d0d0d0">CFO &amp; CEO Capabel ondersteunt: <img src="${L('assets/mercyships.png')}" alt="Mercy Ships" style="height:52px;width:auto"></p></div>
   </div>
   <div class="bottom"><span>Copyright © ${new Date().getFullYear()} CFO &amp; CEO Capabel</span>
     <span><a href="${L('privacyverklaring/')}">Privacyverklaring</a> · <a href="${L('assets/files/Algemene-voorwaarden-CFO-Capabel-V251001.pdf')}">Algemene voorwaarden</a></span></div>
@@ -280,7 +281,7 @@ const teamGrid = () => TEAM.map(([n,f])=>{const v=leadOf(n);return `
 function initVideos(){
   const pl = $('#player');
   if (pl) pl.addEventListener('click', function(){
-    this.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/vvrA0Bx3Rmk?autoplay=1&rel=0" title="CFO Capabel in 2 minuten" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+    this.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/vvrA0Bx3Rmk?autoplay=1&rel=0" title="CFO &amp; CEO Capabel in 2 minuten" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
     this.style.cursor='default';
   }, {once:true});
   document.querySelectorAll('.player.yt').forEach(b=>b.addEventListener('click', function(){
@@ -304,9 +305,8 @@ function renderHome(){
   set('#vgrid', VERTICALS.map(vCard).join(''));
   set('#svc', DIENSTEN.map(d=>`
     <a class="svc-item" href="${L('dienst/'+d.slug+'/')}">${LINE[d.ico]}<h3>${esc(d.t)}</h3><p>${esc(d.p)}</p></a>`).join('')
-    + `<a class="svc-item" href="${L('chief-financial-officer/')}">${LINE.rocket}<h3>Chief Financial Officer</h3><p>Financiële regie in tijden van transitie: de CFO die verder kijkt dan de cijfers.</p></a>`
-    + `<a class="svc-item" href="${L('chief-executive-officer/')}">${LINE.knight}<h3>Chief Executive Officer</h3><p>Een interim- of parttime algemeen directeur die richting geeft, met een stevig financieel fundament.</p></a>`
-    + `<a class="svc-item svc-cta" href="#contact">${LINE.chat}<h3>Twijfelt u nog?</h3><p>In een vrijblijvend gesprek bepalen we samen welke rol en inzet bij u past.</p><span class="more">Plan een kennismaking</span></a>`);
+    + `<a class="svc-item" href="${L('chief-financial-officer/')}">${LINE.head}<h3>Chief Financial Officer</h3><p>De financieel directeur die verder kijkt dan de cijfers en financiële regie brengt in tijden van verandering.</p></a>`
+    + `<a class="svc-item" href="${L('chief-executive-officer/')}">${LINE.knight}<h3>Chief Executive Officer</h3><p>De algemeen directeur die richting geeft en de organisatie in beweging krijgt, met een stevig financieel fundament.</p></a>`);
   set('#values', WAARDEN.map(w=>`<div>${LINE[w.ico]}<h3>${esc(w.t)}</h3><p>${esc(w.p)}</p></div>`).join(''));
   set('#cases', CASES.map(c=>`
     <a class="case" href="${L(c.url)}">
@@ -352,7 +352,7 @@ function renderVertical(id){
       <p style="margin-top:16px;font-size:.92rem">Op de hoogte blijven? <a href="mailto:jan-willem.onink@cfocapabel.nl?subject=${encodeURIComponent('Houd mij op de hoogte – '+v.short)}">Laat het ons weten</a>.</p></div>
   </div>
   <div>
-    ${v.img?`<img class="vimg" src="${L(v.img)}" alt="Partner van CFO Capabel op de werkvloer" loading="lazy">`:''}
+    ${v.img?`<img class="vimg" src="${L(v.img)}" alt="Partner van CFO &amp; CEO Capabel op de werkvloer" loading="lazy">`:''}
     <div class="scan" id="scan">
       <h2 id="scan-h">Quickscan: is dit uw situatie?</h2>
       <p class="note">5 vragen, 30 seconden. Uw antwoorden worden niet opgeslagen of verstuurd.</p>
@@ -384,7 +384,7 @@ ${ctaBlock(v)}`);
     res.classList.add('show');
     res.querySelector('.meter i').style.width = (score/v.scan.length*100)+'%';
     const [t,p] = score>=4 ? ['Hoge urgentie','Er spelen meerdere signalen tegelijk. Een kort gesprek met een partner die dit vaker heeft gedaan, helpt om de prioriteiten scherp te krijgen.']
-      : score>=2 ? ['Aandacht gewenst','Er zijn duidelijke aanknopingspunten. Een parttime of fractional CFO kan hier vaak snel overzicht brengen.']
+      : score>=2 ? ['Aandacht gewenst','Er zijn duidelijke aanknopingspunten. Een parttime CFO of CEO brengt hier vaak snel overzicht en richting.']
       : ['Weinig signalen','Op dit moment lijkt er weinig acuut te spelen. Houd de checkpunten periodiek in de gaten.'];
     res.querySelector('.rt').textContent = `${t} (${score} van ${v.scan.length})`;
     res.querySelector('.rp').textContent = p;
