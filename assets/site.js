@@ -144,6 +144,8 @@ const BLOGS = [
  ['Bedrijfsintegratie? Deze checklist helpt u op weg','/bedrijfsintegratie-deze-checklist-helpt-u-op-weg/']
 ];
 
+const KLANTLOGO = ["Europarcs.webp", "Maxilia-groot.webp", "Nebig_logo.webp", "amarna-1.webp", "asbeter.webp", "asci.webp", "cargo-control-company.webp", "club-logistic-services.webp", "countus.webp", "damen-logo-300x56-1.webp", "dgpress.webp", "dianet.webp", "dyanix.webp", "eyra-leap.webp", "fonteyn.webp", "hca.webp", "karhof.webp", "kendrion.webp", "kiremko-1.webp", "lemtech.webp", "liante-zorggroep.webp", "mams.webp", "meander.webp", "microfix.webp", "mixmasters.webp", "nenspower.webp", "nictiz.webp", "nieuw-unicum.webp", "ooc.webp", "perpetual.webp", "pleco.webp", "pro-groep.webp", "prokino.webp", "pservices.webp", "rabelink.webp", "result-laboratorium.webp", "ruma.webp", "speakup.webp", "sra.webp", "timon.webp", "u-center.webp", "vanderheijden.webp", "vandoorne.webp", "vbt.webp", "vorm.webp", "wattlab.webp", "wepublic-1.webp", "zlm.webp", "zorggroep-almere.webp"];
+
 /* ---------- helpers ---------- */
 const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const $ = s => document.querySelector(s);
@@ -158,7 +160,6 @@ function header(){
   return `
 <div class="topbar"><div class="wrap">
   <div class="left">Vraag onze whitepaper 'De Change Financial Officer' aan. <a href="${CFO}/whitepaper/de-change-financial-officer/" target="_blank" rel="noopener">Aanvragen</a></div>
-  <div class="right"><span>Geen CFO maar een <a href="${CEO}" target="_blank" rel="noopener">CEO nodig?</a></span><span>Of <a href="https://rvacapabel.nl" target="_blank" rel="noopener">RVA nodig?</a></span></div>
 </div></div>
 <header class="hdr"><div class="wrap">
   <a class="logo" href="index.html"><img src="assets/logo-cfo-ceo.svg" alt="CFO – CEO Capabel" width="100" height="70"></a>
@@ -170,14 +171,23 @@ function header(){
       ${DIENSTEN.map(d=>`<a href="${CFO}/dienst/${d.slug}/" target="_blank" rel="noopener">${esc(d.t)}</a>`).join('')}
       <a href="${CFO}/change-financial-officer/" target="_blank" rel="noopener">Change Financial Officer</a>
     </div></div>
+    <a href="${CFO}/change-financial-officer/" target="_blank" rel="noopener">Change Financial Officer</a>
     <a href="index.html#klantcases">Klantcases</a>
-    <a href="index.html#kennis">Kennis</a>
+    <a href="index.html#kennis">Whitepapers</a>
+    <a href="${CFO}/blog/" target="_blank" rel="noopener">Blog</a>
     <a href="index.html#team">Team</a>
-    <a class="btn" href="index.html#contact">Contact</a>
+    <a href="index.html#contact">Contact</a>
+    <div class="hbtns"><a class="obtn" href="https://rvacapabel.nl" target="_blank" rel="noopener">RVA nodig?</a><span>of</span><a class="obtn" href="${CEO}" target="_blank" rel="noopener">CEO nodig?</a></div>
   </nav>
   <button class="burger" id="burger" aria-label="Menu openen" aria-expanded="false"><span></span></button>
 </div></header>`;
 }
+const FI = {
+  home:'<svg viewBox="0 0 24 24"><path d="M3 21V9l5-4 5 4v12H3zm2-2h2v-4h2v4h2v-9L8 7.5 5 10zM15 21V11h6v10z"/></svg>',
+  phone:'<svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11 11 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg>',
+  mail:'<svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zm2 2v.5l7 4.5 7-4.5V7zm0 2.9V17h14V9.9l-7 4.5z"/></svg>',
+  kvk:'<svg viewBox="0 0 24 24"><path d="M3 6h7l2 2h9v11H3zm2 4v7h14v-7z"/></svg>'
+};
 function footer(){
   return `
 <footer class="ftr"><div class="wrap">
@@ -185,17 +195,19 @@ function footer(){
     <div>
       <img class="lw" src="assets/logo-cfo-ceo-wit.svg" alt="CFO – CEO Capabel" width="160" height="112">
       <p style="color:#d0d0d0">CFO Capabel helpt bedrijven en zorginstellingen met het verbeteren van de financiële gezondheid en toekomstbestendigheid door inzet van betrokken CFO's, parttime en fulltime.</p>
+      <a class="afspraak" href="index.html#contact">→ Maak een afspraak</a>
       <ul class="contactlist">
-        <li>De Helling 6, 3911 VA Rhenen</li>
-        <li><a href="tel:+31646978478">06-46978478</a></li>
-        <li><a href="mailto:jan-willem.onink@cfocapabel.nl">jan-willem.onink@cfocapabel.nl</a></li>
-        <li>KvK: 70258201</li>
+        <li>${FI.home}De Helling 6, 3911 VA Rhenen</li>
+        <li>${FI.phone}<a href="tel:+31646978478">06-46978478</a></li>
+        <li>${FI.mail}<a href="mailto:jan-willem.onink@cfocapabel.nl">jan-willem.onink@cfocapabel.nl</a></li>
+        <li>${FI.kvk}KvK: 70258201</li>
       </ul>
     </div>
     <div><h4>Verticals</h4><ul>${VERTICALS.map(v=>`<li><a href="${vUrl(v)}">${esc(v.short)}</a></li>`).join('')}</ul></div>
     <div><h4>Diensten</h4><ul>${DIENSTEN.map(d=>`<li><a href="${CFO}/dienst/${d.slug}/" target="_blank" rel="noopener">${esc(d.t)}</a></li>`).join('')}</ul>
       <h4 style="margin-top:26px">Over ons</h4><ul>
-      <li><a href="index.html#team">Team</a></li><li><a href="index.html#klantcases">Klantcases</a></li><li><a href="${CFO}/kennisbank/" target="_blank" rel="noopener">Kennisbank</a></li><li><a href="index.html#contact">Contact</a></li></ul></div>
+      <li><a href="index.html#team">Team</a></li><li><a href="index.html#klantcases">Klantcases</a></li><li><a href="${CFO}/kennisbank/" target="_blank" rel="noopener">Kennisbank</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+      <a class="fli" href="https://www.linkedin.com/company/cfo-capabel/" target="_blank" rel="noopener" aria-label="CFO Capabel op LinkedIn">${ICONS.li}</a></div>
     <div><h4>Whitepapers</h4><ul class="arrows">${WHITEPAPERS.map(w=>`<li style="border-color:#222"><a href="${CFO}${w[1]}" target="_blank" rel="noopener" style="color:#a7a7a7">${esc(w[0])}</a></li>`).join('')}</ul>
       <p style="margin-top:26px;display:flex;align-items:center;gap:14px;color:#d0d0d0">CFO Capabel ondersteunt: <img src="assets/mercyships.png" alt="Mercy Ships" style="height:52px;width:auto"></p></div>
   </div>
@@ -261,6 +273,15 @@ function renderHome(){
   set('#wp', WHITEPAPERS.map(w=>`<li><a href="${CFO}${w[1]}" target="_blank" rel="noopener">${esc(w[0])}</a></li>`).join(''));
   set('#blog', BLOGS.map(w=>`<li><a href="${CFO}${w[1]}" target="_blank" rel="noopener">${esc(w[0])}</a></li>`).join(''));
   set('#cta', ctaBlock());
+  set('#logos', '<div class="track">' + [...KLANTLOGO, ...KLANTLOGO].map(f=>`<img src="assets/klanten/${f}" alt="" loading="lazy">`).join('') + '</div>');
+  const nf = $('#nieuwsbrief-form');
+  if (nf) nf.addEventListener('submit', e=>{
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(nf));
+    const body = `Graag aanmelden voor de e-mailnieuwsbrief van CFO Capabel.%0D%0A%0D%0ANaam: ${encodeURIComponent(d.voornaam+' '+d.achternaam)}%0D%0ABedrijf: ${encodeURIComponent(d.bedrijf)}%0D%0AE-mail: ${encodeURIComponent(d.email)}`;
+    window.location.href = `mailto:jan-willem.onink@cfocapabel.nl?subject=${encodeURIComponent('Aanmelding nieuwsbrief')}&body=${body}`;
+    $('#nf-msg').textContent = 'Uw e-mailprogramma opent met een ingevulde aanmelding. Verstuur deze om de aanmelding af te ronden.';
+  });
   initVideo();
 }
 
