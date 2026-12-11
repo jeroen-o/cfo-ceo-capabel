@@ -160,16 +160,17 @@ const role = v => 'Directeur ' + v.title;
 function header(){
   const page = document.body.dataset.page;
   return `
-<div class="topbar"><div class="wrap">
+<a class="skip" href="#main">Direct naar de inhoud</a>
+<div class="topbar" role="region" aria-label="Aankondiging"><div class="wrap">
   <div class="left">Lees onze whitepaper 'De Chief Financial Officer'. <a href="${L('whitepaper/de-change-financial-officer/')}">Bekijken</a></div>
 </div></div>
 <header class="hdr"><div class="wrap">
   <a class="logo" href="${L('')}"><img src="${L('assets/logo-cfo-ceo.svg')}" alt="CFO &amp; CEO Capabel" width="100" height="70"></a>
   <nav class="nav" id="nav" aria-label="Hoofdmenu">
-    <div class="dd"><button type="button" aria-haspopup="true">Sectoren</button><div class="menu">
+    <div class="dd"><button type="button" aria-expanded="false">Sectoren</button><div class="menu">
       ${VERTICALS.map(v=>`<a href="${vUrl(v)}"${page===v.id?' class="active"':''}>${esc(v.short)}</a>`).join('')}
     </div></div>
-    <div class="dd"><button type="button" aria-haspopup="true">Diensten</button><div class="menu">
+    <div class="dd"><button type="button" aria-expanded="false">Diensten</button><div class="menu">
       ${DIENSTEN.map(d=>`<a href="${L('dienst/'+d.slug+'/')}">${esc(d.t)}</a>`).join('')}
       <a href="${L('chief-financial-officer/')}">Chief Financial Officer</a>
       <a href="${L('chief-executive-officer/')}">Chief Executive Officer</a>
@@ -178,7 +179,7 @@ function header(){
     <a href="${L('chief-financial-officer/')}">Chief Financial Officer</a>
     <a href="${L('chief-executive-officer/')}">Chief Executive Officer</a>
     <a href="${L('klantcases/')}">Klantcases</a>
-    <div class="dd"><button type="button" aria-haspopup="true">Kennis</button><div class="menu">
+    <div class="dd"><button type="button" aria-expanded="false">Kennis</button><div class="menu">
       <a href="${L('whitepapers/')}">Whitepapers</a>
       <a href="${L('blog/')}">Blog</a>
       <a href="${L('kennisbank/')}">Kennisbank</a>
@@ -187,7 +188,7 @@ function header(){
     <a href="${L('contact/')}">Contact</a>
     <div class="hbtns"><a class="obtn" href="${L('chief-executive-officer/')}">CEO nodig?</a></div>
   </nav>
-  <button class="burger" id="burger" aria-label="Menu openen" aria-expanded="false"><span></span></button>
+  <button class="burger" id="burger" aria-label="Menu openen" aria-expanded="false" aria-controls="nav"><span></span></button>
 </div></header>`;
 }
 const FI = {
@@ -212,13 +213,13 @@ function footer(){
         <li>${FI.kvk}KvK: 70258201</li>
       </ul>
     </div>
-    <div><h4>Sectoren</h4><ul>${VERTICALS.map(v=>`<li><a href="${vUrl(v)}">${esc(v.short)}</a></li>`).join('')}</ul>
-      <h4 style="margin-top:26px">Diensten</h4><ul>${DIENSTEN.map(d=>`<li><a href="${L('dienst/'+d.slug+'/')}">${esc(d.t)}</a></li>`).join('')}
+    <div><h2 class="fh">Sectoren</h2><ul>${VERTICALS.map(v=>`<li><a href="${vUrl(v)}">${esc(v.short)}</a></li>`).join('')}</ul>
+      <h2 class="fh" style="margin-top:26px">Diensten</h2><ul>${DIENSTEN.map(d=>`<li><a href="${L('dienst/'+d.slug+'/')}">${esc(d.t)}</a></li>`).join('')}
       <li><a href="${L('chief-financial-officer/')}">Chief Financial Officer</a></li><li><a href="${L('chief-executive-officer/')}">Chief Executive Officer</a></li></ul></div>
-    <div><h4>Over ons</h4><ul>
+    <div><h2 class="fh">Over ons</h2><ul>
       <li><a href="${L('ons-team/')}">Team</a></li><li><a href="${L('klantcases/')}">Klantcases</a></li><li><a href="${L('whitepapers/')}">Whitepapers</a></li><li><a href="${L('blog/')}">Blog</a></li><li><a href="${L('kennisbank/')}">Kennisbank</a></li><li><a href="${L('contact/')}">Contact</a></li></ul>
       <a class="fli" href="https://www.linkedin.com/company/cfo-capabel/" target="_blank" rel="noopener" aria-label="CFO Capabel op LinkedIn">${ICONS.li}</a></div>
-    <div><h4>Whitepapers</h4><ul class="arrows">${WHITEPAPERS.map(w=>`<li style="border-color:#222"><a href="${L(w[1])}" style="color:#a7a7a7">${esc(w[0])}</a></li>`).join('')}</ul>
+    <div><h2 class="fh">Whitepapers</h2><ul class="arrows">${WHITEPAPERS.map(w=>`<li style="border-color:#222"><a href="${L(w[1])}" style="color:#a7a7a7">${esc(w[0])}</a></li>`).join('')}</ul>
       <p style="margin-top:26px;display:flex;align-items:center;gap:14px;color:#d0d0d0">CFO Capabel ondersteunt: <img src="${L('assets/mercyships.png')}" alt="Mercy Ships" style="height:52px;width:auto"></p></div>
   </div>
   <div class="bottom"><span>Copyright © ${new Date().getFullYear()} CFO &amp; CEO Capabel</span>
@@ -262,19 +263,19 @@ function shareBar(){
 
 /* ---------- herbruikbare blokken ---------- */
 const vCard = v => `
-  <a class="vcard" href="${vUrl(v)}">
+  <a class="vcard" href="${vUrl(v)}" aria-label="${esc(v.title)}: lees meer over deze sector en ${esc(v.lead)}">
     <div class="vico">${ICONS[v.icon]}</div>
     <h3>${esc(v.title)}</h3>
     <div class="sub">${esc(v.sub)}</div>
     <p>${esc(v.pitch)}</p>
     <div class="who"><img src="${L('assets/team/'+v.foto+'.jpg')}" alt="" loading="lazy"><b>${esc(v.lead)}</b><span>${esc(role(v))}</span></div>
-    <span class="more">Lees meer <svg viewBox="0 0 24 24"><path d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6z"/></svg></span>
+    <span class="more" aria-hidden="true">Lees meer <svg viewBox="0 0 24 24"><path d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6z"/></svg></span>
   </a>`;
 
 const FUNCTIE = {'Peter Waterman':'Managing Partner','Jan-Willem Onink':'Commercieel directeur','Robert van de Graaf':'Partner Executive Search'};
 const funcOf = n => FUNCTIE[n] || 'Executive Partner';
 const teamGrid = () => TEAM.map(([n,f])=>{const v=leadOf(n);return `
-    <a class="member" href="${L('ons-team/'+f+'/')}"><img src="${L('assets/team/'+f+'.jpg')}" alt="${esc(n)}" loading="lazy"><b>${esc(n)}</b>${v?`<small>${esc(role(v))}</small>`:`<small class="ep">${esc(funcOf(n))}</small>`}</a>`}).join('');
+    <a class="member" href="${L('ons-team/'+f+'/')}"><img src="${L('assets/team/'+f+'.jpg')}" alt="" loading="lazy"><b>${esc(n)}</b>${v?`<small>${esc(role(v))}</small>`:`<small class="ep">${esc(funcOf(n))}</small>`}</a>`}).join('');
 
 function initVideos(){
   const pl = $('#player');
@@ -304,7 +305,8 @@ function renderHome(){
   set('#svc', DIENSTEN.map(d=>`
     <a class="svc-item" href="${L('dienst/'+d.slug+'/')}">${LINE[d.ico]}<h3>${esc(d.t)}</h3><p>${esc(d.p)}</p></a>`).join('')
     + `<a class="svc-item" href="${L('chief-financial-officer/')}">${LINE.rocket}<h3>Chief Financial Officer</h3><p>Financiële regie in tijden van transitie: de CFO die verder kijkt dan de cijfers.</p></a>`
-    + `<a class="svc-item" href="${L('chief-executive-officer/')}">${LINE.knight}<h3>Chief Executive Officer</h3><p>Een interim- of parttime algemeen directeur die richting geeft, met een stevig financieel fundament.</p></a>`);
+    + `<a class="svc-item" href="${L('chief-executive-officer/')}">${LINE.knight}<h3>Chief Executive Officer</h3><p>Een interim- of parttime algemeen directeur die richting geeft, met een stevig financieel fundament.</p></a>`
+    + `<a class="svc-item svc-cta" href="#contact">${LINE.chat}<h3>Twijfelt u nog?</h3><p>In een vrijblijvend gesprek bepalen we samen welke rol en inzet bij u past.</p><span class="more">Plan een kennismaking</span></a>`);
   set('#values', WAARDEN.map(w=>`<div>${LINE[w.ico]}<h3>${esc(w.t)}</h3><p>${esc(w.p)}</p></div>`).join(''));
   set('#cases', CASES.map(c=>`
     <a class="case" href="${L(c.url)}">
@@ -352,10 +354,10 @@ function renderVertical(id){
   <div>
     ${v.img?`<img class="vimg" src="${L(v.img)}" alt="Partner van CFO Capabel op de werkvloer" loading="lazy">`:''}
     <div class="scan" id="scan">
-      <h2>Quickscan: is dit uw situatie?</h2>
+      <h2 id="scan-h">Quickscan: is dit uw situatie?</h2>
       <p class="note">5 vragen, 30 seconden. Uw antwoorden worden niet opgeslagen of verstuurd.</p>
-      ${v.scan.map((q,i)=>`<div class="q"><span>${esc(q)}</span><div class="yn" data-i="${i}"><button type="button" data-a="1">Ja</button><button type="button" data-a="0">Nee</button></div></div>`).join('')}
-      <div class="result"><b class="rt"></b><div class="meter"><i></i></div><div class="rp"></div>
+      ${v.scan.map((q,i)=>`<div class="q"><span id="q${i}">${esc(q)}</span><div class="yn" role="group" aria-labelledby="q${i}" data-i="${i}"><button type="button" data-a="1" aria-pressed="false">Ja</button><button type="button" data-a="0" aria-pressed="false">Nee</button></div></div>`).join('')}
+      <div class="result" aria-live="polite"><b class="rt"></b><div class="meter"><i></i></div><div class="rp"></div>
         <a class="btn" style="margin-top:14px" href="#contact">Spreek ${esc(v.lead.split(' ')[0])}</a></div>
     </div>
   </div>
@@ -373,7 +375,7 @@ ${ctaBlock(v)}`);
   scan.addEventListener('click', e=>{
     const b = e.target.closest('button[data-a]'); if(!b) return;
     const grp = b.parentElement, i = +grp.dataset.i;
-    grp.querySelectorAll('button').forEach(x=>x.classList.toggle('on', x===b));
+    grp.querySelectorAll('button').forEach(x=>{x.classList.toggle('on', x===b); x.setAttribute('aria-pressed', x===b);});
     let a = +b.dataset.a; if (v.invert && v.invert.includes(i)) a = 1-a;
     ans[i] = a;
     const n = Object.keys(ans).length, score = Object.values(ans).reduce((s,x)=>s+x,0);
@@ -409,5 +411,41 @@ document.addEventListener('DOMContentLoaded', ()=>{
   // deelknoppen op elke pagina
   if (!$('#share')) { const c = $('#cta'); const d = document.createElement('div'); d.id='share'; if (c) c.before(d); else $('main').append(d); }
   set('#share', shareBar());
-  initVideos(); initNewsletter();
+  initVideos(); initNewsletter(); initA11y();
 });
+
+function initA11y(){
+  const main = $('main'); if (main) { if (!main.id) main.id = 'main'; main.setAttribute('tabindex','-1'); const sk = $('.skip'); if (sk) sk.setAttribute('href', '#'+main.id); }
+  // uitklapmenu's: klikken, Escape en buiten klikken
+  const dds = [...document.querySelectorAll('.dd')];
+  const close = (except) => dds.forEach(d=>{ if(d!==except){ d.classList.remove('open'); d.querySelector('button').setAttribute('aria-expanded','false'); }});
+  dds.forEach(d=>{ const b = d.querySelector('button');
+    b.addEventListener('click', e=>{ e.stopPropagation(); const o = !d.classList.contains('open'); close(d); d.classList.toggle('open', o); b.setAttribute('aria-expanded', o); });
+    d.addEventListener('focusout', e=>{ if(!d.contains(e.relatedTarget)){ d.classList.remove('open'); b.setAttribute('aria-expanded','false'); }});
+  });
+  document.addEventListener('click', ()=>close());
+  document.addEventListener('keydown', e=>{ if(e.key==='Escape'){ const open = dds.find(d=>d.classList.contains('open')); close(); if(open) open.querySelector('button').focus();
+    const nav=$('#nav'), bg=$('#burger'); if(nav && nav.classList.contains('open')){ nav.classList.remove('open'); bg.setAttribute('aria-expanded','false'); bg.setAttribute('aria-label','Menu openen'); bg.focus(); } }});
+  const bg = $('#burger'); if (bg) bg.addEventListener('click', ()=> bg.setAttribute('aria-label', bg.getAttribute('aria-expanded')==='true' ? 'Menu sluiten' : 'Menu openen'));
+  // links die een nieuw venster openen
+  document.querySelectorAll('a[target="_blank"]').forEach(a=>{ if(!a.querySelector('.sr-only')) a.insertAdjacentHTML('beforeend','<span class="sr-only"> (opent in een nieuw venster)</span>'); });
+  // zijkolom op lange contentpagina's
+  const kind = document.body.dataset.kind;
+  const prose = document.querySelector('section.sec > .wrap > .prose');
+  if (prose && ['page','post','dienst','klantcase','whitepaper'].includes(kind) && !prose.closest('.cgrid')) {
+    const g = document.createElement('div'); g.className = 'cgrid';
+    prose.before(g); g.append(prose);
+    g.insertAdjacentHTML('beforeend', `<aside class="cside" aria-label="Contact en snelle links">
+      <div class="ccard"><img src="${L('assets/team/jan-willem-onink.jpg')}" alt="" width="72" height="72">
+        <p class="k">Direct contact</p><b>Jan-Willem Onink</b><span>Commercieel directeur</span>
+        <a href="tel:+31646978478">${FI.phone} 06-46978478</a>
+        <a href="mailto:jan-willem.onink@cfocapabel.nl">${FI.mail} Mail Jan-Willem</a>
+        <a class="btn" href="${L('contact/')}">Plan een kennismaking</a></div>
+      <nav class="cnav" aria-label="Wat zoekt u?"><p class="k">Wat zoekt u?</p>
+        <a href="${L('chief-financial-officer/')}">Een CFO (financieel directeur)</a>
+        <a href="${L('chief-executive-officer/')}">Een CEO (algemeen directeur)</a>
+        <a href="${L('diensten/')}">Alle diensten</a>
+        <a href="${L('klantcases/')}">Klantcases</a></nav>
+    </aside>`);
+  }
+}

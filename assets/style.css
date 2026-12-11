@@ -7,7 +7,7 @@
 
 :root{
   --red:#D61313; --red-d:#AE0F0F; --red-l:#FCEAEA;
-  --ink:#000; --grey:#54595F; --muted:#7a7f85; --line:#E6E6E6;
+  --ink:#000; --grey:#54595F; --muted:#5f6368; --line:#E6E6E6;
   --light:#F5F5F5; --bg:#fff; --black:#000;
   --max:1240px;
 }
@@ -58,7 +58,7 @@ p{margin:0 0 1em}
 .dd{position:relative}
 .dd>button:after{content:"";width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-3px)}
 .dd .menu{position:absolute;top:100%;left:0;min-width:290px;background:#fff;box-shadow:0 14px 40px rgba(0,0,0,.12);padding:10px 0;display:none;border-top:3px solid var(--red)}
-.dd:hover .menu,.dd:focus-within .menu{display:block}
+.dd:hover .menu,.dd.open .menu{display:block}
 .dd .menu a{display:block;padding:9px 20px;color:var(--ink);text-decoration:none;font-size:.95rem}
 .dd .menu a:hover{background:var(--light);color:var(--red)}
 .nav>a.btn{margin-left:10px;padding:11px 22px;background:var(--red);color:#fff;font-weight:500}
@@ -78,7 +78,7 @@ p{margin:0 0 1em}
 
 /* hero */
 .hero{background:var(--light);position:relative;overflow:hidden}
-.hero .grid{display:grid;grid-template-columns:minmax(0,860px);gap:40px;align-items:center;padding:clamp(48px,7vw,90px) 0 clamp(40px,5vw,60px)}
+.hero .grid{display:grid;grid-template-columns:minmax(0,860px);gap:40px;align-items:center;padding-top:clamp(48px,7vw,90px);padding-bottom:clamp(40px,5vw,60px)}
 .hero h1{margin-bottom:22px}
 .hero p{font-size:1.12rem;line-height:1.7}
 .hero .badges{display:flex;flex-direction:column;align-items:center;gap:22px}
@@ -113,14 +113,13 @@ p{margin:0 0 1em}
 .who span{font-size:.76rem;line-height:1.35;color:var(--muted);margin-top:4px}
 
 /* diensten */
-.svc{display:grid;grid-template-columns:1fr 2fr;gap:40px}
-.svc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.svc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-right:1px solid var(--line)}
 .svc-item{padding:28px 26px;border-left:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
 .svc-item:hover h3{color:var(--red)}
 .svc-item svg{width:46px;height:46px;stroke:var(--red);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 .svc-item h3{margin:16px 0 10px;font-size:1.2rem}
 .svc-item p{font-size:.94rem;margin:0}
-@media(max-width:980px){.svc{grid-template-columns:1fr}.svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:980px){.svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.svc-grid{grid-template-columns:1fr}}
 
 /* werkwijze */
@@ -200,7 +199,7 @@ p{margin:0 0 1em}
 .ftr{background:#000;color:#fff;padding:70px 0 30px;font-size:.92rem}
 .ftr .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.6fr;gap:40px}
 .ftr img.lw{width:160px;height:auto;margin-bottom:18px}
-.ftr h4{font-weight:500;font-size:1.05rem;margin-bottom:16px}
+.ftr h2.fh{font-weight:500;font-size:1.05rem;margin:0 0 16px;line-height:1.3}
 .ftr a{color:#a7a7a7;text-decoration:none}
 .ftr a:hover{color:#fff}
 .ftr ul{list-style:none;padding:0;margin:0}
@@ -353,7 +352,7 @@ a.member:hover b{color:var(--red)}
 .share span{font-weight:500;margin-right:6px}
 .sh{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:3px;color:#fff;text-decoration:none;font-weight:500;font-size:.85rem}
 .sh svg{width:16px;height:16px;fill:#fff}
-.sh.li{background:#0a66c2}.sh.wa{background:#25d366}.sh.ml{background:var(--grey)}
+.sh.li{background:#0a66c2}.sh.wa{background:#0f7a3d}.sh.ml{background:var(--grey)}
 .sh:hover{filter:brightness(.9)}
 .member small.ep{color:var(--grey);font-weight:400}
 .phead>div{min-width:0}.phead h1,.prose h2{hyphens:auto;overflow-wrap:break-word}
@@ -372,3 +371,75 @@ a.member:hover b{color:var(--red)}
 .vormen span{font-size:.9rem;line-height:1.5}
 @media(max-width:860px){.keuze{grid-template-columns:1fr}.vormen{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.vormen{grid-template-columns:1fr}}
+
+/* ---------- toegankelijkheid ---------- */
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;z-index:1000;background:var(--ink);color:#fff;padding:10px 16px;font-weight:600;text-decoration:none;transition:top .15s}
+.skip:focus{top:12px}
+main:focus{outline:none}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.cta :focus-visible,.topbar :focus-visible,.ftr :focus-visible,footer :focus-visible{outline-color:#fff}
+a.vcard:focus-visible,a.case:focus-visible,a.kz:focus-visible,a.svc-item:focus-visible,a.pcard:focus-visible,a.member:focus-visible{outline-offset:4px}
+.dd>button[aria-expanded="true"]{color:var(--red-d)}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+.nl .full{align-items:flex-start}.nl .full input{margin-top:3px;flex:none}
+
+/* ---------- diensten: CTA-tegel ---------- */
+.svc-item.svc-cta{background:var(--red);color:#fff}
+.svc-item.svc-cta svg{stroke:#fff}
+.svc-item.svc-cta:hover h3{color:#fff}
+.svc-item.svc-cta .more{display:inline-block;margin-top:14px;font-weight:600;border-bottom:2px solid #fff;padding-bottom:2px;font-size:.92rem}
+.head2 .link{margin-left:8px;white-space:nowrap}
+
+/* ---------- contentpagina's met zijkolom ---------- */
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(32px,5vw,72px);align-items:start}
+.cgrid .prose{max-width:760px}
+.cside{position:sticky;top:110px;display:flex;flex-direction:column;gap:20px}
+.ccard{background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);padding:24px;box-shadow:0 8px 28px rgba(0,0,0,.06);display:flex;flex-direction:column;gap:4px}
+.ccard img{width:72px;height:72px;border-radius:50%;object-fit:cover;margin-bottom:10px}
+.ccard b{font-size:1.05rem}
+.ccard span{color:var(--muted);font-size:.88rem;margin-bottom:10px}
+.ccard a:not(.btn){display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font-size:.92rem;padding:4px 0}
+.ccard a:not(.btn):hover{color:var(--red)}
+.ccard svg{width:16px;height:16px;fill:var(--red);flex:none}
+.ccard .btn{margin-top:12px;text-align:center}
+.cside .k{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--red);font-weight:600;margin:0 0 6px}
+.cnav{background:var(--light);padding:20px 24px;display:flex;flex-direction:column}
+.cnav a{color:var(--ink);text-decoration:none;padding:9px 0;border-bottom:1px solid var(--line);font-size:.92rem}
+.cnav a:last-child{border-bottom:0}
+.cnav a:hover{color:var(--red)}
+.cnav a:after{content:" →";color:var(--red)}
+@media(max-width:980px){.cgrid{grid-template-columns:minmax(0,1fr)}.cside{position:static;max-width:520px}}
+
+/* ---------- CEO-voordelen ---------- */
+.feats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0 10px}
+.feat{background:var(--light);padding:22px 20px}
+.feat img{width:56px;height:56px;object-fit:contain;display:block;margin-bottom:14px}
+.feat h3{font-size:1.02rem!important;margin:0 0 6px!important}
+.feat p{font-size:.9rem;margin:0;color:var(--grey)}
+
+@media(max-width:480px){.feats{grid-template-columns:1fr}}
+
+/* ---------- contactpagina ---------- */
+.cgrid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.cbox{background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);padding:32px;box-shadow:0 8px 28px rgba(0,0,0,.06)}
+.cbox img{width:96px;height:96px;border-radius:50%;object-fit:cover;margin-bottom:14px}
+.cbox h2{font-size:1.6rem;margin:2px 0 0}
+.cbox .muted{color:var(--muted);margin:0 0 16px}
+.cbox .k{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--red);font-weight:600;margin:0}
+.clist{list-style:none;padding:0;margin:0 0 18px}
+.clist a{display:flex;gap:10px;align-items:center;color:var(--ink);text-decoration:none;padding:6px 0;font-weight:500;overflow-wrap:anywhere}
+.clist a:hover{color:var(--red)}
+.clist .ic{color:var(--red);width:20px;text-align:center}
+h2.h3{font-size:1.3rem}
+.cchoice{display:grid;gap:12px;margin-top:14px}
+.cchoice a{display:block;padding:16px 20px;background:var(--light);border-left:4px solid var(--red);text-decoration:none;color:var(--ink)}
+.cchoice a:nth-child(2){border-left-color:#0055AF}
+.cchoice a:hover b{color:var(--red)}
+.cchoice b{display:block}
+.cchoice span{font-size:.9rem;color:var(--muted)}
+.cdata{display:grid;grid-template-columns:110px 1fr;gap:8px 16px;margin:14px 0 0}
+.cdata dt{color:var(--muted);font-size:.9rem}
+.cdata dd{margin:0}
+@media(max-width:860px){.cgrid2{grid-template-columns:minmax(0,1fr)}}
+.pbody h2{font-size:1.05rem;margin:4px 0 8px;line-height:1.3}
