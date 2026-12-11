@@ -93,6 +93,28 @@ ul.ticks li:before{content:"";position:absolute;left:4px;top:15px;width:9px;heig
 .trekker small{color:var(--muted);display:block}
 .trekker b{color:var(--red);font-size:1.1rem}
 
+/* media */
+.logo img{height:34px;display:block}
+.hero-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center}
+.hero-grid img{width:100%;border-radius:var(--radius);display:block;box-shadow:0 12px 32px rgba(0,0,0,.12)}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.vimg{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--radius);display:block;margin-bottom:18px}
+.avatar img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.avatar{overflow:hidden}
+.trekker .avatar{width:72px;height:72px}
+.card .trp{display:flex;align-items:center;gap:10px}
+.card .trp img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.video{padding:72px 0;background:#111;color:#fff}
+.video h2{color:#fff}
+.video .cols2{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;align-items:center}
+@media (max-width:900px){.video .cols2{grid-template-columns:1fr}}
+.player{position:relative;aspect-ratio:16/9;background:#000 center/cover;border-radius:var(--radius);overflow:hidden;cursor:pointer;border:0;width:100%;padding:0}
+.player:after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.25)}
+.player .play{position:absolute;z-index:1;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;background:var(--red);display:grid;place-items:center}
+.player .play svg{width:30px;height:30px;fill:#fff;margin-left:4px}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.band-img{background:#111;padding:0 0 72px}.band-img img{width:100%;display:block;border-radius:var(--radius)}
+
 /* closing */
 .cta-band{background:var(--red);color:#fff;padding:60px 0}
 .cta-band h2{color:#fff}
@@ -106,7 +128,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#top">CFO <span>&amp;</span> CEO Capabel</a>
+    <a class="logo" href="#top"><img src="assets/logo.png" alt="CFO Capabel"></a>
     <nav class="main" aria-label="Verticals">
       <a href="#pe">Private equity</a>
       <a href="#herstructurering">Herstructurering</a>
@@ -121,6 +143,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <main id="top">
 <section class="hero">
   <div class="wrap">
+    <div class="hero-grid"><div>
     <span class="eyebrow">Interim · Fractional · Executive &amp; board search</span>
     <h1>Vijf verticals waarin we aantoonbaar diepgang hebben</h1>
     <p class="lead">Elke vertical combineert een branche met een thema en heeft eigen kennis, key accounts en een vaste trekker. U spreekt dus meteen met een partner die uw situatie kent: van de deal tot de opvolging, en van de bank tot de raad van toezicht.</p>
@@ -128,12 +151,29 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
       <a class="btn" href="#verticals">Bekijk de verticals</a>
       <a class="btn ghost" href="#contact">Plan een kennismaking</a>
     </div>
+    </div>
+    <img src="assets/team-tafel.png" alt="Partners van CFO Capabel in overleg" width="680" height="453">
+    </div>
 
     <div class="grid5" id="verticals"></div>
   </div>
 </section>
 
 <div id="sections"></div>
+
+<section class="video" id="video">
+  <div class="wrap cols2">
+    <div>
+      <span class="eyebrow" style="color:#bbb">Video</span>
+      <h2>Verandering vraagt leiderschap</h2>
+      <p style="opacity:.85;margin-top:16px">Hoe zet een Change Financial Officer een organisatie in beweging? In deze video vertellen we hoe we werken, in elke vertical.</p>
+    </div>
+    <button class="player" id="player" style="background-image:url(assets/video.jpg)" aria-label="Video afspelen">
+      <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
+    </button>
+  </div>
+</section>
+<div class="band-img"><div class="wrap"><img src="assets/presentatie.webp" alt="Presentatie van CFO, CEO en RvA Capabel" loading="lazy" width="1600" height="800"></div></div>
 
 <section class="cta-band" id="contact">
   <div class="wrap">
@@ -166,7 +206,7 @@ const ICONS = {
 const V = [
  {id:'pe', icon:'chart', title:'Private equity/M&A & buy-and-build', sub:'PE-huizen, M&A-boutiques, portfoliobedrijven',
   pitch:'CFO\'s en CEO\'s die het ritme van private equity kennen: van 100-dagenplan en add-on-integratie tot exit.',
-  trekker:'Désirée van Boxtel',
+  trekker:'Désirée van Boxtel', foto:'assets/desiree.jpg',
   intro:'Na de deal begint het echte werk. Wij leveren CFO\'s en CEO\'s die het investeringsritme van private equity kennen: 100-dagenplan, waardecreatieplan, add-on-integratie en exit-readiness.',
   momenten:['Net overgenomen: 100-dagenplan en een rapportage op PE-niveau','Buy-and-build: integratie van add-ons in één finance-functie','Vertrek of uitval van de CFO in een portfoliobedrijf','Voorbereiding op exit: vendor due diligence en equity story','Refinanciering of dividend-recap'],
   diensten:['Interim CFO post-deal','Fractional CFO voor kleinere portfoliobedrijven','Executive search CFO/CEO voor het portfolio','Exit-readiness-traject'],
@@ -180,7 +220,7 @@ const V = [
 
  {id:'herstructurering', icon:'bank', title:'Herstructurering & financiers', sub:'Banken (bijzonder beheer), alternatieve financiers, turnaround',
   pitch:'Rust, cijfers en een geloofwaardig herstelplan als de bank meekijkt. Wij kennen beide kanten van de tafel.',
-  trekker:'Victor Verstappen',
+  trekker:'Victor Verstappen', foto:'assets/victor.jpg',
   intro:'Als de bank meekijkt, telt elke week. Onze partners kennen beide kanten van de tafel en brengen rust, cijfers en een geloofwaardig herstelplan waar financier en aandeelhouder op kunnen bouwen.',
   momenten:['Convenantbreuk of overdracht naar bijzonder beheer','Liquiditeitskrapte: 13-wekenprognose nodig','Een financier eist versterking van het management (CRO/CFO)','WHOA-traject of herfinanciering','Doorstart of carve-out na herstructurering'],
   diensten:['Interim CFO/CRO in distressed situaties','Onafhankelijke business review voor financiers','Herstelplan en 13-weeks cashflow','Executive search na de turnaround'],
@@ -194,8 +234,8 @@ const V = [
   invert:[1]},
 
  {id:'familie', icon:'factory', title:'Familiebedrijven & industrie', sub:'incl. food',
-  pitch:'Opvolging, governance en verkoop: ons grootste team partners met diepgang in familiebedrijven.',
-  trekker:'Jos Weijmer',
+  img:'assets/team.webp', pitch:'Opvolging, governance en verkoop: ons grootste team partners met diepgang in familiebedrijven.',
+  trekker:'Jos Weijmer', foto:'assets/jos.jpg',
   intro:'Familiebedrijven denken in generaties, maar de financiële sturing moet vaak een stap mee groeien. Wij helpen met opvolging, het professionaliseren van governance en een zorgvuldige verkoop, met respect voor wat er is opgebouwd.',
   momenten:['Opvolging: de volgende generatie of een externe CEO/CFO','Eerste RvC/RvA instellen of professionaliseren','Verkoop aan strategische koper of PE','Groei vraagt om ERP, kostprijsinzicht en planning','Food & industrie: druk op marge door grondstof-, energie- en loonkosten'],
   diensten:['Parttime/fractional CFO','Interim CEO bij opvolging','Begeleiding verkoopgereedheid','Search voor directie en RvC/RvA'],
@@ -209,7 +249,7 @@ const V = [
 
  {id:'tech', icon:'chip', title:'Tech & life sciences', sub:'ICT, deep tech, biotech, scale-ups',
   pitch:'Van software tot biotech: funding rounds, runway en investor reporting, met een stevige verbinding met PE en venture capital.',
-  trekker:'Arjan Toor',
+  trekker:'Arjan Toor', foto:'assets/arjan.webp',
   intro:'Scale-ups groeien vaak sneller dan hun finance-functie. Wij leveren CFO\'s die funding rounds, investor reporting, runwaymanagement en subsidies kennen, zodat de founders zich op product en markt kunnen richten.',
   momenten:['Voorbereiding op Series A/B of een venture debt-ronde','Runway < 18 maanden en burn moet omlaag','Investeerders vragen om professionele rapportage en board packs','Subsidies en regelingen (WBSO, Innovatiekrediet, EU) optimaliseren','Van founder-led naar professionele directie'],
   diensten:['Fractional CFO voor scale-ups','Interim CFO rond een funding round','Data room en due diligence','Search CFO/COO/CEO'],
@@ -223,7 +263,7 @@ const V = [
 
  {id:'zorg', icon:'hands', title:'Diensten, zorg & maatschappij', sub:'zorg, zakelijke dienstverlening, wonen, onderwijs',
   pitch:'Partners die zelf toezichthouder zijn, dus ook de natuurlijke partner voor board search.',
-  trekker:'Richard Bot',
+  trekker:'Richard Bot', foto:'assets/richard.jpg',
   intro:'In zorg, wonen en onderwijs gaan financiële gezondheid en maatschappelijke opgave hand in hand. Onze partners kennen de sector van binnenuit, ook vanuit hun eigen rol als toezichthouder.',
   momenten:['Tekorten, krappe arbeidsmarkt en druk op tarieven','Fusie of samenwerking tussen instellingen','Vacature in de raad van bestuur of raad van toezicht','Woningcorporaties: investeringsopgave versus financiële ratio\'s','Zakelijke dienstverlening: van partnership naar professionele organisatie'],
   diensten:['Interim bestuurder/CFO','Board search RvT/RvC','Zelfevaluatie en governance-review','Financiële meerjarenstrategie'],
@@ -245,7 +285,7 @@ document.getElementById('verticals').innerHTML = V.map(v=>`
     <h3>${esc(v.title)}</h3>
     <div class="sub">${esc(v.sub)}</div>
     <p>${esc(v.pitch)}</p>
-    <div class="tr">Trekker<b>${esc(v.trekker)}</b></div>
+    <div class="tr trp"><img src="${v.foto}" alt="" loading="lazy"><div>Trekker<b>${esc(v.trekker)}</b></div></div>
   </a>`).join('');
 
 document.getElementById('sections').innerHTML = V.map(v=>`
@@ -265,6 +305,7 @@ document.getElementById('sections').innerHTML = V.map(v=>`
           <div class="content-ideas">${v.ideas.map(i=>`<div class="idea"><div class="k">${esc(i.k)}</div><div class="t">${esc(i.t)}</div><p>${esc(i.p)}</p></div>`).join('')}</div></div>
       </div>
       <div>
+        ${v.img?`<img class="vimg" src="${v.img}" alt="Partner van CFO Capabel op de werkvloer" loading="lazy">`:''}
         <div class="scan" data-v="${v.id}">
           <h3>Quickscan: is dit uw situatie?</h3>
           <p style="margin:0 0 8px;color:var(--muted);font-size:.92rem">5 vragen, 30 seconden. Uw antwoorden worden niet opgeslagen.</p>
@@ -272,7 +313,7 @@ document.getElementById('sections').innerHTML = V.map(v=>`
           <div class="result"><b class="rt"></b><div class="meter"><i></i></div><div class="rp"></div>
             <a class="btn" style="margin-top:12px" href="#contact">Spreek ${esc(v.trekker.split(' ')[0])}</a></div>
         </div>
-        <div class="trekker"><div class="avatar">${initials(v.trekker)}</div>
+        <div class="trekker"><div class="avatar"><img src="${v.foto}" alt="${esc(v.trekker)}" loading="lazy"></div>
           <div><small>Trekker van deze vertical</small><b>${esc(v.trekker)}</b></div></div>
       </div>
     </div>
@@ -303,6 +344,12 @@ document.querySelectorAll('.scan').forEach(scan=>{
     res.querySelector('.rp').textContent = p;
   });
 });
+
+// Video: laad YouTube pas na klik (privacy-vriendelijk, geen cookies vooraf)
+document.getElementById('player').addEventListener('click',function(){
+  this.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/vvrA0Bx3Rmk?autoplay=1&rel=0" title="CFO Capabel video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+  this.style.cursor='default';
+},{once:true});
 </script>
 </body>
 </html>
