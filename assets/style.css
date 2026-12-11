@@ -357,3 +357,18 @@ a.member:hover b{color:var(--red)}
 .sh:hover{filter:brightness(.9)}
 .member small.ep{color:var(--grey);font-weight:400}
 .phead>div{min-width:0}.phead h1,.prose h2{hyphens:auto;overflow-wrap:break-word}
+/* CFO of CEO-keuze */
+.keuze{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.kz{display:flex;flex-direction:column;background:#fff;border:1px solid #e3e3e3;border-top:4px solid var(--red);padding:28px;text-decoration:none;color:inherit;box-shadow:0 6px 24px rgba(0,0,0,.05);transition:transform .15s,box-shadow .15s}
+.kz:nth-child(2){border-top-color:#0055AF}
+.kz:nth-child(2) .kicker{color:#0055AF}
+.kz:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,0,0,.09)}
+.kz h3{margin:6px 0 8px;font-size:1.3rem}
+.kz .checks{margin:10px 0 18px;flex:1}
+.kz .link{align-self:flex-start}
+.vormen{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+.vormen div{background:var(--light);padding:16px 18px}
+.vormen b{display:block;color:var(--red);margin-bottom:4px}
+.vormen span{font-size:.9rem;line-height:1.5}
+@media(max-width:860px){.keuze{grid-template-columns:1fr}.vormen{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.vormen{grid-template-columns:1fr}}
