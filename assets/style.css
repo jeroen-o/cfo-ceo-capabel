@@ -509,3 +509,16 @@ h2.h3{font-size:1.3rem}
 .mk-links{margin:0;padding-left:18px}
 @media(max-width:760px){.mk-keuze,.mk-grid{grid-template-columns:minmax(0,1fr)}}
 .kz h2.h3{margin:6px 0 8px;font-size:1.3rem}
+
+/* Nieuws */
+.nw-nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.nw-nav a{border:1.5px solid var(--red);color:var(--red);padding:8px 14px;border-radius:3px;text-decoration:none;font-weight:500;font-size:.88rem}
+.nw-nav a:hover{background:var(--red);color:#fff}
+.nw-nav a.nw-other.is-cfo{--red:#D61313}
+.nw-nieuw{display:flex;gap:18px;align-items:flex-start;background:var(--red-l);border-left:5px solid var(--red);padding:18px 22px;margin-bottom:34px}
+.nw-nieuw .k{background:var(--red);color:#fff;font-weight:600;font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;padding:4px 10px;border-radius:2px;flex:none}
+.nw-nieuw p{margin:4px 0 0}
+.nw-h{margin-top:46px}
+.pcard .pbody h3{font-size:1.05rem;margin:4px 0 8px;line-height:1.3}
+.nw-brief{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:var(--light);padding:26px 28px;margin-top:46px}
+.nw-brief h2{margin:0 0 4px;font-size:1.3rem}.nw-brief p{margin:0}

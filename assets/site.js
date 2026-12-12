@@ -202,6 +202,8 @@ function header(){
       <a href="${L('whitepapers/')}">Whitepapers</a>
       <a href="${L('blog/')}">Blog</a>
       <a href="${L('kennisbank/')}">Kennisbank</a>
+      <a href="${L('nieuws/cfo/')}">Nieuws voor de CFO</a>
+      <a class="is-ceo" href="${L('nieuws/ceo/')}">Nieuws voor de CEO</a>
       <a href="${L('kennis/100-dagenchecklist-cfo/')}">100-dagenchecklist CFO</a>
       <a href="${L('kennis/100-dagenchecklist-ceo/')}">100-dagenchecklist CEO</a>
     </div></div>
@@ -236,8 +238,8 @@ function footer(){
     </div>
     <div><h2 class="fh">Sectoren</h2><ul>${VERTICALS.map(v=>`<li><a href="${vUrl(v)}">${esc(v.short)}</a></li>`).join('')}</ul>
 </div>
-    <div><h2 class="fh">Diensten CFO</h2><ul>${MENU_CFO.map(([t,u])=>`<li><a href="${L(u)}">${esc(t)}</a></li>`).join('')}</ul>
-      <h2 class="fh" style="margin-top:26px">Diensten CEO</h2><ul>${MENU_CEO.map(([t,u])=>`<li><a href="${L(u)}">${esc(t)}</a></li>`).join('')}</ul></div>
+    <div><h2 class="fh">Diensten CFO</h2><ul>${MENU_CFO.map(([t,u])=>`<li><a href="${L(u)}">${esc(t)}</a></li>`).join('')}<li><a href="${L('nieuws/cfo/')}">Nieuws voor de CFO</a></li></ul>
+      <h2 class="fh" style="margin-top:26px">Diensten CEO</h2><ul>${MENU_CEO.map(([t,u])=>`<li><a href="${L(u)}">${esc(t)}</a></li>`).join('')}<li><a href="${L('nieuws/ceo/')}">Nieuws voor de CEO</a></li></ul></div>
     <div><h2 class="fh">Over ons</h2><ul>
       <li><a href="${L('ons-team/')}">Team</a></li><li><a href="${L('klantcases/')}">Klantcases</a></li><li><a href="${L('whitepapers/')}">Whitepapers</a></li><li><a href="${L('blog/')}">Blog</a></li><li><a href="${L('kennisbank/')}">Kennisbank</a></li><li><a href="${L('contact/')}">Contact</a></li><li><a href="${L('marketing/')}">Marketingmateriaal</a></li></ul>
       <a class="fli" href="https://www.linkedin.com/company/cfo-capabel/" target="_blank" rel="noopener" aria-label="CFO Capabel op LinkedIn">${ICONS.li}</a></div>
