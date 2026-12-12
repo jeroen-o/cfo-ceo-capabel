@@ -327,7 +327,7 @@ function renderHome(){
   set('#svc', DIENSTEN.map(d=>`
     <a class="svc-item" href="${L('dienst/'+d.slug+'/')}">${LINE[d.ico]}<h3>${esc(d.t)}</h3><p>${esc(d.p)}</p></a>`).join('')
     + `<a class="svc-item" href="${L('chief-financial-officer/')}">${LINE.head}<h3>Chief Financial Officer</h3><p>De financieel directeur die verder kijkt dan de cijfers en financiële regie brengt in tijden van verandering.</p></a>`
-    + `<a class="svc-item" href="${L('chief-executive-officer/')}">${LINE.knight}<h3>Chief Executive Officer</h3><p>De algemeen directeur die richting geeft en de organisatie in beweging krijgt, met een stevig financieel fundament.</p></a>`);
+    + `<a class="svc-item is-ceo" href="${L('chief-executive-officer/')}">${LINE.knight}<h3>Chief Executive Officer</h3><p>De algemeen directeur die richting geeft en de organisatie in beweging krijgt, met een stevig financieel fundament.</p></a>`);
   set('#values', WAARDEN.map(w=>`<div>${LINE[w.ico]}<h3>${esc(w.t)}</h3><p>${esc(w.p)}</p></div>`).join(''));
   set('#cases', CASES.map(c=>`
     <a class="case" href="${L(c.url)}">
@@ -463,8 +463,8 @@ function initA11y(){
         <a href="mailto:jan-willem.onink@cfocapabel.nl">${FI.mail} Mail Jan-Willem</a>
         <a class="btn" href="${L('contact/')}">Plan een kennismaking</a></div>
       <nav class="cnav" aria-label="Wat zoekt u?"><p class="k">Wat zoekt u?</p>
-        <a href="${L('chief-financial-officer/')}">Een CFO (financieel directeur)</a>
-        <a href="${L('chief-executive-officer/')}">Een CEO (algemeen directeur)</a>
+        <a class="is-cfo" href="${L('chief-financial-officer/')}">Een CFO (financieel directeur)</a>
+        <a class="is-ceo" href="${L('chief-executive-officer/')}">Een CEO (algemeen directeur)</a>
         <a href="${L('diensten/')}">Alle diensten</a>
         <a href="${L('klantcases/')}">Klantcases</a></nav>
     </aside>`);

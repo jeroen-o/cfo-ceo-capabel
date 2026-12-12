@@ -7,6 +7,7 @@
 
 :root{
   --red:#D61313; --red-d:#AE0F0F; --red-l:#FCEAEA;
+  --blue:#0055AF; --blue-d:#00408A; --blue-l:#E8EFF8;
   --ink:#000; --grey:#54595F; --muted:#5f6368; --line:#E6E6E6;
   --light:#F5F5F5; --bg:#fff; --black:#000;
   --max:1240px;
@@ -475,3 +476,9 @@ h2.h3{font-size:1.3rem}
 .chk input:checked+label{color:var(--grey);text-decoration:line-through}
 .idea a.t{display:block;color:inherit;text-decoration:none}.idea a.t:hover{color:var(--red);text-decoration:underline}
 .idea .k .nu{background:var(--red);color:#fff;padding:1px 7px;margin-left:8px;border-radius:2px;letter-spacing:.04em}
+
+/* Kleurcodering: CFO = rood, CEO = blauw */
+.is-ceo,.theme-ceo main,.dd-ceo,.obtn-ceo,.duo-ceo,.chk-ceo{--red:var(--blue);--red-d:var(--blue-d);--red-l:var(--blue-l)}
+.is-ceo.btn,.is-ceo .btn,.theme-ceo main .btn{box-shadow:0 4px 12px rgba(0,85,175,.25)}
+.kz.is-ceo,.kz.is-ceo .kicker{border-top-color:var(--blue)}
+.is-cfo{--red:#D61313;--red-d:#AE0F0F;--red-l:#FCEAEA}

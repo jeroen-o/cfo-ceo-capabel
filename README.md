@@ -6,6 +6,7 @@ Statische website (GitHub Pages) in de huisstijl van cfocapabel.nl, met de vijf 
 - `private-equity.html`, `herstructurering.html`, `familiebedrijven.html`, `tech-life-sciences.html`, `zorg-maatschappij.html` – pagina per vertical
 - `assets/site.js` – alle teksten en data (verticals, diensten, klantcases, team); hier pas je inhoud aan
 - `assets/style.css` – huisstijl (Poppins, #D61313)
+- Kleurcodering: CFO = rood (#D61313), CEO = blauw (#0055AF). Geef een CEO-element de class `is-ceo`, of een hele CEO-pagina `<body class="theme-ceo">`
 - Na een wijziging in `site.js` of `style.css`: verhoog `?v=` in alle HTML-bestanden, anders tonen browsers de oude versie uit hun cache
 
 Geen build-step: bestanden aanpassen en pushen naar `main`.
