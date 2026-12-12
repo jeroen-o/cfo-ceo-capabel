@@ -97,6 +97,23 @@ const VERTICALS = [
   scan:['Komt er binnen 2 jaar een zetel vrij in de RvB of RvT/RvC?','Is het financiële resultaat het afgelopen jaar negatief geweest?','Staat er een fusie, samenwerking of grote investering op de agenda?','Ontbreekt er financiële expertise in de raad van toezicht?','Is de laatste externe governance-evaluatie langer dan 3 jaar geleden?']}
 ];
 
+const MENU_CFO = [
+ ['Over de CFO','chief-financial-officer/'],
+ ['Interim CFO','dienst/interim-cfo/'],
+ ['Parttime CFO','dienst/parttime-cfo/'],
+ ['Fractional CFO','dienst/fractional-cfo/'],
+ ['Executive Search CFO','dienst/executive-search/'],
+ ['Coaching & Advies CFO','dienst/coaching-advies/']
+];
+const MENU_CEO = [
+ ['Over de CEO','chief-executive-officer/'],
+ ['Interim CEO','ceo/interim-ceo/'],
+ ['Parttime CEO','dienst/parttime-cfo/'],
+ ['Fractional CEO','dienst/fractional-cfo/'],
+ ['Executive Search CEO','ceo/executive-search/'],
+ ['Businesscoaching CEO','ceo/businesscoaching/'],
+ ['Scaling Up','dienst/scaling-up/']
+];
 const DIENSTEN = [
  {t:'Interim CEO of CFO', slug:'interim-cfo', ico:'clock', p:'Een ervaren financieel of algemeen directeur die direct de leiding neemt bij vertrek, groei, een overname of een crisis.'},
  {t:'Parttime CEO of CFO', slug:'parttime-cfo', ico:'person', p:'Ervaren leiderschap zonder fulltime inzet: een CFO of CEO voor één of enkele dagen per week.'},
@@ -171,14 +188,14 @@ function header(){
     <div class="dd"><button type="button" aria-expanded="false">Sectoren</button><div class="menu">
       ${VERTICALS.map(v=>`<a href="${vUrl(v)}"${page===v.id?' class="active"':''}>${esc(v.short)}</a>`).join('')}
     </div></div>
-    <div class="dd"><button type="button" aria-expanded="false">Diensten</button><div class="menu">
-      ${DIENSTEN.map(d=>`<a href="${L('dienst/'+d.slug+'/')}">${esc(d.t)}</a>`).join('')}
-      <a href="${L('chief-financial-officer/')}">Chief Financial Officer</a>
-      <a href="${L('chief-executive-officer/')}">Chief Executive Officer</a>
+    <div class="dd dd-cfo"><button type="button" aria-expanded="false">Diensten CFO</button><div class="menu">
+      ${MENU_CFO.map(([t,u])=>`<a href="${L(u)}">${esc(t)}</a>`).join('')}
       <a class="mall" href="${L('diensten/')}">Alle diensten →</a>
     </div></div>
-    <a href="${L('chief-financial-officer/')}">Chief Financial Officer</a>
-    <a href="${L('chief-executive-officer/')}">Chief Executive Officer</a>
+    <div class="dd dd-ceo"><button type="button" aria-expanded="false">Diensten CEO</button><div class="menu">
+      ${MENU_CEO.map(([t,u])=>`<a href="${L(u)}">${esc(t)}</a>`).join('')}
+      <a class="mall" href="${L('diensten/')}">Alle diensten →</a>
+    </div></div>
     <a href="${L('klantcases/')}">Klantcases</a>
     <div class="dd"><button type="button" aria-expanded="false">Kennis</button><div class="menu">
       <a href="${L('whitepapers/')}">Whitepapers</a>
@@ -187,7 +204,7 @@ function header(){
     </div></div>
     <a href="${L('ons-team/')}">Team</a>
     <a href="${L('contact/')}">Contact</a>
-    <div class="hbtns"><a class="obtn" href="${L('chief-executive-officer/')}">CEO nodig?</a></div>
+    <div class="hbtns"><a class="obtn" href="${L('chief-financial-officer/')}">CFO nodig?</a><span>of</span><a class="obtn obtn-ceo" href="${L('chief-executive-officer/')}">CEO nodig?</a></div>
   </nav>
   <button class="burger" id="burger" aria-label="Menu openen" aria-expanded="false" aria-controls="nav"><span></span></button>
 </div></header>`;
@@ -215,8 +232,9 @@ function footer(){
       </ul>
     </div>
     <div><h2 class="fh">Sectoren</h2><ul>${VERTICALS.map(v=>`<li><a href="${vUrl(v)}">${esc(v.short)}</a></li>`).join('')}</ul>
-      <h2 class="fh" style="margin-top:26px">Diensten</h2><ul>${DIENSTEN.map(d=>`<li><a href="${L('dienst/'+d.slug+'/')}">${esc(d.t)}</a></li>`).join('')}
-      <li><a href="${L('chief-financial-officer/')}">Chief Financial Officer</a></li><li><a href="${L('chief-executive-officer/')}">Chief Executive Officer</a></li></ul></div>
+</div>
+    <div><h2 class="fh">Diensten CFO</h2><ul>${MENU_CFO.map(([t,u])=>`<li><a href="${L(u)}">${esc(t)}</a></li>`).join('')}</ul>
+      <h2 class="fh" style="margin-top:26px">Diensten CEO</h2><ul>${MENU_CEO.map(([t,u])=>`<li><a href="${L(u)}">${esc(t)}</a></li>`).join('')}</ul></div>
     <div><h2 class="fh">Over ons</h2><ul>
       <li><a href="${L('ons-team/')}">Team</a></li><li><a href="${L('klantcases/')}">Klantcases</a></li><li><a href="${L('whitepapers/')}">Whitepapers</a></li><li><a href="${L('blog/')}">Blog</a></li><li><a href="${L('kennisbank/')}">Kennisbank</a></li><li><a href="${L('contact/')}">Contact</a></li></ul>
       <a class="fli" href="https://www.linkedin.com/company/cfo-capabel/" target="_blank" rel="noopener" aria-label="CFO Capabel op LinkedIn">${ICONS.li}</a></div>
