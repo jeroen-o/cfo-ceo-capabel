@@ -109,8 +109,8 @@ const MENU_CFO = [
 const MENU_CEO = [
  ['Over de CEO','chief-executive-officer/'],
  ['Interim CEO','ceo/interim-ceo/'],
- ['Parttime CEO','dienst/parttime-cfo/'],
- ['Fractional CEO','dienst/fractional-cfo/'],
+ ['Parttime CEO','ceo/parttime-ceo/'],
+ ['Fractional CEO','ceo/fractional-ceo/'],
  ['Executive Search CEO','ceo/executive-search/'],
  ['Businesscoaching CEO','ceo/businesscoaching/'],
  ['Scaling Up','dienst/scaling-up/']
