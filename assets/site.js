@@ -31,12 +31,12 @@ const VERTICALS = [
   lead:'Désirée van Boxtel', foto:'desiree-van-boxtel', linkedin:'https://www.linkedin.com/in/d%C3%A9sir%C3%A9e-van-boxtel-116538/',
   intro:'Na de deal begint het echte werk. Wij leveren CFO\'s en CEO\'s die het investeringsritme van private equity kennen: 100-dagenplan, waardecreatieplan, add-on-integratie en exit-readiness.',
   momenten:['Net overgenomen: 100-dagenplan en een rapportage op PE-niveau','Buy-and-build: integratie van add-ons in één finance-functie','Vertrek of uitval van de CFO of CEO in een portfoliobedrijf','Voorbereiding op exit: vendor due diligence en equity story','Refinanciering of dividend-recap'],
-  diensten:[['Interim CEO of CFO','interim-cfo'],['Fractional CEO of CFO','fractional-cfo'],['Executive Search','executive-search'],['Coaching & Advies','coaching-advies']],
+  diensten:[['Interim CEO of CFO','interim-cfo'],['Fractional CEO of CFO','fractional-cfo'],['Executive Search CEO of CFO','executive-search'],['Coaching & Advies','coaching-advies']],
   ideas:[
-   {k:'Checklist',t:'De CFO-checklist voor de eerste 100 dagen',p:'Week voor week: cash, KPI\'s, reporting pack, bankconvenanten en team.'},
+   {k:'Checklist',t:'De 100-dagenchecklist voor een nieuwe CEO of CFO',p:'Week voor week: strategie, cash, KPI\'s, rapportage, bankconvenanten en team.'},
    {k:'Scan',t:'Exit-readiness scan',p:'Score op data, forecastkwaliteit, VDD-gereedheid en management.'},
    {k:'Ronde tafel',t:'Operating partners aan tafel',p:'Twee keer per jaar, max. 12 deelnemers: waarom buy-and-build-integraties vastlopen.'},
-   {k:'Benchmark',t:'De finance-functie in het PE-portfolio',p:'Jaarlijkse enquête onder portfolio-CFO\'s, met de uitkomsten gedeeld met alle deelnemers.'}],
+   {k:'Benchmark',t:'De finance-functie in het PE-portfolio',p:'Jaarlijkse enquête onder CEO\'s en CFO\'s van portfoliobedrijven, met de uitkomsten gedeeld met alle deelnemers.'}],
   scan:['Is uw bedrijf de afgelopen 2 jaar overgenomen of heeft het een add-on gedaan?','Kost de maandrapportage meer dan 10 werkdagen?','Draaien de overgenomen bedrijven nog op eigen systemen?','Staat er binnen 3 jaar een exit of herfinanciering gepland?','Is er twijfel of de huidige CFO of CEO de volgende fase aankan?']},
 
  {id:'herstructurering', icon:'bank', title:'Herstructurering & financiers', short:'Herstructurering & financiers',
@@ -45,11 +45,11 @@ const VERTICALS = [
   lead:'Victor Verstappen', foto:'victor-verstappen', linkedin:'https://www.linkedin.com/in/victor-verstappen-b98b951/',
   intro:'Als de bank meekijkt, telt elke week. Onze CFO\'s en CEO\'s kennen beide kanten van de tafel. Zij brengen rust, betrouwbare cijfers en een geloofwaardig herstelplan waar financier en aandeelhouder op kunnen bouwen.',
   momenten:['Convenantbreuk of overdracht naar bijzonder beheer','Liquiditeitskrapte: 13-wekenprognose nodig','Een financier eist versterking van de directie (CFO, CEO of CRO)','WHOA-traject of herfinanciering','Doorstart of carve-out na herstructurering'],
-  diensten:[['Interim CEO of CFO','interim-cfo'],['Parttime CEO of CFO','parttime-cfo'],['Coaching & Advies','coaching-advies'],['Executive Search','executive-search']],
+  diensten:[['Interim CEO of CFO','interim-cfo'],['Parttime CEO of CFO','parttime-cfo'],['Coaching & Advies','coaching-advies'],['Executive Search CEO of CFO','executive-search']],
   ideas:[
    {k:'Template',t:'13-wekenliquiditeitsprognose',p:'In het format dat bijzonder beheer verwacht. Direct bruikbaar.'},
    {k:'Gids',t:'"Uw bedrijf staat onder bijzonder beheer. Wat nu?"',p:'Wat de bank verwacht, welke termijnen er gelden en welke fouten u moet vermijden.'},
-   {k:'Kennissessie',t:'Voor bijzonder beheer-teams',p:'Wanneer zet je een interim CFO in, en wat levert het op?'},
+   {k:'Kennissessie',t:'Voor bijzonder beheer-teams',p:'Wanneer zet je een interim CEO of CFO in, en wat levert het op?'},
    {k:'Checklist',t:'Early-warning-signalen',p:'Samen met accountants: herken financiële problemen vóórdat de bank aan tafel zit.'}],
   scan:['Zijn er convenanten (bijna) doorbroken in de afgelopen 12 maanden?','Is er een liquiditeitsprognose van minimaal 13 weken vooruit?','Heeft de bank om extra informatie of een herstelplan gevraagd?','Daalt de marge al twee jaar op rij?','Is er onvoldoende financiële capaciteit om dit naast de dagelijkse operatie te doen?'],
   invert:[1]},
@@ -60,12 +60,12 @@ const VERTICALS = [
   lead:'Jos Weijmer', foto:'jos-weijmer', linkedin:'https://www.linkedin.com/in/jos-weijmer-4506156/', img:'assets/team.webp',
   intro:'Familiebedrijven denken in generaties, maar sturing en leiding moeten vaak een stap mee groeien. Onze CFO\'s en CEO\'s helpen bij opvolging, het professionaliseren van de organisatie en een zorgvuldige verkoop, met respect voor wat er is opgebouwd.',
   momenten:['Opvolging: de volgende generatie of een externe CEO/CFO','Eerste RvC/RvA instellen of professionaliseren','Verkoop aan strategische koper of PE','Groei vraagt om ERP, kostprijsinzicht en planning','Food & industrie: druk op marge door grondstof-, energie- en loonkosten'],
-  diensten:[['Parttime CEO of CFO','parttime-cfo'],['Fractional CEO of CFO','fractional-cfo'],['Interim CEO of CFO','interim-cfo'],['Executive Search','executive-search']],
+  diensten:[['Parttime CEO of CFO','parttime-cfo'],['Fractional CEO of CFO','fractional-cfo'],['Interim CEO of CFO','interim-cfo'],['Executive Search CEO of CFO','executive-search']],
   ideas:[
    {k:'Stappenplan',t:'Opvolgingskompas',p:'Vijf fasen, van het eerste gesprek aan de keukentafel tot de overdracht.'},
    {k:'Bijeenkomst',t:'Familiebedrijven-ontbijt per regio',p:'Kleinschalig, met een ondernemer die vertelt over opvolging of verkoop.'},
-   {k:'Kwartaalupdate',t:'Food-margemonitor',p:'Kostprijsdrivers (grondstoffen, energie, cao) en wat CFO\'s eraan doen.'},
-   {k:'Video',t:'"Aan tafel met..."',p:'Korte interviews met familieondernemers en hun CFO.'}],
+   {k:'Kwartaalupdate',t:'Food-margemonitor',p:'Kostprijsdrivers (grondstoffen, energie, cao) en wat CEO\'s en CFO\'s eraan doen.'},
+   {k:'Video',t:'"Aan tafel met..."',p:'Korte interviews met familieondernemers, hun CEO en hun CFO.'}],
   scan:['Is de DGA ouder dan 55 zonder vastgelegd opvolgingsplan?','Ontbreekt een onafhankelijke RvC of RvA?','Is de kostprijs per product of klant onvoldoende inzichtelijk?','Wordt een verkoop of overdracht binnen 5 jaar overwogen?','Is de financiële functie vooral administratief (geen sparringpartner)?']},
 
  {id:'tech-life-sciences', icon:'chip', title:'Tech & life sciences', short:'Tech & life sciences',
@@ -78,7 +78,7 @@ const VERTICALS = [
   ideas:[
    {k:'Rekentool',t:'Runway- en burn-calculator',p:'Hoeveel maanden heeft u nog, en wat gebeurt er bij verschillende scenario\'s?'},
    {k:'Checklist',t:'Is uw finance-functie Series A-ready?',p:'De 20 punten waar investeerders in de due diligence naar kijken.'},
-   {k:'Spreekuur',t:'Ask the CFO',p:'Een vast maandelijks spreekuur bij incubators en VC-fondsen.'},
+   {k:'Spreekuur',t:'Ask the CEO & CFO',p:'Een vast maandelijks spreekuur bij incubators en VC-fondsen, over financiering, groei en leiderschap.'},
    {k:'Kennisreeks',t:'SaaS- en biotech-metrics uitgelegd',p:'ARR, NRR, CAC-payback, mijlpaalfinanciering en R&D-capitalisatie.'}],
   scan:['Wordt er binnen 12 maanden een financieringsronde gepland?','Is de runway korter dan 18 maanden?','Doet een founder of office manager nu de finance?','Vragen investeerders om een betere rapportage of KPI-set?','Worden subsidieregelingen niet of maar deels benut?']},
 
@@ -88,11 +88,11 @@ const VERTICALS = [
   lead:'Richard Bot', foto:'richard-bot', linkedin:'https://www.linkedin.com/in/richardbot1/',
   intro:'In zorg, wonen en onderwijs gaan financiële gezondheid en maatschappelijke opgave hand in hand. Onze CFO\'s en CEO\'s kennen de sector van binnenuit, ook vanuit hun eigen rol als bestuurder of toezichthouder.',
   momenten:['Tekorten, krappe arbeidsmarkt en druk op tarieven','Fusie of samenwerking tussen instellingen','Vacature in de raad van bestuur of raad van toezicht','Woningcorporaties: investeringsopgave versus financiële ratio\'s','Zakelijke dienstverlening: van partnership naar professionele organisatie'],
-  diensten:[['Interim CEO of CFO','interim-cfo'],['Parttime CEO of CFO','parttime-cfo'],['Executive Search','executive-search'],['Coaching & Advies','coaching-advies']],
+  diensten:[['Interim CEO of CFO','interim-cfo'],['Parttime CEO of CFO','parttime-cfo'],['Executive Search CEO of CFO','executive-search'],['Coaching & Advies','coaching-advies']],
   ideas:[
    {k:'Netwerk',t:'Toezichthoudersnetwerk',p:'Een pool van ervaren toezichthouders voor RvT, RvC en RvA.'},
    {k:'Handreiking',t:'Zelfevaluatie raad van toezicht',p:'Een praktisch format voor de jaarlijkse zelfevaluatie volgens de governancecodes.'},
-   {k:'Masterclass',t:'Financieel toezicht voor niet-financials',p:'Voor toezichthouders zonder financiële achtergrond.'},
+   {k:'Masterclass',t:'Financieel bestuur en toezicht voor niet-financials',p:'Voor bestuurders en toezichthouders zonder financiële achtergrond.'},
    {k:'Benchmark',t:'Jaarverslagen-scan per sector',p:'Een jaarlijkse analyse van openbare jaarverslagen in zorg en wonen.'}],
   scan:['Komt er binnen 2 jaar een zetel vrij in de RvB of RvT/RvC?','Is het financiële resultaat het afgelopen jaar negatief geweest?','Staat er een fusie, samenwerking of grote investering op de agenda?','Ontbreekt er financiële expertise in de raad van toezicht?','Is de laatste externe governance-evaluatie langer dan 3 jaar geleden?']}
 ];
