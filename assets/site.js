@@ -33,7 +33,8 @@ const VERTICALS = [
   momenten:['Net overgenomen: 100-dagenplan en een rapportage op PE-niveau','Buy-and-build: integratie van add-ons in één finance-functie','Vertrek of uitval van de CFO of CEO in een portfoliobedrijf','Voorbereiding op exit: vendor due diligence en equity story','Refinanciering of dividend-recap'],
   diensten:[['Interim CEO of CFO','interim-cfo'],['Fractional CEO of CFO','fractional-cfo'],['Executive Search CEO of CFO','executive-search'],['Coaching & Advies','coaching-advies']],
   ideas:[
-   {k:'Checklist',t:'De 100-dagenchecklist voor een nieuwe CEO of CFO',p:'Week voor week: strategie, cash, KPI\'s, rapportage, bankconvenanten en team.'},
+   {k:'Checklist',t:'De 100-dagenchecklist voor de CFO',u:'kennis/100-dagenchecklist-cfo/',p:'Van liquiditeit en bankconvenanten tot KPI\'s, rapportage en het financeteam: wat regelt een nieuwe CFO in dag 1–30, 31–60 en 61–100?'},
+   {k:'Checklist',t:'De 100-dagenchecklist voor de CEO',u:'kennis/100-dagenchecklist-ceo/',p:'Van luisteren en mandaat tot strategie, prioriteiten en MT: wat regelt een nieuwe CEO in dag 1–30, 31–60 en 61–100?'},
    {k:'Scan',t:'Exit-readiness scan',p:'Score op data, forecastkwaliteit, VDD-gereedheid en management.'},
    {k:'Ronde tafel',t:'Operating partners aan tafel',p:'Twee keer per jaar, max. 12 deelnemers: waarom buy-and-build-integraties vastlopen.'},
    {k:'Benchmark',t:'De finance-functie in het PE-portfolio',p:'Jaarlijkse enquête onder CEO\'s en CFO\'s van portfoliobedrijven, met de uitkomsten gedeeld met alle deelnemers.'}],
@@ -201,6 +202,8 @@ function header(){
       <a href="${L('whitepapers/')}">Whitepapers</a>
       <a href="${L('blog/')}">Blog</a>
       <a href="${L('kennisbank/')}">Kennisbank</a>
+      <a href="${L('kennis/100-dagenchecklist-cfo/')}">100-dagenchecklist CFO</a>
+      <a href="${L('kennis/100-dagenchecklist-ceo/')}">100-dagenchecklist CEO</a>
     </div></div>
     <a href="${L('ons-team/')}">Team</a>
     <a href="${L('contact/')}">Contact</a>
@@ -366,7 +369,7 @@ function renderVertical(id){
     <div class="block"><h2>Herkenbare momenten</h2><ul class="ticks">${v.momenten.map(m=>`<li>${esc(m)}</li>`).join('')}</ul></div>
     <div class="block"><h2>Wat wij inzetten</h2><div class="tags">${v.diensten.map(([t,s])=>`<a class="tag" href="${L('dienst/'+s+'/')}">${esc(t)}</a>`).join('')}</div></div>
     <div class="block"><h2>Kennis &amp; tools <small style="font-size:.9rem;font-weight:400;color:var(--muted)">– in ontwikkeling</small></h2>
-      <div class="ideas">${v.ideas.map(i=>`<div class="idea"><div class="k">${esc(i.k)}</div><div class="t">${esc(i.t)}</div><p>${esc(i.p)}</p></div>`).join('')}</div>
+      <div class="ideas">${v.ideas.map(i=>`<div class="idea"><div class="k">${esc(i.k)}${i.u?'<span class="nu">Nu beschikbaar</span>':''}</div>${i.u?`<a class="t" href="${L(i.u)}">${esc(i.t)} →</a>`:`<div class="t">${esc(i.t)}</div>`}<p>${esc(i.p)}</p></div>`).join('')}</div>
       <p style="margin-top:16px;font-size:.92rem">Op de hoogte blijven? <a href="mailto:jan-willem.onink@cfocapabel.nl?subject=${encodeURIComponent('Houd mij op de hoogte – '+v.short)}">Laat het ons weten</a>.</p></div>
   </div>
   <div>

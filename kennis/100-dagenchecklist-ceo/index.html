@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De 100-dagenchecklist voor de CEO | CFO &amp; CEO Capabel</title>
+<meta name="description" content="Praktische checklist voor de eerste 100 dagen van een nieuwe CEO (algemeen directeur): wat regelt u in dag 1–30, 31–60 en 61–100?">
+<link rel="icon" href="../../assets/favicon.jpg">
+<link rel="preload" href="../../assets/fonts/poppins-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css?v=20261212c">
+<script src="../../assets/site.js?v=20261212c" defer></script>
+</head>
+<body data-page="content" data-kind="page" data-root="../../">
+<div id="site-header"></div>
+<main>
+<section class="vhero"><div class="wrap"><div class="crumbs"><a href="../../">Home</a> › Kennis › 100-dagenchecklist CEO</div>
+<div class="phead"><div><span class="kicker">Checklist</span><h1>De 100-dagenchecklist voor de CEO</h1><p class="lead">De eerste honderd dagen bepalen hoe een nieuwe CEO wordt ontvangen en wat er daarna lukt. Deze checklist helpt u, of de CEO die u aanstelt, om eerst te luisteren, dan koers te kiezen en die koers in de organisatie te verankeren.</p></div></div>
+</div></section>
+<section class="sec"><div class="wrap"><div class="prose">
+<div class="chk-bar"><p id="chk-tel" aria-live="polite">0 van 15 punten afgevinkt</p><button type="button" class="btn" id="chk-print">Print of bewaar als pdf</button></div>
+<p class="duo-n">Uw vinkjes worden niet opgeslagen; ze verdwijnen als u de pagina sluit. Print de lijst of bewaar hem als pdf om hem te bewaren.</p>
+<fieldset class="chk-fase chk-ceo"><legend><span class="k">Dag 1–30</span>Luisteren en begrijpen</legend><ul class="chk"><li><input type="checkbox" id="c1"><label for="c1">Mandaat, verwachtingen en succescriteria vastleggen met aandeelhouders en RvC</label></li><li><input type="checkbox" id="c2"><label for="c2">Gesprekken voeren met het MT, medewerkers op de werkvloer, belangrijke klanten en leveranciers</label></li><li><input type="checkbox" id="c3"><label for="c3">Samen met de CFO de financiële gezondheid in beeld: cash, marge en orderportefeuille</label></li><li><input type="checkbox" id="c4"><label for="c4">Cultuur, besluitvorming en overlegstructuur in kaart brengen</label></li><li><input type="checkbox" id="c5"><label for="c5">Urgente risico&#x27;s en brandhaarden direct aanpakken</label></li></ul></fieldset>
+<fieldset class="chk-fase chk-ceo"><legend><span class="k">Dag 31–60</span>Koers en prioriteiten</legend><ul class="chk"><li><input type="checkbox" id="c6"><label for="c6">De strategie toetsen: waar staan we, waar willen we heen en wat is onze kern</label></li><li><input type="checkbox" id="c7"><label for="c7">Drie tot vijf prioriteiten voor het komende jaar vaststellen</label></li><li><input type="checkbox" id="c8"><label for="c8">Samenstelling en rolverdeling van het MT beoordelen</label></li><li><input type="checkbox" id="c9"><label for="c9">Vaste ritmes invoeren: weekstart, maandelijks MT-overleg en kwartaalreview</label></li><li><input type="checkbox" id="c10"><label for="c10">Een communicatieplan maken voor medewerkers en andere belanghebbenden</label></li></ul></fieldset>
+<fieldset class="chk-fase chk-ceo"><legend><span class="k">Dag 61–100</span>Uitvoering en draagvlak</legend><ul class="chk"><li><input type="checkbox" id="c11"><label for="c11">Prioriteiten vertalen naar kwartaaldoelen met een eigenaar per doel, bijvoorbeeld volgens Scaling Up</label></li><li><input type="checkbox" id="c12"><label for="c12">Eerste zichtbare resultaten neerzetten en delen met de organisatie</label></li><li><input type="checkbox" id="c13"><label for="c13">Teamontwikkeling en eventuele personele keuzes doorvoeren</label></li><li><input type="checkbox" id="c14"><label for="c14">Een dashboard met kern-KPI&#x27;s voor directie en aandeelhouders inrichten</label></li><li><input type="checkbox" id="c15"><label for="c15">Evaluatie met aandeelhouders en RvC, en een plan voor de komende twaalf maanden</label></li></ul></fieldset>
+
+<h2>Liever niet alleen?</h2>
+<p>Onze CEO's hebben deze eerste honderd dagen vaak meegemaakt. Een interim of parttime CEO van CFO &amp; CEO Capabel kan deze periode voor u invullen, of de nieuwe CEO begeleiden. <a href="../../chief-executive-officer/">Meer over de CEO</a> · <a href="../../contact/">Maak een afspraak</a></p>
+<p>Zoekt u ook een CFO? Bekijk dan <a href="../100-dagenchecklist-cfo/">de 100-dagenchecklist voor de CFO</a>.</p>
+</div></div></section>
+<div id="share"></div>
+<div id="cta"></div>
+</main>
+<div id="site-footer"></div>
+<script>
+(function(){
+  var boxes=[].slice.call(document.querySelectorAll('.chk input'));
+  var tel=document.getElementById('chk-tel');
+  function upd(){tel.textContent=boxes.filter(function(b){return b.checked}).length+' van '+boxes.length+' punten afgevinkt';}
+  boxes.forEach(function(b){b.addEventListener('change',upd)});
+  document.getElementById('chk-print').addEventListener('click',function(){
+    var h='<!doctype html><html lang="nl"><head><meta charset="utf-8"><title>'+document.title+'</title><style>body{font:14px/1.5 Arial,sans-serif;margin:32px;color:#111}h1{font-size:22px}h2{font-size:16px;margin:22px 0 6px;border-bottom:2px solid #D61313}li{list-style:none;margin:6px 0}li:before{content:"\2610  ";font-size:16px}li.v:before{content:"\2611  "}small{color:#555}</style></head><body><h1>'+document.querySelector('h1').textContent+'</h1>';
+    document.querySelectorAll('.chk-fase').forEach(function(f){
+      h+='<h2>'+f.querySelector('legend').textContent.replace(/(Dag [^A-Z]+)/,'$1 · ')+'</h2><ul>';
+      f.querySelectorAll('li').forEach(function(li){h+='<li'+(li.querySelector('input').checked?' class="v"':'')+'>'+li.querySelector('label').textContent+'</li>'});
+      h+='</ul>';
+    });
+    h+='<p><small>CFO &amp; CEO Capabel · cfocapabel.nl</small></p></body></html>';
+    var w=window.open('','_blank');if(!w)return;w.document.write(h);w.document.close();w.focus();w.print();
+  });
+})();
+</script>
+</body>
+</html>

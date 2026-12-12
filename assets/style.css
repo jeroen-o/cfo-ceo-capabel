@@ -458,3 +458,20 @@ h2.h3{font-size:1.3rem}
 
 .obtn-ceo{border-color:var(--blue,#0055AF);color:var(--blue,#0055AF)}.obtn-ceo:hover{background:var(--blue,#0055AF);color:#fff}
 .dd-ceo .menu{border-top-color:var(--blue,#0055AF)}
+
+.chk-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:var(--light);padding:14px 18px;margin-bottom:8px}
+.chk-bar p{margin:0;font-weight:600}
+.chk-fase{border:0;border-top:4px solid var(--red);background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.06);padding:18px 22px 10px;margin:22px 0}
+.chk-fase.chk-ceo{border-top-color:#0055AF}
+.chk-fase legend{float:left;width:100%;font-weight:600;font-size:1.15rem;margin-bottom:8px;padding:0}
+.chk-fase legend .k{display:block;font-size:.74rem;text-transform:uppercase;letter-spacing:.08em;color:var(--red)}
+.chk-fase.chk-ceo legend .k{color:#0055AF}
+.chk{list-style:none;padding:0;margin:0;clear:both}
+.chk li{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line)}
+.chk li:first-child{border-top:0}
+.chk input{width:20px;height:20px;margin-top:3px;flex:none;accent-color:var(--red)}
+.chk-ceo .chk input{accent-color:#0055AF}
+.chk label{cursor:pointer}
+.chk input:checked+label{color:var(--grey);text-decoration:line-through}
+.idea a.t{display:block;color:inherit;text-decoration:none}.idea a.t:hover{color:var(--red);text-decoration:underline}
+.idea .k .nu{background:var(--red);color:#fff;padding:1px 7px;margin-left:8px;border-radius:2px;letter-spacing:.04em}
