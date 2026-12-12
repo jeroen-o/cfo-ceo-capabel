@@ -1,0 +1,7 @@
+# Testversie: alle pagina's hebben <meta name="robots" content="noindex, nofollow">.
+# Crawlen blijft toegestaan, zodat zoekmachines die noindex ook zien.
+# Bij livegang op een eigen domein: noindex-tags verwijderen en de Sitemap-regel aanpassen.
+User-agent: *
+Allow: /
+
+Sitemap: https://jeroen-o.github.io/cfo-ceo-capabel/sitemap.xml

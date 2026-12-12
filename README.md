@@ -15,3 +15,9 @@ Geen build-step: bestanden aanpassen en pushen naar `main`.
 Alle pagina's van cfocapabel.nl (diensten, klantcases, whitepapers, blog, kennisbank, team/CV's, contact) staan lokaal in mappen die de oorspronkelijke URL volgen, bijv. `dienst/interim-cfo/index.html`. Ze delen header, footer, deelknoppen (LinkedIn, WhatsApp, mail) en CTA via `assets/site.js`. Beelden staan in `assets/img/` (webp, max. 1400 px), pdf's in `assets/files/`. Whitepaper-pdf's staan in `assets/whitepapers/<slug>.pdf` (overgenomen van cfocapabel.nl) en zijn direct te downloaden.
 
 CEO-content van ceocapabel.nl staat in `ceo/` (interim, parttime en fractional CEO, businesscoaching, executive search), `dienst/scaling-up/`, `klantcase/ceo-*` en de CEO-blogs in de root. Raad-van-advies-pagina's zijn bewust niet overgenomen. Diensten worden gecombineerd aangeboden als CFO & CEO (lijst `DIENSTEN` in `assets/site.js`).
+
+## Testversie, vindbaarheid en marketing
+- Alle pagina's hebben `noindex, nofollow`; `robots.txt` en `sitemap.xml` gebruiken de github.io-adressen. Bij livegang op een eigen domein: noindex-tags verwijderen, adressen in sitemap, robots.txt en `og:url`/`og:image` aanpassen.
+- Deelafbeeldingen: `assets/og-algemeen.jpg`, `og-cfo.jpg`, `og-ceo.jpg` (1200 × 630).
+- `404.html` gebruikt absolute paden met `/cfo-ceo-capabel/`; pas die aan bij een eigen domein.
+- `marketing/` maakt teksten en beelden (LinkedIn, WhatsApp, e-mail) voor bedrijf, sector of partner, en voor CFO, CEO of beide. Alles wordt in de browser gemaakt; er wordt niets opgeslagen of verstuurd.

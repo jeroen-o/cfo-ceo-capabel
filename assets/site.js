@@ -239,7 +239,7 @@ function footer(){
     <div><h2 class="fh">Diensten CFO</h2><ul>${MENU_CFO.map(([t,u])=>`<li><a href="${L(u)}">${esc(t)}</a></li>`).join('')}</ul>
       <h2 class="fh" style="margin-top:26px">Diensten CEO</h2><ul>${MENU_CEO.map(([t,u])=>`<li><a href="${L(u)}">${esc(t)}</a></li>`).join('')}</ul></div>
     <div><h2 class="fh">Over ons</h2><ul>
-      <li><a href="${L('ons-team/')}">Team</a></li><li><a href="${L('klantcases/')}">Klantcases</a></li><li><a href="${L('whitepapers/')}">Whitepapers</a></li><li><a href="${L('blog/')}">Blog</a></li><li><a href="${L('kennisbank/')}">Kennisbank</a></li><li><a href="${L('contact/')}">Contact</a></li></ul>
+      <li><a href="${L('ons-team/')}">Team</a></li><li><a href="${L('klantcases/')}">Klantcases</a></li><li><a href="${L('whitepapers/')}">Whitepapers</a></li><li><a href="${L('blog/')}">Blog</a></li><li><a href="${L('kennisbank/')}">Kennisbank</a></li><li><a href="${L('contact/')}">Contact</a></li><li><a href="${L('marketing/')}">Marketingmateriaal</a></li></ul>
       <a class="fli" href="https://www.linkedin.com/company/cfo-capabel/" target="_blank" rel="noopener" aria-label="CFO Capabel op LinkedIn">${ICONS.li}</a></div>
     <div><h2 class="fh">Whitepapers</h2><ul class="arrows">${WHITEPAPERS.map(w=>`<li style="border-color:#222"><a href="${L(w[1])}" style="color:#a7a7a7">${esc(w[0])}</a></li>`).join('')}</ul>
       <p style="margin-top:26px;display:flex;align-items:center;gap:14px;color:#d0d0d0">CFO &amp; CEO Capabel ondersteunt: <img src="${L('assets/mercyships.png')}" alt="Mercy Ships" style="height:52px;width:auto"></p></div>

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marketingmateriaal | CFO &amp; CEO Capabel</title>
+<meta name="description" content="Kant-en-klare teksten en beelden voor LinkedIn, WhatsApp en e-mail: voor het bedrijf, per sector en per partner, voor CFO, CEO of beide.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../assets/favicon.jpg">
+<link rel="preload" href="../assets/fonts/poppins-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?v=20261212g">
+<script src="../assets/site.js?v=20261212g" defer></script>
+</head>
+<body data-page="content" data-kind="overview" data-root="../">
+<div id="site-header"></div>
+<main id="main">
+<section class="vhero"><div class="wrap"><div class="crumbs"><a href="../">Home</a> › Marketingmateriaal</div>
+<div class="phead"><div><span class="kicker">Voor partners en medewerkers</span><h1>Marketingmateriaal</h1><p class="lead">Kant-en-klare teksten en beelden voor LinkedIn, WhatsApp en e-mail. Kies voor wie het is en waarover het gaat; de teksten en beelden passen zich direct aan. Alle teksten kunt u aanpassen voordat u ze kopieert.</p></div></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<form class="mk-keuze" id="mk-form" onsubmit="return false">
+  <fieldset><legend>1. Namens wie?</legend>
+    <label><input type="radio" name="scope" value="bedrijf" checked> Het bedrijf</label>
+    <label><input type="radio" name="scope" value="sector"> Een sector</label>
+    <label><input type="radio" name="scope" value="partner"> Een partner</label>
+    <div class="mk-sel" id="mk-sector-wrap" hidden><label for="mk-sector">Sector</label><select id="mk-sector"></select></div>
+    <div class="mk-sel" id="mk-partner-wrap" hidden><label for="mk-partner">Partner</label><select id="mk-partner"></select></div>
+  </fieldset>
+  <fieldset><legend>2. Waarover?</legend>
+    <label><input type="radio" name="focus" value="beide" checked> CFO &amp; CEO</label>
+    <label class="mk-cfo"><input type="radio" name="focus" value="cfo"> Alleen CFO</label>
+    <label class="mk-ceo"><input type="radio" name="focus" value="ceo"> Alleen CEO</label>
+  </fieldset>
+</form>
+<p class="mk-status" id="mk-status" role="status" aria-live="polite"></p>
+
+<h2 class="mk-h">LinkedIn</h2>
+<div class="mk-grid">
+  <div class="mk-card"><h3>LinkedIn-bericht</h3><label class="sr-only" for="t-li">Tekst LinkedIn-bericht</label><textarea id="t-li" rows="14"></textarea><button type="button" class="btn" data-copy="t-li">Kopieer tekst</button></div>
+  <div class="mk-card"><h3>Afbeelding bij het bericht <small>1200 × 1200</small></h3><canvas id="c-post" width="1200" height="1200" role="img" aria-label="Voorbeeld afbeelding LinkedIn-bericht"></canvas><button type="button" class="btn" data-dl="c-post">Download afbeelding</button></div>
+  <div class="mk-card mk-wide"><h3>LinkedIn-banner <small>1584 × 396, voor profiel of bedrijfspagina</small></h3><canvas id="c-banner" width="1584" height="396" role="img" aria-label="Voorbeeld LinkedIn-banner"></canvas><button type="button" class="btn" data-dl="c-banner">Download banner</button></div>
+  <div class="mk-card"><h3 id="h-kop">Profielkop</h3><label class="sr-only" for="t-kop">Profielkop</label><textarea id="t-kop" rows="3"></textarea><button type="button" class="btn" data-copy="t-kop">Kopieer tekst</button></div>
+  <div class="mk-card"><h3 id="h-info">Info-tekst</h3><label class="sr-only" for="t-info">Info-tekst</label><textarea id="t-info" rows="10"></textarea><button type="button" class="btn" data-copy="t-info">Kopieer tekst</button></div>
+</div>
+
+<h2 class="mk-h">WhatsApp</h2>
+<div class="mk-grid">
+  <div class="mk-card"><h3>WhatsApp-bericht</h3><label class="sr-only" for="t-wa">Tekst WhatsApp-bericht</label><textarea id="t-wa" rows="9"></textarea><div class="mk-btns"><button type="button" class="btn" data-copy="t-wa">Kopieer tekst</button><a class="btn outline" id="wa-open" href="#" target="_blank" rel="noopener">Open in WhatsApp</a></div></div>
+  <div class="mk-card"><h3>WhatsApp-status <small>1080 × 1920</small></h3><canvas id="c-status" width="1080" height="1920" class="mk-tall" role="img" aria-label="Voorbeeld WhatsApp-status"></canvas><button type="button" class="btn" data-dl="c-status">Download afbeelding</button></div>
+</div>
+
+<h2 class="mk-h">E-mail</h2>
+<div class="mk-grid">
+  <div class="mk-card"><h3>Introductiemail</h3><label class="sr-only" for="t-mail">Introductiemail</label><textarea id="t-mail" rows="14"></textarea><div class="mk-btns"><button type="button" class="btn" data-copy="t-mail">Kopieer tekst</button><a class="btn outline" id="mail-open" href="#">Open in e-mailprogramma</a></div></div>
+  <div class="mk-card"><h3>E-mailhandtekening</h3><div class="mk-sig" id="sig"></div><div class="mk-btns"><button type="button" class="btn" id="sig-copy">Kopieer handtekening</button></div><p class="mk-note">Plak de handtekening in de instellingen van uw e-mailprogramma. Vul daarna uw eigen telefoonnummer in.</p></div>
+</div>
+
+<h2 class="mk-h">Huisstijl en downloads</h2>
+<div class="mk-grid">
+  <div class="mk-card"><h3>Logo</h3><div class="mk-logos"><img src="../assets/logo-cfo-ceo.svg" alt="Logo CFO &amp; CEO Capabel, kleur"><span class="mk-dark"><img src="../assets/logo-cfo-ceo-wit.svg" alt="Logo CFO &amp; CEO Capabel, wit"></span></div><div class="mk-btns"><a class="btn" href="../assets/logo-cfo-ceo.svg" download>Logo kleur (SVG)</a><a class="btn outline" href="../assets/logo-cfo-ceo-wit.svg" download>Logo wit (SVG)</a></div></div>
+  <div class="mk-card"><h3>Kleuren en lettertype</h3><ul class="mk-kleur"><li><span style="background:#D61313"></span><b>CFO-rood</b> #D61313</li><li><span style="background:#0055AF"></span><b>CEO-blauw</b> #0055AF</li><li><span style="background:#000"></span><b>Zwart</b> #000000</li><li><span style="background:#F5F5F5;border:1px solid #ddd"></span><b>Lichtgrijs</b> #F5F5F5</li></ul><p>Lettertype: <b>Poppins</b> (licht 300 voor tekst, halfvet 600 voor koppen). Regel: CFO is altijd rood, CEO altijd blauw.</p></div>
+  <div class="mk-card"><h3>Deelafbeeldingen</h3><p>Deze beelden tonen LinkedIn en WhatsApp automatisch als u een link naar de site deelt.</p><div class="mk-btns"><a class="btn outline" href="../assets/og-algemeen.jpg" download>CFO &amp; CEO</a><a class="btn outline" href="../assets/og-cfo.jpg" download>CFO</a><a class="btn outline is-ceo" href="../assets/og-ceo.jpg" download>CEO</a></div></div>
+  <div class="mk-card"><h3>Content om te delen</h3><ul class="mk-links"><li><a href="../kennis/100-dagenchecklist-cfo/">100-dagenchecklist voor de CFO</a></li><li class="is-ceo"><a href="../kennis/100-dagenchecklist-ceo/">100-dagenchecklist voor de CEO</a></li><li><a href="../whitepapers/">Whitepapers (pdf)</a></li><li><a href="../klantcases/">Klantcases</a></li><li><a href="../blog/">Blog</a></li></ul></div>
+</div>
+<p class="mk-note">Let op: deel geen namen of resultaten van klanten zonder hun toestemming, en houd claims over ervaring, snelheid of resultaten gelijk aan wat op de website staat.</p>
+</div></section>
+<div id="share"></div>
+</main>
+<div id="site-footer"></div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var $=function(id){return document.getElementById(id)};
+var SITE=(typeof R!=='undefined'&&R)?R:location.href.replace(/marketing\/.*$/,'');
+var RED='#D61313',BLUE='#0055AF';
+// lijsten vullen
+VERTICALS.forEach(function(v){var o=document.createElement('option');o.value=v.id;o.textContent=v.title;$('mk-sector').appendChild(o)});
+TEAM.forEach(function(t){var o=document.createElement('option');o.value=t[1];o.textContent=t[0];$('mk-partner').appendChild(o)});
+function val(n){return document.querySelector('input[name="'+n+'"]:checked').value}
+function dirOf(name){return VERTICALS.filter(function(v){return v.lead===name})[0]}
+var FOC={
+ beide:{rol:'CFO & CEO',rollen:"CFO's en CEO's",kick:'CFO & CEO – BUILD TO LAST',kop:"Ervaren CFO's en CEO's. Interim, parttime of fractional.",pad:'',tags:'#CFO #CEO #interimmanagement #ondernemen #leiderschap',c1:RED,c2:BLUE},
+ cfo:{rol:'CFO',rollen:"CFO's",kick:'CHIEF FINANCIAL OFFICER',kop:'Grip op cijfers, cashflow en financiering.',pad:'chief-financial-officer/',tags:'#CFO #financieeldirecteur #interimCFO #financieelleiderschap',c1:RED,c2:RED},
+ ceo:{rol:'CEO',rollen:"CEO's",kick:'CHIEF EXECUTIVE OFFICER',kop:'Leiding, richting en gezonde groei.',pad:'chief-executive-officer/',tags:'#CEO #algemeendirecteur #interimCEO #leiderschap #gezondgroeien',c1:BLUE,c2:BLUE}};
+var WAT={
+ beide:'🔴 een CFO voor grip op cijfers, cashflow en financiering\n🔵 een CEO voor leiding, richting en gezonde groei',
+ cfo:'✔ Betrouwbare cijfers en stuurinformatie\n✔ Cashflow, financiering en contact met bank en investeerders\n✔ Een financeteam dat sneller en beter presteert',
+ ceo:'✔ Een heldere koers en duidelijke prioriteiten\n✔ Een managementteam met eigenaarschap\n✔ Rust en richting bij groei, crisis of verandering'};
+var AANL={
+ beide:'Groei, een overname, een nieuwe strategie of juist herstructurering: verandering vraagt om leiderschap dat verder kijkt dan de cijfers.',
+ cfo:'Valt uw financieel directeur weg, of vraagt groei, een overname of herstructurering om extra financiële slagkracht?',
+ ceo:'Valt de directeur weg, stagneert de groei of staat uw organisatie voor een grote verandering?'};
+var imgCache={};
+function loadImg(src){if(imgCache[src])return imgCache[src];imgCache[src]=new Promise(function(res){var i=new Image();i.onload=function(){res(i)};i.onerror=function(){res(null)};i.src=src});return imgCache[src]}
+function data(){
+ var s=val('scope'),f=val('focus'),F=FOC[f],d={s:s,f:f,F:F};
+ if(s==='bedrijf'){d.url=SITE+F.pad;d.foto=SITE+(f==='ceo'?'assets/img/ceo-CFOCapabel45-1300x650.webp':f==='cfo'?'assets/toekomst.webp':'assets/teamfoto.webp');d.kick=F.kick;d.kop=F.kop}
+ if(s==='sector'){var v=VERTICALS.filter(function(x){return x.id===$('mk-sector').value})[0];d.v=v;d.url=SITE+v.id+'.html';d.foto=SITE+'assets/team/'+v.foto+'.jpg';d.rond=true;d.naam=v.lead;d.functie=role(v);d.kick=v.title.toUpperCase();d.kop=F.kop}
+ if(s==='partner'){var t=TEAM.filter(function(x){return x[1]===$('mk-partner').value})[0],v2=dirOf(t[0]);d.naam=t[0];d.slug=t[1];d.v=v2;d.functie=v2?role(v2):funcOf(t[0]);d.url=SITE+'ons-team/'+t[1]+'/';d.foto=SITE+'assets/team/'+t[1]+'.jpg';d.rond=true;d.kick=F.kick;d.kop=F.kop}
+ return d}
+function teksten(d){
+ var F=d.F,f=d.f,T={};
+ var cta='\n\n👉 '+d.url+'\n\n'+F.tags;
+ if(d.s==='bedrijf'){
+  T.li=AANL[f]+'\n\nBij CFO & CEO Capabel '+(f==='beide'?'vindt u beide rollen onder één dak':'vindt u ervaren '+F.rollen)+':\n'+WAT[f]+'\n\nInterim, parttime of fractional, en met diepgang in vijf sectoren.'+cta;
+  T.kopT='Tagline bedrijfspagina';T.kop='Ervaren '+F.rollen+' – interim, parttime en fractional | Met diepgang in vijf sectoren';
+  T.infoT='Over ons (bedrijfspagina)';T.info='CFO & CEO Capabel levert ervaren '+F.rollen+(f==='beide'?': financieel directeuren voor grip op cijfers, cashflow en financiering, en algemeen directeuren voor leiding, richting en gezonde groei.':f==='cfo'?' (financieel directeuren) voor grip op cijfers, cashflow en financiering.':' (algemeen directeuren) voor leiding, richting en gezonde groei.')+'\n\nOnze partners werken interim, parttime of fractional, en zijn betrokken bij het resultaat. We werken in vijf sectoren: private equity en M&A, herstructurering en financiers, familiebedrijven en industrie, tech en life sciences, en diensten, zorg en maatschappij.\n\n'+d.url;
+  T.wa='Hoi! Ken jij een ondernemer of organisatie die een ervaren '+(f==='beide'?'CFO of CEO':F.rol)+' zoekt? CFO & CEO Capabel levert '+F.rollen+' voor interim, parttime of fractional inzet.\n\nMeer informatie: '+d.url;
+  T.mailS='Ervaren '+(f==='beide'?'CFO of CEO':F.rol)+' nodig?';
+  T.mail='Beste [naam],\n\n'+AANL[f]+'\n\nCFO & CEO Capabel levert ervaren '+F.rollen+', interim, parttime of fractional:\n'+WAT[f].replace(/🔴 |🔵 |✔ /g,'- ')+'\n\nZullen we eens vrijblijvend kennismaken? Meer informatie vindt u op '+d.url+'\n\nMet vriendelijke groet,\n\n[naam]\nCFO & CEO Capabel';
+ }
+ if(d.s==='sector'){var v=d.v;
+  T.li=v.title+'\n\n'+v.pitch+'\n\nBinnen CFO & CEO Capabel is '+v.lead+' directeur van deze sector. '+(f==='beide'?'Wij leveren hier zowel CFO\'s als CEO\'s:\n'+WAT.beide:'Wij leveren hier ervaren '+F.rollen+':\n'+WAT[f])+cta;
+  T.kopT='Korte omschrijving sector';T.kop=v.title+' | Ervaren '+F.rollen+' van CFO & CEO Capabel';
+  T.infoT='Introductie sector';T.info=v.intro+'\n\nDirecteur: '+v.lead+'\n'+d.url;
+  T.wa='Hoi! Herken je dit in jouw organisatie? '+v.pitch+'\n\nKijk eens op '+d.url+' of neem contact op met '+v.lead+'.';
+  T.mailS=v.title+': ervaren '+(f==='beide'?'CFO of CEO':F.rol);
+  T.mail='Beste [naam],\n\n'+v.intro+'\n\nWat wij kunnen betekenen:\n'+WAT[f].replace(/🔴 |🔵 |✔ /g,'- ')+'\n\nMeer informatie: '+d.url+'\n\nMet vriendelijke groet,\n\n'+v.lead+'\n'+d.functie+'\nCFO & CEO Capabel';
+ }
+ if(d.s==='partner'){var vv=d.v,ik=vv?'Als directeur van de sector '+vv.title+' bij CFO & CEO Capabel':'Als '+d.functie.toLowerCase()+' bij CFO & CEO Capabel';
+  T.li=AANL[f]+'\n\n'+ik+' help ik ondernemers en organisaties '+(f==='cfo'?'aan grip op cijfers, cashflow en financiering':f==='ceo'?'aan leiding, richting en gezonde groei':'aan een ervaren CFO of CEO')+'. Interim, parttime of fractional.\n\n'+WAT[f]+'\n\nHerkent u dit, of kent u iemand die hiermee worstelt? Stuur me gerust een bericht.'+cta;
+  T.kopT='Profielkop (headline)';T.kop=d.functie+' bij CFO & CEO Capabel | '+(f==='beide'?'Interim, parttime en fractional CFO & CEO':'Interim, parttime en fractional '+F.rol);
+  T.infoT='Info-tekst (profiel)';T.info='Ik ben '+d.functie.toLowerCase()+' bij CFO & CEO Capabel. '+(vv?vv.intro+'\n\n':'')+'Samen met mijn collega-partners lever ik ervaren '+F.rollen+', interim, parttime of fractional, en altijd betrokken bij het resultaat.\n\n[Vul aan met uw eigen ervaring en specialisaties.]\n\n'+d.url;
+  T.wa='Hoi! Ik werk als '+d.functie.toLowerCase()+' bij CFO & CEO Capabel. Ken jij iemand die een ervaren '+(f==='beide'?'CFO of CEO':F.rol)+' zoekt? Ik denk graag mee.\n\nMeer over mij: '+d.url;
+  T.mailS='Kennismaking: ervaren '+(f==='beide'?'CFO of CEO':F.rol);
+  T.mail='Beste [naam],\n\n'+AANL[f]+'\n\n'+ik+' help ik organisaties hierbij, interim, parttime of fractional:\n'+WAT[f].replace(/🔴 |🔵 |✔ /g,'- ')+'\n\nZullen we eens vrijblijvend kennismaken?\n\nMet vriendelijke groet,\n\n'+d.naam+'\n'+d.functie+'\nCFO & CEO Capabel\n'+d.url;
+ }
+ return T}
+// canvas
+function wrap(ctx,text,x,y,maxW,lh){var words=text.split(' '),line='',lines=[];words.forEach(function(w){var t=line?line+' '+w:w;if(ctx.measureText(t).width>maxW&&line){lines.push(line);line=w}else line=t});if(line)lines.push(line);lines.forEach(function(l,i){ctx.fillText(l,x,y+i*lh)});return y+lines.length*lh}
+function cover(ctx,img,x,y,w,h){if(!img){ctx.fillStyle='#F5F5F5';ctx.fillRect(x,y,w,h);return}var r=Math.max(w/img.width,h/img.height),iw=img.width*r,ih=img.height*r;ctx.drawImage(img,x+(w-iw)/2,y+(h-ih)/2,iw,ih)}
+function rond(ctx,img,cx,cy,r,col){ctx.save();ctx.beginPath();ctx.arc(cx,cy,r,0,Math.PI*2);ctx.closePath();ctx.clip();cover(ctx,img,cx-r,cy-r,2*r,2*r);ctx.restore();ctx.lineWidth=Math.max(6,r/18);ctx.strokeStyle=col;ctx.beginPath();ctx.arc(cx,cy,r,0,Math.PI*2);ctx.stroke()}
+function bar(ctx,x,y,w,h,F){ctx.fillStyle=F.c1;ctx.fillRect(x,y,w/2,h);ctx.fillStyle=F.c2;ctx.fillRect(x+w/2,y,w/2,h)}
+function drawAll(d,logo,foto){
+ var F=d.F,c,ctx,url=d.url.replace(/^https?:\/\//,'').replace(/\/$/,'');
+ // post 1200x1200
+ c=$('c-post');ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,1200,1200);
+ if(d.rond){ctx.fillStyle='#F5F5F5';ctx.fillRect(0,0,1200,560);rond(ctx,foto,600,300,190,F.c1)}else cover(ctx,foto,0,0,1200,560);
+ bar(ctx,0,560,1200,14,F);
+ if(logo)ctx.drawImage(logo,80,630,200,140);
+ ctx.fillStyle=F.c1;ctx.font='400 30px Poppins';ctx.fillText(d.kick,80,840);
+ ctx.fillStyle='#000';ctx.font='600 54px Poppins';var y=wrap(ctx,d.kop,80,915,1040,68);
+ if(d.naam){ctx.fillStyle='#54595F';ctx.font='400 30px Poppins';ctx.fillText(d.naam+' · '+d.functie,80,Math.min(y+20,1110))}
+ ctx.fillStyle='#54595F';ctx.font='300 26px Poppins';ctx.fillText(url,80,1150);
+ // banner 1584x396
+ c=$('c-banner');ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,1584,396);
+ cover(ctx,d.s==='bedrijf'?foto:null,1004,0,580,396);if(d.s!=='bedrijf'){ctx.fillStyle='#F5F5F5';ctx.fillRect(1004,0,580,396);if(logo)ctx.drawImage(logo,1174,108,240,168)}
+ bar(ctx,0,382,1584,14,F);
+ ctx.fillStyle=F.c1;ctx.font='400 24px Poppins';ctx.fillText(d.kick,420,130);
+ ctx.fillStyle='#000';ctx.font='600 42px Poppins';wrap(ctx,d.kop,420,190,540,52);
+ ctx.fillStyle='#54595F';ctx.font='300 22px Poppins';ctx.fillText(url,420,340);
+ if(logo&&d.s==='bedrijf')ctx.drawImage(logo,150,110,200,140);
+ // status 1080x1920
+ c=$('c-status');ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,1080,1920);
+ if(d.rond){ctx.fillStyle='#F5F5F5';ctx.fillRect(0,0,1080,900);rond(ctx,foto,540,470,280,F.c1)}else cover(ctx,foto,0,0,1080,900);
+ bar(ctx,0,900,1080,18,F);
+ if(logo)ctx.drawImage(logo,90,990,260,182);
+ ctx.fillStyle=F.c1;ctx.font='400 38px Poppins';ctx.fillText(d.kick,90,1270);
+ ctx.fillStyle='#000';ctx.font='600 72px Poppins';y=wrap(ctx,d.kop,90,1370,900,90);
+ if(d.naam){ctx.fillStyle='#54595F';ctx.font='400 38px Poppins';ctx.fillText(d.naam,90,y+40);ctx.font='300 32px Poppins';ctx.fillText(d.functie,90,y+90)}
+ ctx.fillStyle=F.c1;ctx.font='600 36px Poppins';ctx.fillText(url,90,1830);
+}
+var busy=0;
+function update(){
+ var s=val('scope');$('mk-sector-wrap').hidden=s!=='sector';$('mk-partner-wrap').hidden=s!=='partner';
+ var d=data(),T=teksten(d);
+ $('t-li').value=T.li;$('t-kop').value=T.kop;$('h-kop').textContent=T.kopT;$('t-info').value=T.info;$('h-info').textContent=T.infoT;$('t-wa').value=T.wa;$('t-mail').value=T.mail;
+ $('wa-open').href='https://wa.me/?text='+encodeURIComponent(T.wa);
+ $('mail-open').href='mailto:?subject='+encodeURIComponent(T.mailS)+'&body='+encodeURIComponent(T.mail);
+ var naam=d.naam&&d.s==='partner'?d.naam:'[uw naam]',fun=d.s==='partner'?d.functie:'[uw functie]';
+ $('sig').innerHTML='<table cellpadding="0" cellspacing="0" style="font-family:Arial,sans-serif;font-size:13px;color:#000;line-height:1.5"><tr><td style="padding-right:14px;border-right:3px solid '+d.F.c1+'"><img src="'+SITE+'assets/logo-cfo-ceo.svg" width="90" alt="CFO &amp; CEO Capabel"></td><td style="padding-left:14px"><b style="font-size:14px">'+naam+'</b><br><span style="color:#54595F">'+fun+'</span><br>CFO &amp; CEO Capabel<br>T: [uw telefoonnummer]<br><a href="'+d.url+'" style="color:'+d.F.c1+'">'+d.url.replace(/^https?:\/\//,'')+'</a></td></tr></table>';
+ var my=++busy;
+ Promise.all([loadImg(SITE+'assets/logo-cfo-ceo.svg'),loadImg(d.foto),document.fonts.load('600 54px Poppins'),document.fonts.load('400 30px Poppins'),document.fonts.load('300 26px Poppins')]).then(function(r){if(my===busy)drawAll(d,r[0],r[1])});
+}
+function meld(t){$('mk-status').textContent=t;setTimeout(function(){$('mk-status').textContent=''},2500)}
+function kopieer(text,html){
+ if(html&&navigator.clipboard&&window.ClipboardItem){return navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([text],{type:'text/plain'})})]).then(function(){meld('Gekopieerd')},function(){meld('Kopiëren lukte niet; selecteer de tekst en kopieer handmatig')})}
+ if(navigator.clipboard)return navigator.clipboard.writeText(text).then(function(){meld('Gekopieerd')},function(){meld('Kopiëren lukte niet; selecteer de tekst en kopieer handmatig')});
+ meld('Selecteer de tekst en kopieer handmatig');
+}
+document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){kopieer($(b.dataset.copy).value)})});
+$('sig-copy').addEventListener('click',function(){kopieer($('sig').innerText,$('sig').innerHTML)});
+document.querySelectorAll('[data-dl]').forEach(function(b){b.addEventListener('click',function(){
+ var c=$(b.dataset.dl),d=data(),n=['capabel',b.dataset.dl.replace('c-',''),d.s,(d.slug||(d.v&&d.v.id)||''),d.f].filter(Boolean).join('-');
+ try{c.toBlob(function(bl){var a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download=n+'.png';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500)},'image/png')}catch(e){meld('Downloaden lukte niet in deze browser')}
+})});
+$('mk-form').addEventListener('change',update);
+update();
+});
+</script>
+</body>
+</html>
