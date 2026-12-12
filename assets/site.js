@@ -262,7 +262,7 @@ function ctaBlock(v){
     <p style="margin-top:22px"><a class="btn white" href="${L('contact/')}">Neem contact op</a></p>
   </div>
   <div class="contact">
-    <img src="${L('assets/team/'+foto+'.jpg')}" alt="${esc(name)}" loading="lazy">
+    <img src="${L('assets/team/'+foto+'.jpg?v=3')}" alt="${esc(name)}" loading="lazy">
     <div><small style="color:var(--muted)">${v?esc(role(v)):'Uw eerste aanspreekpunt'}</small>
       <b style="display:block;font-size:1.15rem;margin:2px 0 6px">${esc(name)}</b>
       ${v ? (v.linkedin?`<a href="${v.linkedin}" target="_blank" rel="noopener">LinkedIn-profiel →</a>`:'') + `<a href="mailto:jan-willem.onink@cfocapabel.nl?subject=${encodeURIComponent('Kennismaking – '+v.short)}">Mail ons →</a>`
@@ -290,14 +290,14 @@ const vCard = v => `
     <h3>${esc(v.title)}</h3>
     <div class="sub">${esc(v.sub)}</div>
     <p>${esc(v.pitch)}</p>
-    <div class="who"><img src="${L('assets/team/'+v.foto+'.jpg')}" alt="" loading="lazy"><b>${esc(v.lead)}</b><span>${esc(role(v))}</span></div>
+    <div class="who"><img src="${L('assets/team/'+v.foto+'.jpg?v=3')}" alt="" loading="lazy"><b>${esc(v.lead)}</b><span>${esc(role(v))}</span></div>
     <span class="more" aria-hidden="true">Lees meer <svg viewBox="0 0 24 24"><path d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6z"/></svg></span>
   </a>`;
 
 const FUNCTIE = {'Peter Waterman':'Managing Partner','Jan-Willem Onink':'Commercieel directeur','Robert van de Graaf':'Partner Executive Search'};
 const funcOf = n => FUNCTIE[n] || 'Executive Partner';
 const teamGrid = () => TEAM.map(([n,f])=>{const v=leadOf(n);return `
-    <a class="member" href="${L('ons-team/'+f+'/')}"><img src="${L('assets/team/'+f+'.jpg')}" alt="" loading="lazy"><b>${esc(n)}</b>${v?`<small>${esc(role(v))}</small>`:`<small class="ep">${esc(funcOf(n))}</small>`}</a>`}).join('');
+    <a class="member" href="${L('ons-team/'+f+'/')}"><img src="${L('assets/team/'+f+'.jpg?v=3')}" alt="" loading="lazy"><b>${esc(n)}</b>${v?`<small>${esc(role(v))}</small>`:`<small class="ep">${esc(funcOf(n))}</small>`}</a>`}).join('');
 
 function initVideos(){
   const pl = $('#player');
@@ -355,7 +355,7 @@ function renderVertical(id){
       <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px"><a class="btn" href="#scan">Doe de quickscan</a><a class="btn outline" href="#contact">Plan een kennismaking</a></div>
     </div>
     <div class="lead-card">
-      <img src="${L('assets/team/'+v.foto+'.jpg')}" alt="${esc(v.lead)}">
+      <img src="${L('assets/team/'+v.foto+'.jpg?v=3')}" alt="${esc(v.lead)}">
       <small>${esc(role(v))}</small>
       <b>${esc(v.lead)}</b>
       ${v.linkedin?`<a class="li" href="${v.linkedin}" target="_blank" rel="noopener">${ICONS.li} LinkedIn-profiel</a>`:''}
