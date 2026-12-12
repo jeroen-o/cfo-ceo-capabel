@@ -31,7 +31,7 @@ const VERTICALS = [
   lead:'Désirée van Boxtel', foto:'desiree-van-boxtel', linkedin:'https://www.linkedin.com/in/d%C3%A9sir%C3%A9e-van-boxtel-116538/',
   intro:'Na de deal begint het echte werk. Wij leveren CFO\'s en CEO\'s die het investeringsritme van private equity kennen: 100-dagenplan, waardecreatieplan, add-on-integratie en exit-readiness.',
   momenten:['Net overgenomen: 100-dagenplan en een rapportage op PE-niveau','Buy-and-build: integratie van add-ons in één finance-functie','Vertrek of uitval van de CFO of CEO in een portfoliobedrijf','Voorbereiding op exit: vendor due diligence en equity story','Refinanciering of dividend-recap'],
-  diensten:[['Interim CFO & CEO','interim-cfo'],['Fractional CFO & CEO','fractional-cfo'],['Executive Search','executive-search'],['Coaching & Advies','coaching-advies']],
+  diensten:[['Interim CEO of CFO','interim-cfo'],['Fractional CEO of CFO','fractional-cfo'],['Executive Search','executive-search'],['Coaching & Advies','coaching-advies']],
   ideas:[
    {k:'Checklist',t:'De CFO-checklist voor de eerste 100 dagen',p:'Week voor week: cash, KPI\'s, reporting pack, bankconvenanten en team.'},
    {k:'Scan',t:'Exit-readiness scan',p:'Score op data, forecastkwaliteit, VDD-gereedheid en management.'},
@@ -45,7 +45,7 @@ const VERTICALS = [
   lead:'Victor Verstappen', foto:'victor-verstappen', linkedin:'https://www.linkedin.com/in/victor-verstappen-b98b951/',
   intro:'Als de bank meekijkt, telt elke week. Onze CFO\'s en CEO\'s kennen beide kanten van de tafel. Zij brengen rust, betrouwbare cijfers en een geloofwaardig herstelplan waar financier en aandeelhouder op kunnen bouwen.',
   momenten:['Convenantbreuk of overdracht naar bijzonder beheer','Liquiditeitskrapte: 13-wekenprognose nodig','Een financier eist versterking van de directie (CFO, CEO of CRO)','WHOA-traject of herfinanciering','Doorstart of carve-out na herstructurering'],
-  diensten:[['Interim CFO & CEO','interim-cfo'],['Parttime CFO & CEO','parttime-cfo'],['Coaching & Advies','coaching-advies'],['Executive Search','executive-search']],
+  diensten:[['Interim CEO of CFO','interim-cfo'],['Parttime CEO of CFO','parttime-cfo'],['Coaching & Advies','coaching-advies'],['Executive Search','executive-search']],
   ideas:[
    {k:'Template',t:'13-wekenliquiditeitsprognose',p:'In het format dat bijzonder beheer verwacht. Direct bruikbaar.'},
    {k:'Gids',t:'"Uw bedrijf staat onder bijzonder beheer. Wat nu?"',p:'Wat de bank verwacht, welke termijnen er gelden en welke fouten u moet vermijden.'},
@@ -60,7 +60,7 @@ const VERTICALS = [
   lead:'Jos Weijmer', foto:'jos-weijmer', linkedin:'https://www.linkedin.com/in/jos-weijmer-4506156/', img:'assets/team.webp',
   intro:'Familiebedrijven denken in generaties, maar sturing en leiding moeten vaak een stap mee groeien. Onze CFO\'s en CEO\'s helpen bij opvolging, het professionaliseren van de organisatie en een zorgvuldige verkoop, met respect voor wat er is opgebouwd.',
   momenten:['Opvolging: de volgende generatie of een externe CEO/CFO','Eerste RvC/RvA instellen of professionaliseren','Verkoop aan strategische koper of PE','Groei vraagt om ERP, kostprijsinzicht en planning','Food & industrie: druk op marge door grondstof-, energie- en loonkosten'],
-  diensten:[['Parttime CFO & CEO','parttime-cfo'],['Fractional CFO & CEO','fractional-cfo'],['Interim CFO & CEO','interim-cfo'],['Executive Search','executive-search']],
+  diensten:[['Parttime CEO of CFO','parttime-cfo'],['Fractional CEO of CFO','fractional-cfo'],['Interim CEO of CFO','interim-cfo'],['Executive Search','executive-search']],
   ideas:[
    {k:'Stappenplan',t:'Opvolgingskompas',p:'Vijf fasen, van het eerste gesprek aan de keukentafel tot de overdracht.'},
    {k:'Bijeenkomst',t:'Familiebedrijven-ontbijt per regio',p:'Kleinschalig, met een ondernemer die vertelt over opvolging of verkoop.'},
@@ -74,7 +74,7 @@ const VERTICALS = [
   lead:'Arjan Toor', foto:'arjan-toor', linkedin:'https://www.linkedin.com/in/arjan-toor-a524a98/',
   intro:'Scale-ups groeien vaak sneller dan hun finance-functie. Wij leveren CFO\'s die financieringsrondes, rapportage aan investeerders, kasbeheer en subsidies kennen, en CEO\'s die de overgang van oprichter naar professionele directie begeleiden. Zo kunnen de oprichters zich op product en markt richten.',
   momenten:['Voorbereiding op Series A/B of een venture debt-ronde','Runway < 18 maanden en burn moet omlaag','Investeerders vragen om professionele rapportage en board packs','Subsidies en regelingen (WBSO, Innovatiekrediet, EU) optimaliseren','Van founder-led naar professionele directie'],
-  diensten:[['Fractional CFO & CEO','fractional-cfo'],['Parttime CFO & CEO','parttime-cfo'],['Scaling Up','scaling-up'],['Interim CFO & CEO','interim-cfo']],
+  diensten:[['Fractional CEO of CFO','fractional-cfo'],['Parttime CEO of CFO','parttime-cfo'],['Scaling Up','scaling-up'],['Interim CEO of CFO','interim-cfo']],
   ideas:[
    {k:'Rekentool',t:'Runway- en burn-calculator',p:'Hoeveel maanden heeft u nog, en wat gebeurt er bij verschillende scenario\'s?'},
    {k:'Checklist',t:'Is uw finance-functie Series A-ready?',p:'De 20 punten waar investeerders in de due diligence naar kijken.'},
@@ -88,7 +88,7 @@ const VERTICALS = [
   lead:'Richard Bot', foto:'richard-bot', linkedin:'https://www.linkedin.com/in/richardbot1/',
   intro:'In zorg, wonen en onderwijs gaan financiële gezondheid en maatschappelijke opgave hand in hand. Onze CFO\'s en CEO\'s kennen de sector van binnenuit, ook vanuit hun eigen rol als bestuurder of toezichthouder.',
   momenten:['Tekorten, krappe arbeidsmarkt en druk op tarieven','Fusie of samenwerking tussen instellingen','Vacature in de raad van bestuur of raad van toezicht','Woningcorporaties: investeringsopgave versus financiële ratio\'s','Zakelijke dienstverlening: van partnership naar professionele organisatie'],
-  diensten:[['Interim CFO & CEO','interim-cfo'],['Parttime CFO & CEO','parttime-cfo'],['Executive Search','executive-search'],['Coaching & Advies','coaching-advies']],
+  diensten:[['Interim CEO of CFO','interim-cfo'],['Parttime CEO of CFO','parttime-cfo'],['Executive Search','executive-search'],['Coaching & Advies','coaching-advies']],
   ideas:[
    {k:'Netwerk',t:'Toezichthoudersnetwerk',p:'Een pool van ervaren toezichthouders voor RvT, RvC en RvA.'},
    {k:'Handreiking',t:'Zelfevaluatie raad van toezicht',p:'Een praktisch format voor de jaarlijkse zelfevaluatie volgens de governancecodes.'},
@@ -98,10 +98,10 @@ const VERTICALS = [
 ];
 
 const DIENSTEN = [
- {t:'Interim CFO & CEO', slug:'interim-cfo', ico:'clock', p:'Een ervaren financieel of algemeen directeur die direct de leiding neemt bij vertrek, groei, een overname of een crisis.'},
- {t:'Parttime CFO & CEO', slug:'parttime-cfo', ico:'person', p:'Ervaren leiderschap zonder fulltime inzet: een CFO of CEO voor één of enkele dagen per week.'},
- {t:'Fractional CFO & CEO', slug:'fractional-cfo', ico:'puzzle', p:'Een vaste CFO of CEO voor een deel van de week, voor langere tijd en als volwaardig lid van uw directie.'},
- {t:'Executive Search CFO & CEO', slug:'executive-search', ico:'hand', p:'Wij vinden uw vaste CFO of CEO, geselecteerd door mensen die de rol zelf hebben vervuld.'},
+ {t:'Interim CEO of CFO', slug:'interim-cfo', ico:'clock', p:'Een ervaren financieel of algemeen directeur die direct de leiding neemt bij vertrek, groei, een overname of een crisis.'},
+ {t:'Parttime CEO of CFO', slug:'parttime-cfo', ico:'person', p:'Ervaren leiderschap zonder fulltime inzet: een CFO of CEO voor één of enkele dagen per week.'},
+ {t:'Fractional CEO of CFO', slug:'fractional-cfo', ico:'puzzle', p:'Een vaste CFO of CEO voor een deel van de week, voor langere tijd en als volwaardig lid van uw directie.'},
+ {t:'Executive Search CEO of CFO', slug:'executive-search', ico:'hand', p:'Wij vinden uw vaste CFO of CEO, geselecteerd door mensen die de rol zelf hebben vervuld.'},
  {t:'Coaching & Advies', slug:'coaching-advies', ico:'chat', p:'Pragmatisch advies en coaching voor directeuren, CFO\'s, CEO\'s en managementteams bij complexe vraagstukken.'},
  {t:'Scaling Up', slug:'scaling-up', ico:'rocket', p:'Een heldere langetermijnstrategie, vertaald naar concrete prioriteiten per kwartaal, volgens de Scaling Up-methode.'}
 ];
