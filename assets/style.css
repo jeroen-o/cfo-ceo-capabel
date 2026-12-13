@@ -522,3 +522,9 @@ h2.h3{font-size:1.3rem}
 .pcard .pbody h3{font-size:1.05rem;margin:4px 0 8px;line-height:1.3}
 .nw-brief{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:var(--light);padding:26px 28px;margin-top:46px}
 .nw-brief h2{margin:0 0 4px;font-size:1.3rem}.nw-brief p{margin:0}
+
+.concept-banner{background:#FFF4CC;border:2px dashed #B8860B;padding:14px 18px;margin-bottom:24px;font-size:.92rem}
+.concept-check{background:#FFF4CC;border-left:4px solid #B8860B;padding:10px 14px;font-size:.9rem}
+.lead-p{font-size:1.05rem}
+.bronnen{font-size:.88rem}
+.disclaimer{font-size:.88rem;color:var(--grey)}
